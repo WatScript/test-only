@@ -1,9 +1,5 @@
--- Lua | MalamSamaKembar_v2.lua | Roblox | Delta Executor
--- WatHUB Script v2 — Malam Bersama Kembar (Updated)
--- Perubahan v5: Fix respawn (fitur aktif semula selepas mati), ESP Code label ikut nama sebenar,
---                fix ESP Twins (pantau tukar nama Upin/Ipin), ESP Code scan nama luas,
---                Anti Dikejar atas sekali, Auto Tolak Patung default ON,
---                Teleport Safe Zone dalam Tab Main (trigger boundary).
+-- Lua | MalamSamaKembar_v2_Updated.lua | Roblox | Delta Executor
+-- WatHUB Script v2 — Malam Bersama Kembar (Updated dengan Fitur Baharu)
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
@@ -29,10 +25,8 @@ local DEFAULT_SPEED_VALUE  = 50
 local ICON_DRAG_THRESHOLD  = 12
 
 -- =====================================================================
--- ESP SYSTEM BAHARU (dari esp_master_suite_crowbar.lua)
+-- ESP SYSTEM BAHARU & FITUR DIKEMASKINI (Mengikut Fail 2)
 -- =====================================================================
--- Dibina berasingan dari WatHUB ESP lama; diintegrasikan ke dalam MainGui WatHUB.
--- Key colors mengikut KeyColor attribute ATAU nama model.
 local NEW_ESP = {
 	key_enabled     = false,
 	safe_enabled    = false,
@@ -56,7 +50,6 @@ local esp_twins_active   = {}
 local esp_code_active    = {}
 local esp_crowbar_active = {}
 
--- Helper: dapatkan BasePart dari mana-mana instance
 local function esp_get_part(obj)
 	if not obj then return nil end
 	if obj:IsA("BasePart") then return obj end
@@ -151,54 +144,42 @@ local function esp_check_key(obj)
 	esp_register_key(obj)
 end
 
--- ---- ESP SAFE ZONE ----
--- Scan semua nama yang mungkin; tidak guna counter ID kerana itu tidak reliable.
-local function esp_register_safe(obj)
-	for _, e in ipairs(esp_safe_active) do
-		if e.source == obj then return end
-	end
-	local hl = esp_make_highlight(obj, Color3.fromRGB(0, 255, 200))
-	local bb = esp_make_billboard(obj, "Zona Aman", Color3.fromRGB(0, 255, 200), 140, 30, 1.0)
-	local entry = { source = obj, hl = hl, bb = bb }
-	obj.AncestryChanged:Connect(function()
-		if not obj:IsDescendantOf(workspace) then esp_remove_entry(esp_safe_active, obj) end
-	end)
-	table.insert(esp_safe_active, entry)
-	if NEW_ESP.safe_enabled then hl.Enabled = true bb.Enabled = true end
-end
-
--- Safe Zone: nama tepat sahaja (ada "zona" DAN "aman", atau "lemari" atau "wardrobe")
--- Hanya 1 safe zone ditanda (yang pertama ditemui)
-local esp_safe_registered_count = 0
-local SAFE_EXACT = {
-	["zona aman"] = true, ["zonasafe"] = true, ["saferoom"] = true,
-	["zonaaman"] = true,
-}
-local SAFE_WARDROBE = {"lemari","wardrobe","cupboard","almari"}
-
-local _orig_esp_register_safe = esp_register_safe
-esp_register_safe = function(obj)
-	if esp_safe_registered_count >= 1 then return end
-	_orig_esp_register_safe(obj)
-	esp_safe_registered_count += 1
-end
+-- ---- ESP SAFE ZONE (Versi Fail 2: Hanya 1 Sahaja) ----
+local safeZoneFound = false
 
 local function esp_check_safe(obj)
+	if safeZoneFound then return end
+	if not (obj:IsA("Model") or obj:IsA("BasePart")) then return end
 	local n = obj.Name:lower()
-	local nclean = n:gsub("%s+","")
-	if SAFE_EXACT[n] or SAFE_EXACT[nclean] then
-		esp_register_safe(obj) return
-	end
-	for _, kw in ipairs(SAFE_WARDROBE) do
-		if n:find(kw,1,true) then esp_register_safe(obj) return end
+	local nclean = n:gsub("%s+", "")
+	
+	local isSafeZone = (
+		n:find("zona aman") or 
+		n:find("safe zone") or 
+		n:find("safezone") or 
+		n:find("zona_aman") or 
+		n:find("safe_zone") or
+		nclean == "zonaaman" or
+		nclean == "safezone"
+	)
+	
+	if isSafeZone then
+		safeZoneFound = true
+		local hl = esp_make_highlight(obj, Color3.fromRGB(0, 255, 200))
+		local bb = esp_make_billboard(obj, "SafeZone", Color3.fromRGB(0, 255, 200), 160, 35, 1.5)
+		local entry = { source = obj, hl = hl, bb = bb }
+		obj.AncestryChanged:Connect(function()
+			if not obj:IsDescendantOf(workspace) then esp_remove_entry(esp_safe_active, obj) end
+		end)
+		table.insert(esp_safe_active, entry)
+		if NEW_ESP.safe_enabled then hl.Enabled = true bb.Enabled = true end
 	end
 end
 
 -- ---- ESP TWINS (Upin & Ipin) ----
--- Warna mengikut nama semasa (Upin/Ipin boleh bertukar-tukar)
-local TWINS_COLOR_UPIN = Color3.fromRGB(255, 220, 0)   -- kuning = Upin
-local TWINS_COLOR_IPIN = Color3.fromRGB(0, 120, 255)   -- biru = Ipin
-local TWINS_COLOR_DEF  = Color3.fromRGB(255, 75, 75)   -- merah = tak dikenal
+local TWINS_COLOR_UPIN = Color3.fromRGB(255, 220, 0)
+local TWINS_COLOR_IPIN = Color3.fromRGB(0, 120, 255)
+local TWINS_COLOR_DEF  = Color3.fromRGB(255, 75, 75)
 
 local function twins_get_color(name)
 	local n = name:lower()
@@ -215,7 +196,6 @@ local function esp_register_twins(obj)
 	local hl = esp_make_highlight(obj, color)
 	local entry = { source = obj, hl = hl }
 
-	-- Pantau pertukaran nama (Upin ↔ Ipin); kemas kini warna ESP
 	obj:GetPropertyChangedSignal("Name"):Connect(function()
 		if not obj.Parent then return end
 		local newColor = twins_get_color(obj.Name)
@@ -239,37 +219,53 @@ local function esp_check_twins(obj)
 	end
 end
 
--- ---- ESP CODE (Kertas Kode) ----
--- Scan berdasarkan nama model, bukan counter ID.
-local function esp_register_code(obj)
-	for _, e in ipairs(esp_code_active) do
-		if e.source == obj then return end
+-- ---- ESP CODE / KERTAS KODE (Versi Fail 2: Nombor 4, 7, 9, 12 Sahaja) ----
+local codeCounter = 0
+
+local function find_top_model(obj)
+	local curr = obj
+	local top = obj
+	while curr and curr ~= workspace do
+		if curr:IsA("Model") then top = curr end
+		curr = curr.Parent
 	end
-	-- Label ikut nama sebenar objek supaya senang kenal pasti
-	local label = obj.Name  -- contoh: "1st", "2nd", "3rd", "4th"
-	local hl = esp_make_highlight(obj, Color3.fromRGB(255, 200, 0))
-	local bb = esp_make_billboard(obj, label, Color3.fromRGB(255, 200, 0), 110, 25, 1.0)
-	local entry = { source = obj, hl = hl, bb = bb }
-	obj.AncestryChanged:Connect(function()
-		if not obj:IsDescendantOf(workspace) then esp_remove_entry(esp_code_active, obj) end
-	end)
-	table.insert(esp_code_active, entry)
-	if NEW_ESP.code_enabled then hl.Enabled = true bb.Enabled = true end
+	return top
 end
 
--- ESP Code: hanya tandakan 4 kertas kod berdasarkan nama tepat dalam game
--- (1st, 2nd, 3rd, 4th adalah nama model kertas kod - tengok gambar)
--- ESP Code: scan mana-mana objek yang namanya ada "code","kertas","paper"
--- Label papar = nama sebenar objek supaya senang kenal pasti
-local CODE_KEYWORDS = { "code","kertas","paper","kode","note","clue","passcode" }
+local CODE_KEYWORDS = { "code", "kertas", "paper", "kode", "note", "clue", "passcode", "1st", "2nd", "3rd", "4th" }
 
 local function esp_check_code(obj)
-	if not (obj:IsA("BasePart") or obj:IsA("Model") or obj:IsA("Tool")) then return end
+	if not (obj:IsA("Model") or obj:IsA("BasePart") or obj:IsA("Tool")) then return end
 	local n = obj.Name:lower()
+	local p_name = string.lower(tostring(obj.Parent and obj.Parent.Name or ""))
+	local isCode = false
+	
 	for _, kw in ipairs(CODE_KEYWORDS) do
-		if n:find(kw,1,true) then
-			esp_register_code(obj)
-			return
+		if n:find(kw, 1, true) or p_name:find(kw, 1, true) or n == "1st" or n == "2nd" or n == "3rd" or n == "4th" then
+			isCode = true
+			break
+		end
+	end
+	
+	if isCode then
+		local targetModel = find_top_model(obj)
+		local alreadyRegistered = false
+		for _, e in ipairs(esp_code_active) do
+			if e.source == targetModel then alreadyRegistered = true break end
+		end
+		
+		if not alreadyRegistered then
+			codeCounter = codeCounter + 1
+			if codeCounter == 4 or codeCounter == 7 or codeCounter == 9 or codeCounter == 12 then
+				local hl = esp_make_highlight(targetModel, Color3.fromRGB(255, 200, 0))
+				local bb = esp_make_billboard(targetModel, "Code", Color3.fromRGB(255, 200, 0), 140, 25, 1.2)
+				local entry = { source = targetModel, hl = hl, bb = bb }
+				targetModel.AncestryChanged:Connect(function()
+					if not targetModel:IsDescendantOf(workspace) then esp_remove_entry(esp_code_active, targetModel) end
+				end)
+				table.insert(esp_code_active, entry)
+				if NEW_ESP.code_enabled then hl.Enabled = true bb.Enabled = true end
+			end
 		end
 	end
 end
@@ -296,7 +292,6 @@ local function esp_check_crowbar(obj)
 	end
 end
 
--- Scan semua & connect DescendantAdded
 local function esp_scan_all()
 	for _, obj in ipairs(workspace:GetDescendants()) do
 		pcall(esp_check_key, obj)
@@ -318,9 +313,8 @@ end)
 task.spawn(esp_scan_all)
 
 -- =====================================================================
--- WATHUB CORE
+-- WATHUB CORE & FEATURE CONTROLLERS
 -- =====================================================================
-
 local COLOR_TWINS    = Color3.fromRGB(255, 75, 75)
 local COLOR_KEY_FB   = Color3.fromRGB(255, 230, 75)
 local COLOR_NOTE     = Color3.fromRGB(60, 215, 255)
@@ -500,9 +494,6 @@ local function build_sidebar_account_card(sidebar, order_idx, theme, themed_card
 	return card
 end
 
--- =====================================================================
--- FEATURE CONTROLLERS
--- =====================================================================
 local function create_feature_controllers(state, track, parent_gui)
 	local esp_folder = Instance.new("Folder")
 	esp_folder.Name   = "WatHUB_ESP_Folder"
@@ -511,7 +502,7 @@ local function create_feature_controllers(state, track, parent_gui)
 	local loot_blacklist      = {}
 	local world_cache         = {
 		drawers    = {},
-		coins      = {},  -- ganti flipflops → coins
+		coins      = {},
 		keys       = {},
 		locks      = {},
 		notes      = {},
@@ -575,11 +566,6 @@ local function create_feature_controllers(state, track, parent_gui)
 			return target
 		end
 		return nil
-	end
-
-	local function get_key_color(key_model)
-		local name = key_model and key_model:GetAttribute("KeyColor")
-		return KEY_COLORS[name] or COLOR_KEY_FB, name
 	end
 
 	local function find_pickup_prompt(model)
@@ -650,9 +636,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		return list
 	end
 
-	-- ===============================================================
-	-- SCAN WORLD — nama "flipflops" diganti "coins"; scan item3 diperluas
-	-- ===============================================================
 	local drawer_opened_cooldown = {}
 	local live_drawer_cache      = {}
 	local live_item_cache        = {}
@@ -670,7 +653,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		if is_draw then
 			live_drawer_cache[p] = true
 		else
-			-- Coin gantikan selipar; item masak juga ditangkap di sini
 			local is_item = act:find("pick",1,true) or act:find("collect",1,true)
 				or act:find("take",1,true) or act:find("ambil",1,true) or act:find("grab",1,true)
 				or obj:find("coin",1,true) or obj:find("wang",1,true) or obj:find("duit",1,true)
@@ -716,7 +698,7 @@ local function create_feature_controllers(state, track, parent_gui)
 	local function scan_world()
 		local w = {
 			drawers    = {},
-			coins      = {},  -- GANTI: flipflops → coins
+			coins      = {},
 			keys       = {},
 			locks      = {},
 			notes      = {},
@@ -748,14 +730,12 @@ local function create_feature_controllers(state, track, parent_gui)
 
 				elseif act:find("pick",1,true) or act:find("ambil",1,true)
 					or act:find("take",1,true) or act:find("collect",1,true)
-					-- COIN: ganti selipar
 					or obj:find("coin",1,true) or obj:find("wang",1,true)
 					or obj:find("duit",1,true)
 					or pname:find("coin",1,true) or pname:find("wang",1,true) then
 					add_prompt(w.coins, desc)
 					live_item_cache[desc] = true
 
-				-- ESP 3 Item Masak: scan nama ObjectText, ActionText & nama model
 				elseif obj:find("tepung",1,true) or obj:find("minyak",1,true)
 					or obj:find("ayam",1,true) or act:find("tepung",1,true)
 					or obj:find("flour",1,true) or obj:find("oil",1,true)
@@ -768,11 +748,10 @@ local function create_feature_controllers(state, track, parent_gui)
 					live_item_cache[desc] = true
 				end
 
-				-- Key prompts
 				if obj:find("key",1,true) or obj:find("kunci",1,true) or pname:find("key",1,true) then
 					table.insert(w.keys, desc.Parent)
 				end
-				-- Note / Code prompts
+				
 				local pname_check = string.lower(tostring(desc.Parent and desc.Parent.Name or ""))
 				if obj:find("kode",1,true) or obj:find("code",1,true)
 					or obj:find("kertas",1,true) or pname:find("passcode",1,true)
@@ -784,7 +763,6 @@ local function create_feature_controllers(state, track, parent_gui)
 			end
 		end
 
-		-- Tambah: scan nama MODEL untuk item masak (jika tiada prompt jelas)
 		for _, desc in ipairs(workspace:GetDescendants()) do
 			if desc:IsA("Model") or desc:IsA("BasePart") then
 				local n = desc.Name:lower()
@@ -792,7 +770,6 @@ local function create_feature_controllers(state, track, parent_gui)
 					or n:find("flour") or n:find("oil") or n:find("chicken")
 					or n:find("wajan") or n:find("panci") or n:find("goreng")
 					or n:find("mentah") or n:find("terigu") or n:find("kuali")) then
-					-- cari prompt di dalam model ini
 					for _, child in ipairs(desc:GetDescendants()) do
 						if child:IsA("ProximityPrompt") and not seen_prompt[child] then
 							seen_prompt[child] = true
@@ -815,9 +792,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		ensure_live_prompt_watcher()
 	end
 
-	-- ===============================================================
-	-- ESP INTERNAL (WatHUB esp_folder) — untuk item3 & key fallback
-	-- ===============================================================
 	local function clear_esp_group(tag)
 		if not esp_folder then return end
 		for _, child in ipairs(esp_folder:GetChildren()) do
@@ -870,7 +844,6 @@ local function create_feature_controllers(state, track, parent_gui)
 	local function refresh_active_esp()
 		if not is_active_session() then clear_esp_group(nil) return end
 
-		-- Twins ESP: guna NEW_ESP system; fallback ke WatHUB esp_folder untuk item3
 		clear_esp_group("item3")
 		if state.esp_item3 then
 			for _, prompt in ipairs(world_cache.item3_list) do
@@ -881,11 +854,9 @@ local function create_feature_controllers(state, track, parent_gui)
 			end
 		end
 
-		-- Coin ESP: guna prompt cache DAN scan nama model langsung
 		clear_esp_group("coin")
 		if state.esp_coin then
 			local seen_coin = {}
-			-- Dari prompt cache
 			for _, prompt in ipairs(world_cache.coins) do
 				local item = prompt.Parent
 				if item and item.Parent and not seen_coin[item] then
@@ -893,7 +864,6 @@ local function create_feature_controllers(state, track, parent_gui)
 					attach_esp_to_target(item, "coin", COLOR_COIN, "Coin", { studs_y = 2.0 })
 				end
 			end
-			-- Scan nama model/part secara langsung (fallback)
 			for _, d in ipairs(workspace:GetDescendants()) do
 				if not seen_coin[d] and (d:IsA("Model") or d:IsA("BasePart") or d:IsA("Tool")) then
 					local n = d.Name:lower()
@@ -906,9 +876,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		end
 	end
 
-	-- ===============================================================
-	-- TRIGGER PROMPT
-	-- ===============================================================
 	local function trigger_prompt(prompt)
 		if not prompt or not prompt.Parent or not prompt.Enabled
 			or is_hiding_or_keypad_prompt(prompt)
@@ -931,9 +898,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		return fired
 	end
 
-	-- ===============================================================
-	-- TELEPORT — Safe Zone difix
-	-- ===============================================================
 	local function teleport_near(position)
 		local root = get_root()
 		if not root or not position then return false end
@@ -947,76 +911,15 @@ local function create_feature_controllers(state, track, parent_gui)
 		end)
 	end
 
-	-- FIX TELEPORT SAFE ZONE:
-	-- Masalah lama: hanya scan satu nama; kadang dapat Part dalam Safe Zone bukan Safe Zone itu sendiri.
-	-- Fix: scan lebih luas, ambil Part dengan volume terbesar (Safe Zone biasanya ada Part besar),
-	--      teleport ke tengah-tengah Safe Zone dengan Y offset yang betul.
-	local function find_safe_zone_position()
-		local candidates = {}
-
-		-- Kaedah 1: cari model/folder bernama Safe Zone
-		for _, inst in ipairs(workspace:GetDescendants()) do
-			local n = string.lower(inst.Name)
-			if n:find("zona aman") or n:find("safezone") or n:find("safe_zone")
-				or n:find("zona_aman") or n == "safe" or n:find("aman") then
-				local pos = instance_position(inst)
-				if pos then
-					-- beri keutamaan kepada Model berbanding BasePart
-					local priority = inst:IsA("Model") and 10 or (inst:IsA("BasePart") and 5 or 1)
-					table.insert(candidates, { pos = pos, priority = priority, inst = inst })
-				end
-			end
-		end
-
-		-- Kaedah 2: cari BillboardGui / ProximityPrompt dengan teks "Zona Aman" / "Safe"
-		if #candidates == 0 then
-			for _, inst in ipairs(workspace:GetDescendants()) do
-				if inst:IsA("BillboardGui") or inst:IsA("ProximityPrompt") then
-					local txt = string.lower(tostring(
-						inst:IsA("BillboardGui") and inst.Name or inst.ObjectText or ""
-					))
-					if txt:find("zona") or txt:find("safe") or txt:find("aman") then
-						local pos = instance_position(inst.Parent)
-						if pos then
-							table.insert(candidates, { pos = pos, priority = 3, inst = inst.Parent })
-						end
-					end
-				end
-			end
-		end
-
-		-- Kaedah 3: cari Part berwarna hijau/cyan besar yang mungkin Safe Zone
-		if #candidates == 0 then
-			for _, inst in ipairs(workspace:GetDescendants()) do
-				if inst:IsA("BasePart") and not inst.Locked then
-					local size = inst.Size
-					-- Safe Zone biasanya Part besar
-					if size.X > 8 and size.Z > 8 then
-						local c = inst.Color
-						-- warna hijau/cyan
-						if c.G > 0.5 and c.R < 0.5 then
-							local pos = inst.Position
-							table.insert(candidates, { pos = pos, priority = 1, inst = inst })
-						end
-					end
-				end
-			end
-		end
-
-		if #candidates == 0 then
-			-- Fallback: SpawnLocation
-			local spawn = workspace:FindFirstChildWhichIsA("SpawnLocation", true)
-			if spawn then return instance_position(spawn) end
-			return nil
-		end
-
-		-- Ambil kandidat dengan priority tertinggi
-		table.sort(candidates, function(a, b) return a.priority > b.priority end)
-		local best = candidates[1]
-
-		-- Pastikan Y position dalam bangunan (tambah offset ke atas)
-		local pos = best.pos
-		return Vector3.new(pos.X, pos.Y + 1.5, pos.Z)
+	local function auto_escape_to_safe_void()
+		local root = get_root()
+		if not root then return false end
+		return pcall(function()
+			root.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+			root.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+			local currentPos = root.Position
+			root.CFrame = CFrame.new(currentPos.X, currentPos.Y - 100, currentPos.Z)
+		end)
 	end
 
 	local function nearest_key_pos(origin)
@@ -1028,7 +931,6 @@ local function create_feature_controllers(state, track, parent_gui)
 				if d < best_d then best_pos, best_d = pos, d end
 			end
 		end
-		-- Juga scan dari ESP key baharu
 		for _, e in ipairs(esp_key_active) do
 			if e.source and e.source.Parent then
 				local pos = instance_position(e.source)
@@ -1041,8 +943,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		return best_pos
 	end
 
-	-- FIX TELEPORT KERTAS KODE:
-	-- Tambah scan dari esp_code_active (ESP system baharu)
 	local function nearest_note_pos(origin)
 		local best_pos, best_d = nil, math.huge
 		for _, note in ipairs(world_cache.notes) do
@@ -1052,7 +952,6 @@ local function create_feature_controllers(state, track, parent_gui)
 				if d < best_d then best_pos, best_d = pos, d end
 			end
 		end
-		-- Scan dari ESP code baharu
 		for _, e in ipairs(esp_code_active) do
 			if e.source and e.source.Parent then
 				local pos = instance_position(e.source)
@@ -1071,7 +970,7 @@ local function create_feature_controllers(state, track, parent_gui)
 		local origin = (root and root.Position) or (cam and cam.CFrame.Position)
 		if not origin then return false end
 		local pos = nil
-		if kind == "Safe Zone"       then pos = find_safe_zone_position()
+		if kind == "Safe Zone"       then return auto_escape_to_safe_void()
 		elseif kind == "Kertas Kode" then pos = nearest_note_pos(origin)
 		elseif kind == "Key Terdekat" then pos = nearest_key_pos(origin)
 		end
@@ -1079,9 +978,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		return teleport_near(pos)
 	end
 
-	-- ===============================================================
-	-- AUTO LOOT — ganti flipflops → coins
-	-- ===============================================================
 	local function find_loot_target(origin)
 		local best, best_d = nil, math.huge
 		local max_range    = 260
@@ -1145,9 +1041,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		task.wait(0.1)
 	end
 
-	-- ===============================================================
-	-- AUTO BUKA KUNCI MANGGA — diperkemaskan
-	-- ===============================================================
 	local function try_auto_unlock_locks(origin, max_dist)
 		if not origin then return end
 		local locks_to_try = {}
@@ -1161,7 +1054,6 @@ local function create_feature_controllers(state, track, parent_gui)
 				end
 			end
 		end
-		-- BARU: scan seluruh workspace untuk prompt "buka kunci" / "mangga" / "open lock"
 		for _, desc in ipairs(workspace:GetDescendants()) do
 			if desc:IsA("ProximityPrompt") and desc.Enabled then
 				local act  = string.lower(tostring(desc.ActionText or ""))
@@ -1174,7 +1066,6 @@ local function create_feature_controllers(state, track, parent_gui)
 				end
 			end
 		end
-		-- deduplicate
 		local seen_lock = {}
 		for _, lock_p in ipairs(locks_to_try) do
 			if not seen_lock[lock_p] then
@@ -1190,18 +1081,13 @@ local function create_feature_controllers(state, track, parent_gui)
 		end
 	end
 
-	-- ===============================================================
-	-- AUTO TOLAK PATUNG — BAHARU
-	-- Mekanik: patung berjalan; bila dekat tekan "Tolak" untuk hancurkan.
-	-- Fix: scan prompt ActionText "Tolak" / "Push" di model yang namanya ada "patung"/"statue".
-	-- ===============================================================
 	local patung_tolak_cd = {}
 	local function auto_tolak_patung_step()
 		if not is_active_session() or not state.auto_tolak_patung or not is_alive() then return end
 		local root = get_root()
 		if not root then return end
 		local origin = root.Position
-		local REACH  = 12  -- patung perlu dekat; range kecil ikut mekanik game
+		local REACH  = 12
 
 		for _, desc in ipairs(workspace:GetDescendants()) do
 			if desc:IsA("ProximityPrompt") and desc.Enabled then
@@ -1234,9 +1120,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		end
 	end
 
-	-- ===============================================================
-	-- AUTO OPEN AND COLLECT — tambah Auto Tolak Patung & fix Coin
-	-- ===============================================================
 	local function auto_open_and_collect_step()
 		if not is_active_session() or not state.auto_open_collect or nearby_interact_busy or not is_alive() then return end
 		local root = get_root()
@@ -1247,7 +1130,6 @@ local function create_feature_controllers(state, track, parent_gui)
 			local origin = root.Position
 			local REACH  = 45
 
-			-- 1. Cabut Papan / Plank
 			for _, desc in ipairs(workspace:GetDescendants()) do
 				if desc:IsA("ProximityPrompt") and desc.Enabled then
 					local act   = string.lower(tostring(desc.ActionText or ""))
@@ -1266,7 +1148,6 @@ local function create_feature_controllers(state, track, parent_gui)
 				end
 			end
 
-			-- 2. Kutip Coin (GANTI selipar) & Item Masak
 			for _, p in ipairs(world_cache.coins or {}) do
 				if p and p.Parent and p.Enabled then
 					local pos = prompt_position(p)
@@ -1296,7 +1177,6 @@ local function create_feature_controllers(state, track, parent_gui)
 				end
 			end
 
-			-- 3. Buka Laci
 			local function try_open_drawer(p)
 				if not p or not p.Parent or not p.Enabled then return end
 				if is_hiding_or_keypad_prompt(p) or is_shop_or_emergency_prompt(p) then return end
@@ -1313,79 +1193,37 @@ local function create_feature_controllers(state, track, parent_gui)
 			for _, p in ipairs(world_cache.drawers or {}) do try_open_drawer(p) end
 			for p, _ in pairs(live_drawer_cache) do try_open_drawer(p) end
 
-			-- 4. Auto Buka Kunci Pintu / Mangga
 			try_auto_unlock_locks(origin, REACH)
 		end)
 		nearby_interact_busy = false
 	end
 
-	-- ===============================================================
-	-- ANTI DIKEJAR — FIX
-	-- Masalah lama: set WalkSpeed = 0 dioverride server dalam masa singkat.
-	-- Fix: gabung WalkSpeed = 0 + CFrame freeze (anchor di tempat) + set MoveToGoal ke posisi semasa.
-	-- ===============================================================
-	local anti_chase_conn = nil
-	local anti_chase_positions = {}  -- simpan posisi anchor setiap twin
+	local auto_teleport_chase_conn = nil
 
-	local function set_anti_chase(enabled)
+	local function set_auto_teleport_chase(enabled)
 		local active = (enabled == true) and is_active_session()
-		state.anti_chase = active
-		if anti_chase_conn then pcall(function() anti_chase_conn:Disconnect() end) anti_chase_conn = nil end
-		anti_chase_positions = {}
+		state.auto_teleport_chase = active
+		if auto_teleport_chase_conn then pcall(function() auto_teleport_chase_conn:Disconnect() end) auto_teleport_chase_conn = nil end
 
 		if active then
-			-- Simpan posisi asal setiap twin sebagai anchor
-			for _, twin in ipairs(world_cache.twins) do
-				if twin and twin.Parent then
-					local root_part = twin.PrimaryPart or twin:FindFirstChildWhichIsA("BasePart", true)
-					if root_part then
-						anti_chase_positions[twin] = root_part.CFrame
-					end
-				end
-			end
+			auto_teleport_chase_conn = track(RunService.Heartbeat:Connect(function()
+				if not is_active_session() or not state.auto_teleport_chase then return end
+				local root = get_root()
+				if not root then return end
 
-			anti_chase_conn = track(RunService.Heartbeat:Connect(function()
-				if not is_active_session() or not state.anti_chase then return end
-				for _, twin in ipairs(world_cache.twins) do
+				local twins = collect_twins_models()
+				for _, twin in ipairs(twins) do
 					if twin and twin.Parent then
-						local root_part = twin.PrimaryPart or twin:FindFirstChildWhichIsA("BasePart", true)
-						local hum = twin:FindFirstChildOfClass("Humanoid")
-
-						-- Freeze WalkSpeed & MoveTo (kaedah utama)
-						if hum then
-							pcall(function()
-								hum.WalkSpeed = 0
-								hum.JumpPower = 0
-							end)
-							if root_part then
-								pcall(function() hum:MoveTo(root_part.Position) end)
-							end
-						end
-
-						-- Freeze CFrame ke posisi asal
-						if root_part then
-							local frozen_cf = anti_chase_positions[twin]
-							if frozen_cf then
-								pcall(function() root_part.CFrame = frozen_cf end)
-							else
-								anti_chase_positions[twin] = root_part.CFrame
-							end
-						end
-
-						-- Reset semua attribute berkaitan chase DAN marked
-						for _, attr in ipairs({
-							"Chasing","IsChasing","Hunting","Chase","Alert","AggroTarget",
-							"Marked","IsMarked","Spotted","Detected","CanSee","Investigating"
-						}) do
-							pcall(function() twin:SetAttribute(attr, false) end)
-						end
-
-						-- Reset attribute pada LocalPlayer juga (flag "ditanda")
-						local char = LocalPlayer.Character
-						if char then
-							for _, attr in ipairs({"Marked","IsMarked","Spotted","Detected","Chased"}) do
-								pcall(function() char:SetAttribute(attr, false) end)
-								pcall(function() LocalPlayer:SetAttribute(attr, false) end)
+						local twin_root = twin.PrimaryPart or twin:FindFirstChildWhichIsA("BasePart", true)
+						if twin_root then
+							local distance = (root.Position - twin_root.Position).Magnitude
+							if distance <= 15 then
+								pcall(function()
+									local current_pos = root.Position
+									root.CFrame = CFrame.new(current_pos.X, -100, current_pos.Z)
+									root.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+								end)
+								break
 							end
 						end
 					end
@@ -1394,9 +1232,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		end
 	end
 
-	-- ===============================================================
-	-- LIGHTING, GRAPHICS, INSTANT HOLD, NOCLIP, SPEED
-	-- ===============================================================
 	local orig_lighting = {
 		Brightness           = Lighting.Brightness,
 		GlobalShadows        = Lighting.GlobalShadows,
@@ -1558,20 +1393,13 @@ local function create_feature_controllers(state, track, parent_gui)
 		end
 	end
 
-	-- ===============================================================
-	-- RESPAWN HANDLER — re-init fitur selepas mati (3 nyawa)
-	-- ===============================================================
 	LocalPlayer.CharacterAdded:Connect(function(char)
 		if state.closed then return end
-		-- Tunggu karakter load sepenuhnya
 		task.wait(1.5)
 		if state.closed then return end
-		-- Reset world_cache (objek mungkin berubah selepas respawn)
 		pcall(scan_world)
-		-- Re-apply fitur yang aktif
-		if state.anti_chase then
-			anti_chase_positions = {}
-			set_anti_chase(true)
+		if state.auto_teleport_chase then
+			set_auto_teleport_chase(true)
 		end
 		if state.speed then
 			local hum = get_humanoid()
@@ -1580,12 +1408,8 @@ local function create_feature_controllers(state, track, parent_gui)
 		if state.noclip then set_noclip(true) end
 		pcall(refresh_active_esp)
 		nearby_interact_busy = false
-		push_toast("Respawn", "Karakter kembali · Fitur aktif semula")
 	end)
 
-	-- ===============================================================
-	-- BACKGROUND LOOPS
-	-- ===============================================================
 	local my_sid = state.session_id
 	task.spawn(function()
 		while not state.closed and state.session_id == my_sid do
@@ -1611,7 +1435,6 @@ local function create_feature_controllers(state, track, parent_gui)
 			task.wait(0.02)
 		end
 	end)
-	-- Loop Auto Tolak Patung
 	task.spawn(function()
 		while not state.closed and state.session_id == my_sid do
 			if state.auto_tolak_patung then pcall(auto_tolak_patung_step) end
@@ -1624,7 +1447,6 @@ local function create_feature_controllers(state, track, parent_gui)
 		state.active_session_id = -1
 		clear_esp_group(nil)
 		if esp_folder and esp_folder.Parent then pcall(function() esp_folder:Destroy() end) end
-		-- Cleanup ESP system baharu
 		for _, e in ipairs(esp_key_active)     do pcall(function() if e.hl then e.hl:Destroy() end end) pcall(function() if e.bb then e.bb:Destroy() end end) end
 		for _, e in ipairs(esp_safe_active)    do pcall(function() if e.hl then e.hl:Destroy() end end) pcall(function() if e.bb then e.bb:Destroy() end end) end
 		for _, e in ipairs(esp_twins_active)   do pcall(function() if e.hl then e.hl:Destroy() end end) end
@@ -1635,55 +1457,17 @@ local function create_feature_controllers(state, track, parent_gui)
 	pcall(scan_world)
 
 	return {
-		refresh_active_esp    = refresh_active_esp,
-		teleport_to_marker    = teleport_to_marker,
-		set_normal_brightness = set_normal_brightness,
-		set_low_graphics      = set_low_graphics,
-		set_instant_hold      = set_instant_hold,
-		set_noclip            = set_noclip,
-		set_speed             = set_speed,
-		set_speed_value       = set_speed_value,
-		set_anti_chase        = set_anti_chase,
-		auto_escape_to_safe   = function()
-			-- Strategi: teleport ke luar boundary map → trigger balik ke Safe Zone
-			local root = get_root()
-			if not root then return false end
-			local pos = root.Position
-			-- Cuba arah mana-mana yang jauh dari pusat map
-			local offsets = {
-				Vector3.new(500, 0, 0),
-				Vector3.new(-500, 0, 0),
-				Vector3.new(0, 0, 500),
-				Vector3.new(0, 0, -500),
-				Vector3.new(500, 0, 500),
-				Vector3.new(-500, 0, -500),
-			}
-			-- Cuba cari boundary (Part transparent besar)
-			local boundary_pos = nil
-			for _, d in ipairs(workspace:GetDescendants()) do
-				if d:IsA("BasePart") and d.Transparency >= 0.9 then
-					local s = d.Size
-					if s.X > 100 or s.Z > 100 then
-						boundary_pos = d.Position
-						break
-					end
-				end
-			end
-			local target
-			if boundary_pos then
-				-- Teleport ke boundary → trigger safezone return
-				target = boundary_pos + Vector3.new(0, 2, 0)
-			else
-				-- Tiada boundary dijumpai: teleport jauh ke tepi
-				target = pos + offsets[1] + Vector3.new(0, 5, 0)
-			end
-			local ok = pcall(function()
-				root.CFrame = CFrame.new(target)
-				root.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
-			end)
-			return ok
-		end,
-		kill_all_features     = kill_all_features,
+		refresh_active_esp         = refresh_active_esp,
+		teleport_to_marker         = teleport_to_marker,
+		set_normal_brightness      = set_normal_brightness,
+		set_low_graphics           = set_low_graphics,
+		set_instant_hold           = set_instant_hold,
+		set_noclip                 = set_noclip,
+		set_speed                  = set_speed,
+		set_speed_value            = set_speed_value,
+		set_auto_teleport_chase    = set_auto_teleport_chase,
+		auto_escape_to_safe        = auto_escape_to_safe_void,
+		kill_all_features          = kill_all_features,
 	}
 end
 
@@ -1715,18 +1499,18 @@ local function build_wathub()
 		esp_twins           = false,
 		esp_key             = false,
 		esp_code_paper      = false,
-		esp_coin            = false,  -- GANTI: esp_flipflop → esp_coin
+		esp_coin            = false,
 		esp_item3           = false,
-		esp_crowbar         = false,  -- BAHARU: ESP Linggis
+		esp_crowbar         = false,
 		auto_loot           = false,
 		loot_drawers        = true,
 		loot_keys           = true,
 		loot_note           = true,
-		loot_coins          = true,   -- GANTI: loot_flipflops → loot_coins
+		loot_coins          = true,
 		loot_walk_mode      = false,
 		auto_open_collect   = false,
-		auto_tolak_patung   = true,   -- default ON
-		anti_chase          = false,
+		auto_tolak_patung   = true,
+		auto_teleport_chase = false,
 		noclip              = false,
 		speed               = false,
 		speed_value         = DEFAULT_SPEED_VALUE,
@@ -1742,7 +1526,6 @@ local function build_wathub()
 	gui.ZIndexBehavior  = Enum.ZIndexBehavior.Sibling
 	gui.Parent          = parent_gui
 
-	-- Toast
 	local toast_holder = Instance.new("Frame")
 	toast_holder.Size               = UDim2.new(0, 260, 1, -20)
 	toast_holder.Position           = UDim2.new(1, -270, 0, 10)
@@ -1806,7 +1589,6 @@ local function build_wathub()
 	local DEFAULT_MAIN_POS    = UDim2.new(0.5, -235, 0.5, -150)
 	local DEFAULT_RESTORE_POS = UDim2.new(0, 18, 0.45, 0)
 
-	-- Main Frame
 	local main = Instance.new("Frame")
 	main.Name             = "MainFrame"
 	main.Size             = UDim2.fromOffset(470, 320)
@@ -1818,7 +1600,6 @@ local function build_wathub()
 	add_corner(main, Theme.CornerLg)
 	add_stroke(main, Theme.OutlineGold, 1.6)
 
-	-- Header
 	local header = Instance.new("Frame")
 	header.Name             = "Header"
 	header.Size             = UDim2.new(1, 0, 0, 38)
@@ -1859,7 +1640,6 @@ local function build_wathub()
 	title.ZIndex         = 4
 	title.Parent         = header
 
-	-- Restore / Float Icon
 	local restore_icon = Instance.new("TextButton")
 	restore_icon.Name             = "FloatRestoreW"
 	restore_icon.Size             = UDim2.fromOffset(44, 44)
@@ -1923,7 +1703,6 @@ local function build_wathub()
 
 	apply_icon_version(ACTIVE_ICON_VERSION)
 
-	-- Min / Close buttons
 	local min_btn = Instance.new("TextButton")
 	min_btn.Size             = UDim2.fromOffset(26, 24)
 	min_btn.Position         = UDim2.new(1, -64, 0.5, -12)
@@ -1950,7 +1729,6 @@ local function build_wathub()
 	close_btn.Parent           = header
 	add_corner(close_btn, Theme.CornerSm)
 
-	-- Draggable
 	local function make_draggable(drag_handle, target_frame, opts)
 		local threshold    = (opts and opts.threshold) or 0
 		local allow_click  = (opts and opts.on_tap) ~= nil
@@ -2022,7 +1800,6 @@ local function build_wathub()
 		if gui and gui.Parent then pcall(function() gui:Destroy() end) end
 	end))
 
-	-- Sidebar
 	local sidebar = Instance.new("ScrollingFrame")
 	sidebar.Name                = "Sidebar"
 	sidebar.Size                = UDim2.new(0, 134, 1, -46)
@@ -2124,7 +1901,6 @@ local function build_wathub()
 		return tab_obj
 	end
 
-	-- UI helpers
 	local function add_header(page, text, order)
 		local lbl = Instance.new("TextLabel")
 		lbl.LayoutOrder       = order
@@ -2452,7 +2228,6 @@ local function build_wathub()
 		return row
 	end
 
-	-- ==================== TABS ====================
 	local home_tab = create_tab("Home", function(page)
 		local n = 0
 		local function step() n += 1 return n end
@@ -2469,7 +2244,7 @@ local function build_wathub()
 		)
 		add_info_card(page,
 			"Panduan Ringkas & Nota",
-			"Tab Main: Anti Dikejar (atas), Teleport Safe Zone, Brightness, Instant Hold, Auto Open & Collect, Auto Tolak Patung (default ON), Auto Loot. Tab ESP: Key/Safe Zone/Twins/Kertas Kode/Linggis. Tab Player: Noclip, Speed.",
+			"Tab Main: Auto Teleport ( Saat Dikejar U&I ), Teleport Safe Zone, Brightness, Instant Hold, Auto Open & Collect, Auto Tolak Patung, Auto Loot. Tab ESP: Key/Safe Zone/Twins/Kertas Kode/Linggis. Tab Player: Noclip, Speed.",
 			step(), 90, false
 		)
 		add_header(page, "Saran, Update & Komuniti", step())
@@ -2479,21 +2254,19 @@ local function build_wathub()
 	create_tab("Main", function(page)
 		local n = 0
 		local function step() n += 1 return n end
-		-- ---- Keselamatan (atas sekali) ----
 		add_header(page, "Keselamatan", step())
-		add_toggle(page, "Anti Dikejar Upin/Ipin", false, step(), function(e)
-			ctrl.set_anti_chase(e)
-			push_toast("Anti Dikejar", e and "Upin & Ipin dibekukan" or "Mati")
+		add_toggle(page, "Auto Teleport ( Saat Dikejar U&I )", false, step(), function(e)
+			ctrl.set_auto_teleport_chase(e)
+			push_toast("Auto Teleport U&I", e and "Aktif (Jarak <= 15 stud -> Void Y -100)" or "Mati")
 		end)
 		add_action_button(page, "Teleport ke Safe Zone", "Teleport", step(), function()
 			local ok = ctrl.auto_escape_to_safe()
 			if ok then
-				push_toast("Teleport", "Menuju luar map → Safe Zone")
+				push_toast("Teleport", "Void drop ke Safe Zone berjaya dicetuskan")
 			else
-				push_toast("Teleport", "Gagal — boundary tidak ditemui")
+				push_toast("Teleport", "Gagal mencetuskan teleport")
 			end
 		end)
-		-- ---- Pencahayaan & Interaksi ----
 		add_header(page, "Pencahayaan & Interaksi", step())
 		add_toggle(page, "Brightness", false, step(), function(e)
 			ctrl.set_normal_brightness(e)
@@ -2511,7 +2284,6 @@ local function build_wathub()
 			state.auto_tolak_patung = e
 			push_toast("Auto Tolak Patung", e and "Patung berdekatan akan ditolak" or "Mati")
 		end)
-		-- ---- Auto Loot ----
 		add_header(page, "Auto Loot", step())
 		add_toggle(page, "Mode Loot (OFF = Teleport / ON = Walk)", false, step(), function(e)
 			state.loot_walk_mode = e
@@ -2526,21 +2298,16 @@ local function build_wathub()
 	create_tab("ESP", function(page)
 		local n = 0
 		local function step() n += 1 return n end
-
 		add_header(page, "Musuh", step())
-		-- ESP Twins — guna NEW_ESP system
 		add_toggle(page, "ESP Upin & Ipin", false, step(), function(e)
 			NEW_ESP.twins_enabled = e
 			esp_set_enabled(esp_twins_active, e)
 		end)
-
 		add_header(page, "Kunci & Kode", step())
-		-- ESP Key — guna NEW_ESP system
 		add_toggle(page, "ESP Key", false, step(), function(e)
 			NEW_ESP.key_enabled = e
 			esp_set_enabled(esp_key_active, e)
 		end)
-		-- ESP Safe Zone — guna NEW_ESP system
 		add_toggle(page, "ESP Safe Zone", false, step(), function(e)
 			NEW_ESP.safe_enabled = e
 			for _, entry in ipairs(esp_safe_active) do
@@ -2554,7 +2321,6 @@ local function build_wathub()
 				end
 			end
 		end)
-		-- ESP Code — guna NEW_ESP system
 		add_toggle(page, "ESP Kertas Kode", false, step(), function(e)
 			NEW_ESP.code_enabled = e
 			for _, entry in ipairs(esp_code_active) do
@@ -2568,7 +2334,6 @@ local function build_wathub()
 				end
 			end
 		end)
-		-- ESP Crowbar/Linggis — BAHARU
 		add_toggle(page, "ESP Linggis", false, step(), function(e)
 			NEW_ESP.crowbar_enabled = e
 			for _, entry in ipairs(esp_crowbar_active) do
@@ -2582,7 +2347,6 @@ local function build_wathub()
 				end
 			end
 		end)
-
 	end)
 
 	create_tab("Player", function(page)
