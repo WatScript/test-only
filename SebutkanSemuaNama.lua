@@ -43,7 +43,7 @@ if old_gui then old_gui:Destroy() end
 -- ==========================================
 local DISCORD_INVITE_LINK = "https://discord.gg/nb8Jq8EKDG"
 local GET_KEY_LINK = "https://work.ink/3cuX/VIPWatHUB" -- Link work.ink (lepas iklan → dapat key)
-local WATFREE_MAX_WORDS = 10
+local WATFREE_MAX_WORDS = 20
 local KEY_SAVE_FILE = "WatHUB_VIP_LockData.json"
 
 -- Masukkan username atau UserId Owner di sini agar otomatis akses WatVIP tanpa Key
@@ -569,6 +569,38 @@ local WordBank = {
     ["Rasa Es Krim"] = {"Cokelat", "Vanilla", "Stroberi", "Mint Cokelat", "Cookies and Cream", "Butterscotch", "Karamel", "Kacang", "Almond", "Pistachio", "Hazelnut", "Tiramisu", "Matcha", "Taro", "Ubi Ungu", "Durian", "Mangga", "Nanas", "Kelapa", "Pandan", "Melon", "Semangka", "Leci", "Rambutan", "Alpukat", "Cokelat Mint", "Rocky Road", "Neapolitan", "Rainbow Sherbet", "Lemon Sorbet", "Blueberry", "Raspberry", "Blackberry", "Cherry", "Peach", "Apricot", "Bubblegum", "Cotton Candy", "Red Velvet", "Cheesecake", "Brownie", "Kit Kat", "Oreo", "Nutella", "Salted Caramel", "Lavender", "Rose", "Jasmine", "Affogato", "Espresso Chip", "Coffee Crunch", "Mocha Almond Fudge", "Java Chip", "Vietnamese Coffee", "Butter Pecan", "Pecan Praline", "Pralines and Cream", "Turtle", "Pecan Turtle", "Southern Pecan", "Honey Lavender", "Earl Grey", "Chai Tea", "Masala Chai", "Cardamom Rose", "Saffron Cardamom", "Paan", "Kulfi Pistachio", "Kulfi Rose", "Kulfi Mango", "Mango Lassi", "Tropical Mango", "Mango Coconut", "Coconut Pandan", "Pandan Gula Melaka", "Gula Melaka Coconut", "Durian Coconut", "Jackfruit Coconut", "Lychee Rose", "Lychee Raspberry", "Passionfruit Mango", "Guava Lime", "Tamarind Chile", "Mango Chili", "Spicy Chocolate", "Mexican Chocolate", "Cinnamon Chocolate", "Aztec Chocolate", "Dark Chocolate Sea Salt", "White Chocolate Raspberry", "White Chocolate Strawberry", "Cookies and Cream Extra", "Birthday Cake", "Funfetti", "Rainbow Sherbet Twist"},
     ["Hal yang Dingin"] = {"Es", "Salju", "Es Batu", "Es Krim", "Kulkas", "Freezer", "AC", "Kipas Angin", "Air Dingin", "Minuman Dingin", "Es Teh", "Es Jeruk", "Es Kelapa", "Air Pegunungan", "Angin Malam", "Embun Pagi", "Embun Beku", "Kabut Dingin", "Kutub Utara", "Antartika", "Puncak Gunung", "Gua Es", "Danau Beku", "Sungai Beku", "Jembatan Beku", "Nitrogen Cair", "Dry Ice", "Helium Cair", "Ruang Angkasa", "Angin Pegunungan", "Hujan Dingin", "Badai Salju", "Hail", "Tornado Dingin", "Kolam Renang", "Laut Dalam", "Gletser", "Iceberg"},
     ["Hal yang Panas"] = {"Api", "Lava", "Magma", "Matahari", "Gurun Pasir", "Kompor", "Oven", "Microwave", "Setrika", "Hair Dryer", "Air Panas", "Uap", "Sauna", "Bak Jacuzzi", "Sup Panas", "Kopi Panas", "Teh Panas", "Wedang Jahe", "Cokelat Panas", "Roti Bakar", "Barbeque", "Lava Panas", "Baja Meleleh", "Las Listrik", "Solder", "Lilin Menyala", "Kembang Api", "Petasan", "Roket", "Mesin Jet", "Knalpot Motor", "Aspal Panas", "Pasir Pantai Siang", "Atap Seng Terik", "Kamar Tanpa Ventilasi", "Kebakaran", "Hutan Terbakar"},
+    ["Hal Yang Menjijikan"] = {
+        "Kotoran", "Tinja", "Feses", "Tahi", "Kotoran Manusia", "Kotoran Hewan", "Kotoran Kucing", "Kotoran Anjing", "Kotoran Burung", "Kotoran Cicak",
+        "Kotoran Tikus", "Kotoran Kecoa", "Kotoran Lalat", "Kotoran Ayam", "Kotoran Sapi", "Kotoran Kambing", "Kotoran Kuda", "Kotoran Babi", "Kotoran Kelelawar", "Guano",
+        "Urine", "Air Kencing", "Air Seni", "Pesing", "Muntah", "Muntahan", "Dahak", "Lendir", "Ingus", "Upil",
+        "Kotoran Hidung", "Kotoran Telinga", "Congek", "Belek", "Kotoran Mata", "Air Liur", "Ludah", "Liur Basi", "Keringat", "Daki",
+        "Kotoran Kuku", "Kotoran Gigi", "Karang Gigi", "Plak Gigi", "Bau Mulut", "Bau Badan", "Bau Kaki", "Bau Ketiak", "Nanah", "Bisul",
+        "Jerawat Pecah", "Komedo", "Darah Kental", "Darah Beku", "Darah Haid", "Kulit Terkelupas", "Ketombe", "Kutu Rambut", "Telur Kutu", "Kutu Busuk",
+        "Tungau", "Caplak", "Cacing", "Cacing Tanah", "Cacing Pita", "Cacing Kremi", "Cacing Gelang", "Cacing Tambang", "Cacing Hati", "Lintah",
+        "Pacet", "Belatung", "Ulat Bangkai", "Larva Lalat", "Kecoa", "Kecoa Terbang", "Lalat Hijau", "Lalat Bangkai", "Tikus Got", "Tikus Comberan",
+        "Kelabang", "Lipan", "Kaki Seribu", "Siput Tanpa Cangkang", "Bekicot Berlendir", "Lendir Siput", "Lendir Belut", "Lendir Ikan", "Bangkai", "Bangkai Tikus",
+        "Bangkai Kucing", "Bangkai Ayam", "Bangkai Ikan", "Bangkai Burung", "Daging Busuk", "Ikan Busuk", "Telur Busuk", "Susu Basi", "Nasi Basi", "Sayur Busuk",
+        "Buah Busuk", "Roti Berjamur", "Makanan Berjamur", "Makanan Basi", "Makanan Kadaluarsa", "Sampah", "Sampah Basah", "Sampah Organik", "Tempat Sampah", "Tong Sampah",
+        "Tumpukan Sampah", "Tempat Pembuangan Akhir", "Air Limbah", "Air Got", "Air Comberan", "Air Selokan", "Lumpur Hitam", "Lumpur Got", "Saluran Mampet", "WC Mampet",
+        "Toilet Kotor", "Toilet Umum Kotor", "Jamban Kotor", "Septic Tank", "Limbah Pabrik", "Limbah Medis", "Popok Bekas", "Pembalut Bekas", "Tisu Bekas Ingus", "Tisu Bekas WC",
+        "Kapas Berdarah", "Perban Bekas", "Kaus Kaki Kotor", "Kaus Kaki Bau", "Sepatu Bau", "Baju Keringat", "Celana Dalam Kotor", "Pakaian Dalam Kotor", "Handuk Lembap Bau", "Spons Cuci Piring Kotor",
+        "Lap Dapur Kotor", "Keset Kotor", "Rambut Rontok di Saluran Air", "Gumpalan Rambut", "Sisa Makanan di Wastafel", "Minyak Jelantah Hitam", "Kerak Kompor", "Jamur Dinding", "Lumut Licin", "Sarang Laba-Laba Berdebu",
+        "Kentut", "Sendawa Bau", "Meludah Sembarangan", "Mengupil", "Menggaruk Pantat", "Tidak Mandi", "Tidak Sikat Gigi", "Gigi Kuning", "Gigi Berlubang Busuk", "Kuku Hitam Panjang",
+        "Kuku Jamuran", "Kaki Kapalan Pecah", "Kutil", "Panu", "Kurap", "Kudis", "Eksim Basah", "Luka Bernanah", "Luka Membusuk", "Gangren",
+        "Amandel Bernanah", "Batu Amandel", "Tonsil Stone", "Sariawan Bernanah", "Keringat Buntet", "Biang Keringat", "Bau Amis", "Bau Busuk", "Bau Menyengat", "Bau Bangkai",
+        "Bau Sampah", "Bau Got", "Bau Pesing", "Bau Tinja", "Bau Kentut", "Bau Telur Busuk", "Bau Ikan Asin Busuk", "Terasi Busuk", "Jengkol", "Petai",
+        "Durian Busuk", "Limbah Dapur", "Sisa Tulang", "Bulu Hidung Panjang", "Jenggot Kotor", "Kumis Kena Makanan", "Mulut Belepotan", "Makan Mengecap", "Muntah di Jalan", "Kencing Sembarangan",
+        "Feces", "Poop", "Vomit", "Puke", "Mucus", "Phlegm", "Booger", "Earwax", "Pus", "Maggot",
+        "Cockroach", "Sewer Rat", "Rotten Meat", "Rotten Egg", "Moldy Bread", "Spoiled Milk", "Sewage", "Sludge", "Garbage", "Trash Juice",
+        "Leachate", "Air Lindi", "Dandruff", "Head Lice", "Tapeworm", "Leech", "Slug", "Slime", "Body Odor", "Bad Breath",
+        "Dirty Toilet", "Clogged Drain", "Used Diaper", "Blood Clot", "Scab", "Boil", "Cyst", "Plaque", "Tartar", "Smegma",
+        "Sweat Stain", "Armpit Sweat", "Foot Fungus", "Athlete Foot", "Ringworm", "Scabies", "Bedbug", "Dust Mite", "Flea", "Tick",
+        "Pinworm", "Roundworm", "Hookworm", "Blowfly", "Housefly", "Fruit Fly", "Drain Fly", "Rotting Corpse", "Carcass", "Roadkill",
+        "Spoiled Food", "Sour Milk", "Curdled Milk", "Rancid Oil", "Mold", "Mildew", "Fungi", "Spit", "Saliva", "Drool",
+        "Snot", "Nasal Discharge", "Eye Crust", "Gunk", "Grime", "Filth", "Scum", "Pond Scum", "Algae Slime", "Grease Trap",
+        "Hairball", "Clogged Sink", "Dirty Sponge", "Dirty Rag", "Stinky Socks", "Dirty Underwear", "Litter Box", "Cat Litter", "Dog Poop", "Bird Poop",
+        "Bat Guano", "Cow Dung", "Manure", "Compost Worms", "Dead Skin", "Callus", "Blister Fluid", "Infected Wound", "Halitosis", "Flatulence"
+    },
 }
 
 local Theme = {
@@ -1676,9 +1708,17 @@ local vip_submitting = false
 
 local function vip_submit_answer(word)
     if not is_vip_unlocked or vip_submitting then return false end
+
+    -- Semak fasa isi jawapan terlebih dahulu (tunggu sehingga TextBox jawapan muncul & kelihatan)
+    local box = find_answer_textbox()
+    if not box or not box.Parent then
+        set_vip_status("Menunggu fasa isi jawaban...", Theme.Muted)
+        return false
+    end
+
     vip_submitting = true
 
-    -- Guna FireServer jika remote ditemui (instant, tanpa mouse)
+    -- Guna FireServer jika remote ditemui (instant, tanpa mouse) setelah fasa isi jawapan aktif
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
         set_vip_status("Kirim: " .. word, Theme.Green)
@@ -1687,13 +1727,6 @@ local function vip_submit_answer(word)
     end
 
     -- Fallback: textbox + button click
-    local box = find_answer_textbox()
-    if not box or not box.Parent then
-        set_vip_status("Menunggu fasa isi jawaban...", Theme.Muted)
-        vip_submitting = false
-        return false
-    end
-
     pcall(function()
         box:CaptureFocus()
         box.Text = ""
