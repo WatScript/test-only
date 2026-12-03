@@ -1698,9 +1698,17 @@ local vip_submitting = false
 
 local function vip_submit_answer(word)
     if not is_vip_unlocked or vip_submitting then return false end
+
+    -- Semak fasa isi jawapan (tunggu TextBox jawapan muncul & kelihatan)
+    local box = find_answer_textbox()
+    if not box or not box.Parent then
+        set_vip_status("Menunggu fasa isi jawaban...", Theme.Muted)
+        return false
+    end
+
     vip_submitting = true
 
-    -- FireServer (primary — works on mobile & PC, no UI interaction needed)
+    -- FireServer (primary — works on mobile & PC, bypass UI terus ke server)
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
         set_vip_status("Kirim: " .. word, Theme.Green)
