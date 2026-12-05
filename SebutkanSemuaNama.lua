@@ -5113,7 +5113,7 @@ local function vip_submit_answer(word)
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
         set_vip_status("Kirim: " .. word, Theme.Green)
-        task.delay(0.06, function() vip_submitting = false end)
+        task.delay(0.15, function() vip_submitting = false end)
         return true
     end
 
