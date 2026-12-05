@@ -5396,7 +5396,7 @@ end)
 
 task.spawn(function()
     while is_running do
-        task.wait(0.25)
+        task.wait(0.10)
         if is_vip_unlocked and vip_auto_answer and not vip_submitting then
             if vip_auto_check then
                 local immediate_cat = scan_raw_category()
