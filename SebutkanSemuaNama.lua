@@ -446,7 +446,7 @@ end
 -- WORDBANK (KATEGORI DAN JAWAPAN TERBAIK)
 -- ==========================================
 local WordBank = {
-    ["Video Games"] = {
+    ["Video Game"] = {
         "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi",
         "Daisy", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo",
         "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa",
@@ -577,7 +577,7 @@ local WordBank = {
         "1UP", "Extra Life", "High Score", "Achievement", "Trophy", "Platinum Trophy", "100 Percent", "New Game Plus",
         "Hard Mode", "Permadeath", "Roguelike Run", "Leaderboard", "Ranked Match", "Casual Match",
     },
-    ["Animals"] = {
+    ["Hewan"] = {
         "Cat", "Dog", "Cow", "Buffalo", "Goat", "Sheep", "Horse", "Elephant",
         "Lion", "Tiger", "Leopard", "Bear", "Panda", "Wolf", "Fox", "Zebra",
         "Giraffe", "Rhinoceros", "Deer", "Kangaroo", "Koala", "Monkey", "Gorilla", "Orangutan",
@@ -602,7 +602,7 @@ local WordBank = {
         "Toad", "Salamander", "Newt", "Axolotl", "Lobster", "Crab", "Shrimp", "Squid",
         "Starfish", "Seahorse", "Snail", "Spider",
     },
-    ["Animals Bigger Than You"] = {
+    ["Hewan Yang Lebih Besar Dari Kamu"] = {
         "Cat", "Dog", "Cow", "Buffalo", "Goat", "Sheep", "Horse", "Elephant",
         "Lion", "Tiger", "Leopard", "Bear", "Panda", "Wolf", "Fox", "Zebra",
         "Giraffe", "Rhinoceros", "Deer", "Kangaroo", "Koala", "Monkey", "Gorilla", "Orangutan",
@@ -669,7 +669,7 @@ local WordBank = {
         "Lamprey", "Tube Worm", "Tardigrade", "African Buffalo", "Dromedary Camel", "Bactrian Camel", "Kodiak Bear", "Giant Panda",
         "Ostrich", "Emu", "Giant Tortoise",
     },
-    ["Animals That Eat Meat"] = {
+    ["Hewan Pemakan Daging"] = {
         "Lion", "Tiger", "Leopard", "Jaguar", "Cheetah", "Panther", "Snow Leopard", "Cougar",
         "Puma", "Lynx", "Bobcat", "Ocelot", "Cat", "Wolf", "Gray Wolf", "Arctic Wolf",
         "Coyote", "Jackal", "Fox", "Red Fox", "Arctic Fox", "Dingo", "African Wild Dog", "Hyena",
@@ -688,7 +688,7 @@ local WordBank = {
         "Velociraptor", "Spinosaurus", "Allosaurus", "Pterodactyl", "Mosasaurus", "Megalodon", "Saber-Toothed Tiger", "Dire Wolf",
         "Goliath Birdeater", "Venus Flytrap",
     },
-    ["Animals That Eat Plants"] = {
+    ["Hewan Pemakan Tumbuhan"] = {
         "Cow", "Sheep", "Goat", "Horse", "Donkey", "Mule", "Zebra", "Giraffe",
         "Elephant", "Rhinoceros", "Hippopotamus", "Deer", "Moose", "Elk", "Reindeer", "Caribou",
         "Antelope", "Gazelle", "Impala", "Wildebeest", "Bison", "Buffalo", "Water Buffalo", "Yak",
@@ -705,7 +705,7 @@ local WordBank = {
         "Proboscis Monkey", "Gelada", "Indri", "Sifaka", "Flying Fox", "Fruit Bat", "Triceratops", "Stegosaurus",
         "Brachiosaurus", "Diplodocus", "Brontosaurus", "Ankylosaurus", "Parasaurolophus", "Iguanodon", "Woolly Mammoth", "Mastodon",
     },
-    ["Animals That Live in the Cold"] = {
+    ["Hewan Yang Hidup di Tempat Dingin"] = {
         "Polar Bear", "Penguin", "Emperor Penguin", "King Penguin", "Adelie Penguin", "Arctic Fox", "Arctic Hare", "Arctic Wolf",
         "Snowy Owl", "Walrus", "Seal", "Harp Seal", "Weddell Seal", "Leopard Seal", "Elephant Seal", "Ringed Seal",
         "Bearded Seal", "Sea Lion", "Narwhal", "Beluga Whale", "Bowhead Whale", "Orca", "Killer Whale", "Humpback Whale",
@@ -721,7 +721,7 @@ local WordBank = {
         "Llama", "Alpaca", "Vicuna", "Guanaco", "Snow Monkey", "Japanese Macaque", "Red-Crowned Crane", "Steller's Sea Eagle",
         "Woolly Mammoth", "Woolly Rhinoceros", "Tardigrade", "Ice Worm", "Springtail", "Bumblebee",
     },
-    ["Animals With Fur"] = {
+    ["Hewan Berbulu"] = {
         "Cat", "Dog", "Rabbit", "Bear", "Lion", "Tiger", "Wolf", "Fox",
         "Squirrel", "Hamster", "Guinea Pig", "Mouse", "Rat", "Ferret", "Chinchilla", "Sheep",
         "Goat", "Horse", "Cow", "Alpaca", "Llama", "Camel", "Monkey", "Gorilla",
@@ -740,7 +740,7 @@ local WordBank = {
         "Canary", "Lovebird", "Budgerigar", "Cockatiel", "Macaw", "Bumblebee", "Tarantula", "Woolly Bear Caterpillar",
         "Moth", "Poodle",
     },
-    ["Animals With Stripes or Spots"] = {
+    ["Hewan Bergaris atau Berbintik"] = {
         "Cat", "Dog", "Cow", "Buffalo", "Goat", "Sheep", "Horse", "Elephant",
         "Lion", "Tiger", "Leopard", "Bear", "Panda", "Wolf", "Fox", "Zebra",
         "Giraffe", "Rhinoceros", "Deer", "Kangaroo", "Koala", "Monkey", "Gorilla", "Orangutan",
@@ -829,7 +829,7 @@ local WordBank = {
         "Tiger Shark", "Spotted Eagle Ray", "Ladybug", "Bengal Cat", "Tabby Cat", "Spotted Salamander", "Striped Skunk", "Tiger Beetle",
         "Monarch Butterfly", "Painted Turtle", "Eastern Chipmunk", "Ground Squirrel", "Bongo",
     },
-    ["Anime Characters"] = {
+    ["Karakter Anime"] = {
         "Naruto Uzumaki", "Monkey D. Luffy", "Son Goku", "Sasuke Uchiha", "Eren Yeager", "Light Yagami", "Gojo Satoru", "Tanjiro Kamado",
         "Levi Ackerman", "Itadori Yuji", "Killua Zoldyck", "Gon Freecss", "Edward Elric", "Megumi Fushiguro", "Natsuki Subaru", "Rudeus Greyrat",
         "Kakashi Hatake", "Roronoa Zoro", "Vegeta", "Mikasa Ackerman", "Nezuko Kamado", "L Lawliet", "Rem", "Emilia",
@@ -854,7 +854,7 @@ local WordBank = {
         "Erwin Smith", "Hange Zoe", "Reiner Braun", "Zeke Yeager", "Annie Leonhart", "Historia Reiss", "Sasha Blouse", "Connie Springer",
         "Jean Kirstein", "Meliodas", "Ban", "Escanor",
     },
-    ["Apps"] = {
+    ["Aplikasi"] = {
         "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek",
         "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord",
         "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut",
@@ -875,7 +875,7 @@ local WordBank = {
         "Stripe", "Wise", "Revolut", "Coinbase", "Binance", "Robinhood", "TradingView", "MetaTrader",
         "Strava", "MyFitnessPal", "Headspace", "Calm", "Fitbit", "Tinder",
     },
-    ["Bad Habits"] = {
+    ["Kebiasaan Buruk"] = {
         "Procrastination", "Nail Biting", "Smoking", "Vaping", "Oversleeping", "Staying Up Late", "Skipping Breakfast", "Eating Junk Food",
         "Overeating", "Binge Watching", "Doomscrolling", "Phone Addiction", "Gaming Addiction", "Gambling", "Lying", "Cheating",
         "Stealing", "Gossiping", "Complaining", "Interrupting Others", "Being Late", "Tardiness", "Laziness", "Slouching",
@@ -890,7 +890,7 @@ local WordBank = {
         "Drinking Too Much Soda", "Eating Too Much Sugar", "Snacking at Night", "Not Drinking Enough Water", "Not Exercising", "Sitting Too Long", "Not Wearing Sunscreen", "Sleeping with Makeup On",
         "Not Flossing", "Skipping Brushing Teeth", "Biting Lips", "Rubbing Eyes",
     },
-    ["Bedtime Routine"] = {
+    ["Rutinitas Sebelum Tidur"] = {
         "Brushing Teeth", "Washing Face", "Taking a Shower", "Taking a Bath", "Skincare", "Putting on Pajamas", "Turning Off Lights", "Setting an Alarm",
         "Charging Phone", "Reading a Book", "Praying", "Meditating", "Stretching", "Drinking Water", "Drinking Warm Milk", "Drinking Herbal Tea",
         "Locking Doors", "Closing Curtains", "Closing Windows", "Turning on the Fan", "Turning on the Air Conditioner", "Fluffing Pillows", "Getting Under the Covers", "Listening to Music",
@@ -902,7 +902,7 @@ local WordBank = {
         "Putting on Eye Mask", "Putting in Earplugs", "Turning on Humidifier", "Closing the Bedroom Door", "Checking the Thermostat", "Turning off the TV", "Turning off the Computer", "Dimming the Lights",
         "Deep Breathing", "Progressive Muscle Relaxation", "Counting Sheep", "Daydreaming", "Reflecting on the Day", "Practicing Gratitude", "Yawning", "Closing Eyes",
     },
-    ["Birds"] = {
+    ["Burung"] = {
         "Eagle", "Pigeon", "Peacock", "Flamingo", "Penguin", "Cockatoo", "Bird of Paradise", "Cassowary",
         "Stork", "Crow", "Owl", "Canary", "Lovebird", "Parrot", "Myna", "Dove",
         "Bulbul", "Sparrow", "Quail", "Chicken", "Duck", "Goose", "Turkey", "Seagull",
@@ -923,7 +923,7 @@ local WordBank = {
         "Coot", "Moorhen", "Grebe", "Loon", "Pheasant", "Peafowl", "Grouse", "Partridge",
         "Ptarmigan", "Guinea Fowl", "Budgerigar", "Cockatiel", "Conure", "African Grey Parrot",
     },
-    ["Body Parts"] = {
+    ["Bagian Tubuh"] = {
         "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek",
         "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest",
         "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand",
@@ -945,7 +945,7 @@ local WordBank = {
         "Abdomen", "Navel", "Belly Button", "Groin", "Hamstring", "Quadriceps", "Achilles Tendon", "Arch",
         "Instep", "Big Toe", "Pinky Toe", "Toenail", "Fingernail", "Cuticle", "Pore", "Sweat Gland",
     },
-    ["Boys' Names"] = {
+    ["Nama Laki-Laki"] = {
         "Muhammad", "Ahmad", "Rizky", "Farhan", "Daffa", "Rafi", "Bagas", "Ilham",
         "Hafiz", "Naufal", "Satria", "Taufik", "Ardian", "Gilang", "Hakim", "Iqbal",
         "Arief", "Dimas", "Fajar", "Danu", "Bima", "Reza", "Kevin", "Adrian",
@@ -972,7 +972,7 @@ local WordBank = {
         "Charlie", "Harry", "Max", "Toby", "Felix", "Hugo", "Louis", "Jude",
         "Seb", "Finn", "Rory", "Callum", "Lachlan", "Hamish", "Angus", "Ewan",
     },
-    ["Brands"] = {
+    ["Merek"] = {
         "Nike", "Adidas", "Apple", "Samsung", "Sony", "Toyota", "Honda", "Coca-Cola",
         "McDonald's", "Google", "Microsoft", "Amazon", "Tesla", "Louis Vuitton", "Gucci", "Rolex",
         "Puma", "Reebok", "New Balance", "Vans", "Converse", "H&M", "Zara", "Uniqlo",
@@ -999,7 +999,7 @@ local WordBank = {
         "Chick-fil-A", "Popeyes", "Chipotle", "Boeing", "Airbus", "SpaceX", "Caterpillar", "John Deere",
         "3M", "General Electric", "IBM", "Oracle", "Adobe", "Salesforce", "Cisco", "Zoom",
     },
-    ["Buildings and Places"] = {
+    ["Gedung dan Tempat"] = {
         "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station",
         "Airport", "Harbor", "Church", "Mosque", "Temple", "Museum", "Library", "Hotel",
         "Restaurant", "Office", "Factory", "Warehouse", "Prison", "Palace", "Fortress", "Tower",
@@ -1021,7 +1021,7 @@ local WordBank = {
         "Power Plant", "Refinery", "Foundry", "Sawmill", "Brewery", "Winery", "Distillery", "Slaughterhouse",
         "Hangar", "Depot", "Subway Station", "Tollbooth", "Border Checkpoint", "Rest Stop", "Parking Garage", "Car Wash",
     },
-    ["Capital Cities"] = {
+    ["Ibu Kota"] = {
         "Jakarta", "Tokyo", "Seoul", "Beijing", "Bangkok", "Singapore", "Kuala Lumpur", "Manila",
         "Hanoi", "Phnom Penh", "Vientiane", "Naypyidaw", "Dhaka", "New Delhi", "Islamabad", "Kabul",
         "Kathmandu", "Colombo", "Thimphu", "Male", "London", "Paris", "Berlin", "Rome",
@@ -1047,7 +1047,7 @@ local WordBank = {
         "Yaounde", "Libreville", "Brazzaville", "Malabo", "Sao Tome", "Conakry", "Freetown", "Monrovia",
         "Yamoussoukro", "Lome", "Porto-Novo", "Banjul", "Bissau", "Praia",
     },
-    ["Car Brands"] = {
+    ["Merek Mobil"] = {
         "Toyota", "Honda", "BMW", "Mercedes-Benz", "Audi", "Ford", "Hyundai", "Kia",
         "Nissan", "Porsche", "Ferrari", "Tesla", "Mazda", "Suzuki", "Lexus", "Subaru",
         "Jeep", "Jaguar", "Lamborghini", "Rolls-Royce", "Aston Martin", "Bugatti", "Bentley", "Maserati",
@@ -1069,7 +1069,7 @@ local WordBank = {
         "Maruti Suzuki", "Force Motors", "Hindustan Motors", "Bajaj", "UAZ", "GAZ", "Kamaz", "ZAZ",
         "Tatra", "Zastava", "Yugo", "FSO", "Trabant", "Wartburg", "Borgward", "Saleen",
     },
-    ["Cartoon Characters"] = {
+    ["Karakter Kartun"] = {
         "SpongeBob SquarePants", "Patrick Star", "Squidward Tentacles", "Sandy Cheeks", "Mr. Krabs", "Plankton", "Doraemon", "Nobita",
         "Shizuka", "Giant", "Suneo", "Tom", "Jerry", "Upin", "Ipin", "BoBoiBoy",
         "Mickey Mouse", "Minnie Mouse", "Donald Duck", "Daisy Duck", "Goofy", "Pluto", "Bugs Bunny", "Daffy Duck",
@@ -1096,7 +1096,7 @@ local WordBank = {
         "Eda Clawthorne", "Amity Blight", "Anne Boonchuy", "Sprig Plantar", "Bluey", "Bingo", "Bandit", "Chilli",
         "Peppa Pig", "George Pig", "Dora", "Boots", "Swiper", "Chase", "Marshall", "Skye",
     },
-    ["Cartoons and TV Shows"] = {
+    ["Kartun dan Acara TV"] = {
         "SpongeBob SquarePants", "Doraemon", "Tom and Jerry", "Upin & Ipin", "BoBoiBoy", "Naruto", "Dragon Ball Z", "One Piece",
         "Avatar: The Last Airbender", "Adventure Time", "Regular Show", "Gravity Falls", "Steven Universe", "The Amazing World of Gumball", "Teen Titans", "Ben 10",
         "The Powerpuff Girls", "Dexter's Laboratory", "Phineas and Ferb", "Kim Possible", "We Bare Bears", "Clarence", "Uncle Grandpa", "Rick and Morty",
@@ -1118,7 +1118,7 @@ local WordBank = {
         "The X-Files", "Twin Peaks", "Buffy the Vampire Slayer", "Charmed", "Smallville", "Arrow", "The Flash", "Daredevil",
         "The Punisher", "Loki", "WandaVision", "Moon Knight", "Andor", "The Clone Wars", "Rebels", "SpongeBob",
     },
-    ["Chores"] = {
+    ["Pekerjaan Rumah"] = {
         "Doing Laundry", "Ironing Clothes", "Sweeping", "Mopping", "Washing Dishes", "Cooking", "Grocery Shopping", "Cleaning the Bathroom",
         "Cleaning the Kitchen", "Taking Out the Trash", "Watering Plants", "Mowing the Lawn", "Weeding", "Cleaning Windows", "Cleaning Mirrors", "Making the Bed",
         "Folding Clothes", "Putting Away Clothes", "Organizing the Closet", "Cleaning the Refrigerator", "Cleaning the Air Conditioner", "Cleaning the Fan", "Cleaning the Sofa", "Vacuuming the Carpet",
@@ -1133,7 +1133,7 @@ local WordBank = {
         "Cleaning the Fish Tank", "Cleaning Birdcages", "Decluttering", "Donating Old Clothes", "Repairing Faucets", "Unclogging Drains", "Testing Smoke Detectors", "Replacing Air Filters",
         "Sweeping the Garage", "Organizing Tools", "Polishing Silver", "Washing Windowsills",
     },
-    ["Clothing Types"] = {
+    ["Jenis Pakaian"] = {
         "T-Shirt", "Shirt", "Skirt", "Jacket", "Hoodie", "Sweater", "Gown", "Suit",
         "Vest", "Blouse", "Tie", "Belt", "Uniform", "Robe", "Jeans", "Sarong",
         "Blazer", "Coat", "Trousers", "Shorts", "Track Pants", "Pajamas", "Polo Shirt", "Socks",
@@ -1155,7 +1155,7 @@ local WordBank = {
         "Panties", "Slip", "Nightgown", "Onesie", "Kigurumi", "Cap", "Beanie", "Fedora",
         "Beret", "Sun Hat", "Cowboy Hat", "Mittens", "Bandana", "Suspenders", "Cummerbund", "Cravat",
     },
-    ["Colors"] = {
+    ["Warna"] = {
         "Red", "Blue", "Yellow", "Green", "Black", "White", "Orange", "Purple",
         "Brown", "Gray", "Gold", "Silver", "Pink", "Light Blue", "Dark Blue", "Light Green",
         "Dark Green", "Dark Red", "Bright Yellow", "Dark Gray", "Off-White", "Teal", "Sky Blue", "Turquoise",
@@ -1175,7 +1175,7 @@ local WordBank = {
         "Pewter", "Platinum", "Pearl", "Champagne", "Alabaster", "Eggshell", "Ecru", "Onyx",
         "Obsidian", "Ebony", "Sable", "Raven",
     },
-    ["Compliments"] = {
+    ["Pujian"] = {
         "Smart", "Beautiful", "Handsome", "Kind", "Friendly", "Generous", "Honest", "Brave",
         "Strong", "Funny", "Creative", "Talented", "Hardworking", "Diligent", "Polite", "Respectful",
         "Thoughtful", "Caring", "Compassionate", "Empathetic", "Patient", "Calm", "Cheerful", "Optimistic",
@@ -1195,7 +1195,7 @@ local WordBank = {
         "Perceptive", "Intuitive", "Resourceful", "Versatile", "Adaptable", "Flexible", "Cooperative", "Team Player",
         "Leader", "Role Model", "Hero", "Legend",
     },
-    ["Countries"] = {
+    ["Negara"] = {
         "Indonesia", "Malaysia", "Japan", "South Korea", "China", "India", "Thailand", "Singapore",
         "Philippines", "Vietnam", "United States", "United Kingdom", "France", "Germany", "Italy", "Spain",
         "Brazil", "Australia", "Canada", "Russia", "Turkey", "Egypt", "Saudi Arabia", "United Arab Emirates",
@@ -1221,7 +1221,7 @@ local WordBank = {
         "Eritrea", "Eswatini", "Gabon", "Gambia", "Guinea", "Guinea-Bissau", "Lesotho", "Malawi",
         "Mauritania", "Mauritius", "Sao Tome and Principe", "Seychelles", "Sierra Leone", "South Sudan",
     },
-    ["Crunchy Foods"] = {
+    ["Makanan Renyah"] = {
         "Potato Chips", "Tortilla Chips", "Corn Chips", "Crackers", "Pretzels", "Popcorn", "French Fries", "Fried Chicken",
         "Chicken Nuggets", "Onion Rings", "Mozzarella Sticks", "Tempura", "Spring Roll", "Egg Roll", "Wonton", "Samosa",
         "Taco Shell", "Nachos", "Croutons", "Toast", "Biscotti", "Wafer", "Cookies", "Chocolate Chip Cookie",
@@ -1237,7 +1237,7 @@ local WordBank = {
         "Strudel", "Puff Pastry", "Churros", "Funnel Cake", "Fried Fish", "Fish Sticks", "Calamari", "Fried Shrimp",
         "Soft-Shell Crab", "Crispy Tofu", "Fried Shallots", "Fried Garlic", "Crispy Duck", "Roast Pork Skin",
     },
-    ["Desserts"] = {
+    ["Makanan Penutup"] = {
         "Ice Cream", "Pudding", "Chocolate Cake", "Donut", "Waffle", "Pancake", "Sponge Cake", "Shaved Ice",
         "Cream Puff", "Tart", "Mochi", "Chocolate Pudding", "Mango Pudding", "Vanilla Ice Cream", "Strawberry Ice Cream", "Tiramisu",
         "Brownies", "Macaron", "Cheesecake", "Apple Pie", "Crepe", "Churros", "Profiterole", "Creme Brulee",
@@ -1259,7 +1259,7 @@ local WordBank = {
         "Toffee", "Brittle", "Halva", "Turkish Delight", "Loukoumades", "Gulab Jamun", "Jalebi", "Kheer",
         "Rasmalai", "Alfajores", "Dulce de Leche", "Brigadeiro", "Chocoflan", "Pastel de Nata", "Kouign-Amann", "Galette",
     },
-    ["Drinks"] = {
+    ["Minuman"] = {
         "Water", "Tea", "Coffee", "Milk", "Orange Juice", "Mango Juice", "Soda", "Sweet Iced Tea",
         "Milk Coffee", "Green Tea", "Cappuccino", "Latte", "Americano", "Espresso", "Matcha Latte", "Lemon Tea",
         "Pulled Tea", "Coconut Water", "Smoothie", "Apple Juice", "Avocado Juice", "Chocolate Milk", "Strawberry Milk", "Iced Orange Juice",
@@ -1280,7 +1280,7 @@ local WordBank = {
         "Hemp Milk", "Buttermilk", "Chocolate Shake", "Vanilla Shake", "Strawberry Shake", "Oreo Milkshake", "Malted Milk", "Horchata",
         "Agua Fresca", "Kvass", "Barley Water", "Slushie", "Icee", "Virgin Mojito",
     },
-    ["Electronics"] = {
+    ["Elektronik"] = {
         "Television", "Laptop", "Smartphone", "Tablet", "Refrigerator", "Washing Machine", "Air Conditioner", "Fan",
         "Iron", "Microwave", "Speaker", "Camera", "Printer", "Projector", "Smartwatch", "Vacuum Cleaner",
         "Hair Dryer", "Router", "Power Bank", "Water Dispenser", "Hard Drive", "Flash Drive", "Headset", "Earphones",
@@ -1300,7 +1300,7 @@ local WordBank = {
         "Pressure Cooker", "Waffle Maker", "Sandwich Maker", "Juicer", "Induction Cooktop", "Range Hood", "Garbage Disposal", "Water Heater",
         "Smoke Detector", "Doorbell", "Intercom", "Smart Scale",
     },
-    ["Emotions"] = {
+    ["Emosi"] = {
         "Happy", "Sad", "Angry", "Scared", "Anxious", "Shy", "Love", "Hate",
         "Bored", "Annoyed", "Jealous", "Relaxed", "Joyful", "Blissful", "Nostalgic", "Panicked",
         "Relieved", "Satisfied", "Proud", "Surprised", "Excited", "Disappointed", "Irritated", "Worried",
@@ -1321,7 +1321,7 @@ local WordBank = {
         "Arrogant", "Smug", "Superior", "Contempt", "Scorn", "Disdain", "Loathing", "Resentment",
         "Bitterness", "Hostility", "Rage", "Wrath", "Outrage", "Exasperated",
     },
-    ["Excuses for Being Late"] = {
+    ["Alasan Terlambat"] = {
         "Heavy Traffic", "Missed the Bus", "Train Delay", "Flat Tire", "Car Trouble", "Road Closure", "Bad Weather", "Heavy Rain",
         "Flooded Road", "Overslept", "Alarm Did Not Ring", "Power Outage", "Phone Battery Died", "Lost My Keys", "Could Not Find My Shoes", "Forgot My Bag",
         "Long Queue", "Delayed Appointment", "Family Emergency", "Had to Help a Family Member", "Pet Got Out", "Childcare Delay", "Wrong Bus", "Bus Broke Down",
@@ -1329,7 +1329,7 @@ local WordBank = {
         "Clock Was Wrong", "Could Not Find Parking", "Elevator Was Broken", "Building Security Check", "Slow Internet", "Computer Would Not Start", "Printer Jam", "Had to Finish an Assignment",
         "Last-Minute Meeting",
     },
-    ["Exercises"] = {
+    ["Olahraga"] = {
         "Running", "Jogging", "Sprinting", "Walking", "Swimming", "Cycling", "Weightlifting", "Push-Ups",
         "Sit-Ups", "Pull-Ups", "Squats", "Lunges", "Plank", "Burpees", "Jumping Jacks", "Jump Rope",
         "Yoga", "Pilates", "Stretching", "Aerobics", "Zumba", "Dancing", "Boxing", "Kickboxing",
@@ -1349,7 +1349,7 @@ local WordBank = {
         "Tai Chi", "Qigong", "Barre", "Step Aerobics", "Kickball", "Dodgeball", "Ultimate Frisbee", "Disc Golf",
         "Pickleball", "Padel", "Squash", "Racquetball",
     },
-    ["Expensive Things"] = {
+    ["Barang Mahal"] = {
         "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island",
         "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Ruby", "Emerald", "Rolex Watch",
         "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini",
@@ -1368,7 +1368,7 @@ local WordBank = {
         "Sports Team", "Record Label", "Movie Studio", "Tech Company", "Bank", "Vineyard", "Ranch", "Estate",
         "Chateau", "Ski Chalet",
     },
-    ["Fast Food Restaurants"] = {
+    ["Restoran Cepat Saji"] = {
         "McDonald's", "KFC", "Burger King", "Pizza Hut", "Domino's Pizza", "Subway", "A&W", "Wendy's",
         "Popeyes", "Jollibee", "Taco Bell", "Wingstop", "Dairy Queen", "Texas Chicken", "Carl's Jr.", "Shake Shack",
         "Five Guys", "Hardee's", "Panda Express", "Yoshinoya", "Starbucks", "Chatime", "Gong Cha", "Tiger Sugar",
@@ -1388,7 +1388,7 @@ local WordBank = {
         "Rita's Italian Ice", "Menchie's", "Pinkberry", "Sweet Frog", "TCBY", "Yogurtland", "Boba Guys", "Kung Fu Tea",
         "CoCo Fresh Tea", "Sharetea", "The Alley", "Bonchon",
     },
-    ["Fictional Creatures"] = {
+    ["Makhluk Fiksi"] = {
         "Dragon", "Phoenix", "Unicorn", "Griffin", "Pegasus", "Minotaur", "Kraken", "Leviathan",
         "Hydra", "Cerberus", "Basilisk", "Vampire", "Werewolf", "Medusa", "Centaur", "Banshee",
         "Golem", "Elf", "Dwarf", "Mermaid", "Fairy", "Genie", "Yeti", "Bigfoot",
@@ -1414,7 +1414,7 @@ local WordBank = {
         "Barghest", "Grim", "Cu Sith", "Cait Sith", "Nekomata", "Bakeneko", "Inugami", "Kamaitachi",
         "Tsukumogami", "Nurarihyon", "Umi Bozu", "Gashadokuro", "Jorogumo", "Yuki-onna",
     },
-    ["Flowers and Plants"] = {
+    ["Bunga dan Tanaman"] = {
         "Rose", "Jasmine", "Orchid", "Sunflower", "Tulip", "Cactus", "Rafflesia", "Edelweiss",
         "Lavender", "Cherry Blossom", "Frangipani", "Ylang-Ylang", "Lotus", "Dahlia", "Chrysanthemum", "Aster",
         "Fern", "Aloe Vera", "Bonsai", "Bougainvillea", "Desert Rose", "Banyan Tree", "Bamboo", "Grass",
@@ -1435,7 +1435,7 @@ local WordBank = {
         "Eucalyptus", "Willow Tree", "Maple Tree", "Birch Tree", "Redwood Tree", "Sequoia", "Cedar Tree", "Cypress Tree",
         "Spruce Tree", "Fir Tree", "Baobab Tree", "Acacia Tree", "Olive Tree", "Fig Tree",
     },
-    ["Foods"] = {
+    ["Makanan"] = {
         "Fried Rice", "Fried Noodles", "Chicken Satay", "Meatballs", "Chicken Soup", "Beef Rendang", "Gado-Gado", "Padang Rice",
         "Fried Chicken", "Grilled Chicken", "Fried Catfish", "Stir-Fried Vegetables", "Coconut Rice", "Chicken Porridge", "Rice Cake", "Fried Tofu",
         "Fried Tempeh", "Black Beef Soup", "Jackfruit Stew", "Fish Cake", "Stuffed Pancake", "Yellow Rice", "Grilled Fish", "Soup",
@@ -1456,7 +1456,7 @@ local WordBank = {
         "Peking Duck", "Sweet and Sour Pork", "Kung Pao Chicken", "Mapo Tofu", "Fried Calamari", "Grilled Salmon", "Tuna Steak", "Crab Cakes",
         "Shrimp Scampi", "Jambalaya", "Gumbo", "Chili", "Cornbread", "Beef Wellington",
     },
-    ["Foods That Come in a Can"] = {
+    ["Makanan Kaleng"] = {
         "Fried Rice", "Fried Noodles", "Chicken Satay", "Meatballs", "Chicken Soup", "Beef Rendang", "Gado-Gado", "Padang Rice",
         "Fried Chicken", "Grilled Chicken", "Fried Catfish", "Stir-Fried Vegetables", "Coconut Rice", "Chicken Porridge", "Rice Cake", "Fried Tofu",
         "Fried Tempeh", "Black Beef Soup", "Jackfruit Stew", "Fish Cake", "Stuffed Pancake", "Yellow Rice", "Grilled Fish", "Soup",
@@ -1509,7 +1509,7 @@ local WordBank = {
         "Canned Beetroot", "Canned Pumpkin", "Canned Spinach", "Canned Chickpeas", "Canned Lentils", "Canned Kidney Beans", "Canned Black Beans", "Canned Artichokes",
         "Canned Asparagus", "Canned Baby Corn", "Canned Bamboo Shoots", "Canned Water Chestnuts", "Canned Clams", "Canned Oysters", "Canned Crab Meat", "Canned Pasta",
     },
-    ["Foods You Can Fry"] = {
+    ["Makanan Yang Bisa Digoreng"] = {
         "Fried Rice", "Fried Noodles", "Chicken Satay", "Meatballs", "Chicken Soup", "Beef Rendang", "Gado-Gado", "Padang Rice",
         "Fried Chicken", "Grilled Chicken", "Fried Catfish", "Stir-Fried Vegetables", "Coconut Rice", "Chicken Porridge", "Rice Cake", "Fried Tofu",
         "Fried Tempeh", "Black Beef Soup", "Jackfruit Stew", "Fish Cake", "Stuffed Pancake", "Yellow Rice", "Grilled Fish", "Soup",
@@ -1552,7 +1552,7 @@ local WordBank = {
         "French Toast", "Crepes", "Beignets", "Fried Dumplings", "Fried Wontons", "Fried Rice Cakes", "Fried Cassava", "Fried Sweet Potato",
         "Fried Sausages",
     },
-    ["Foods You Eat With a Spoon"] = {
+    ["Makanan Yang Dimakan Pakai Sendok"] = {
         "Soup", "Chicken Soup", "Tomato Soup", "Vegetable Soup", "Miso Soup", "Clam Chowder", "Stew", "Beef Stew",
         "Chili", "Curry", "Porridge", "Oatmeal", "Cereal", "Yogurt", "Ice Cream", "Pudding",
         "Jell-O", "Custard", "Mousse", "Gelato", "Sorbet", "Frozen Yogurt", "Applesauce", "Mashed Potatoes",
@@ -1568,7 +1568,7 @@ local WordBank = {
         "Tikka Masala", "Vindaloo", "Congee", "Soft-Boiled Egg", "Scrambled Eggs", "Cottage Cheese", "Ricotta", "Sour Cream",
         "Whipped Cream", "Peanut Butter", "Nutella", "Honey", "Jam", "Baby Food",
     },
-    ["Foods You Eat With Your Hands"] = {
+    ["Makanan Yang Dimakan Pakai Tangan"] = {
         "Burger", "Pizza", "French Fries", "Fried Chicken", "Chicken Wings", "Chicken Nuggets", "Sandwich", "Hot Dog",
         "Taco", "Burrito", "Quesadilla", "Nachos", "Chips", "Popcorn", "Cookies", "Donut",
         "Cupcake", "Muffin", "Brownie", "Croissant", "Bagel", "Toast", "Pretzel", "Crackers",
@@ -1587,7 +1587,7 @@ local WordBank = {
         "Deviled Eggs", "Cheese Cubes", "String Cheese", "Jerky", "Beef Jerky", "Bacon", "Sausage", "Shrimp",
         "Crab Legs", "Lobster Tail",
     },
-    ["Fruits and Vegetables"] = {
+    ["Buah dan Sayuran"] = {
         "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot",
         "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan",
         "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple",
@@ -1608,7 +1608,7 @@ local WordBank = {
         "Acorn Squash", "Spaghetti Squash", "Yellow Squash", "Jalapeno", "Habanero", "Cayenne Pepper", "Serrano Pepper", "Poblano Pepper",
         "Ghost Pepper", "Carolina Reaper", "Snap Pea", "Snow Pea", "Lima Bean", "Rhubarb",
     },
-    ["Furniture"] = {
+    ["Furnitur"] = {
         "Sofa", "Chair", "Dining Table", "Office Desk", "Study Desk", "Wardrobe", "Bookcase", "Bookshelf",
         "Bed Frame", "Mattress", "Nightstand", "Dressing Table", "Standing Mirror", "TV Stand", "Media Console", "Cabinet",
         "Sideboard", "Bench", "Recliner", "Coffee Table", "End Table", "Bar Table", "Bar Stool", "Bean Bag",
@@ -1629,7 +1629,7 @@ local WordBank = {
         "Secretary Desk", "Drafting Table", "Standing Desk", "Corner Desk", "Reception Desk", "Cubicle", "Locker", "Safe",
         "Gun Safe", "Storage Cabinet", "Utility Cart", "Rolling Cart", "Shelving Unit", "Wall Shelf",
     },
-    ["Gems, Rocks and Metals"] = {
+    ["Batu Permata dan Logam"] = {
         "Diamond", "Gold", "Silver", "Copper", "Iron", "Platinum", "Sapphire", "Ruby",
         "Emerald", "Jade", "Pearl", "Agate", "Opal", "Brass", "Bronze", "Aluminum",
         "Amethyst", "Turquoise", "Marble", "Granite", "Tin", "Zinc", "Nickel", "Titanium",
@@ -1651,7 +1651,7 @@ local WordBank = {
         "Thorium", "Neodymium", "Cerium", "Lanthanum", "Gallium", "Indium", "Bismuth", "Antimony",
         "Tellurium", "Selenium", "Arsenic", "Germanium", "Cadmium", "Vanadium", "Molybdenum", "Zirconium",
     },
-    ["Girls' Names"] = {
+    ["Nama Perempuan"] = {
         "Siti", "Aisyah", "Fatimah", "Zahra", "Nabila", "Aulia", "Kirana", "Jasmine",
         "Clarissa", "Laras", "Tasya", "Ayu", "Putri", "Nadia", "Dina", "Rina",
         "Salsa", "Maya", "Citra", "Nisa", "Bella", "Dewi", "Fitri", "Hana",
@@ -1678,7 +1678,7 @@ local WordBank = {
         "Maisie", "Isla", "Esme", "Imogen", "Harriet", "Beatrice", "Eloise", "Genevieve",
         "Margot", "Gemma", "Tessa", "Vera", "Celine", "Celeste", "Camille", "Daphne",
     },
-    ["Hairstyles"] = {
+    ["Gaya Rambut"] = {
         "Short", "Long", "Bald", "Bob", "Curly", "Straight", "Wavy", "Braid",
         "Bun", "Ponytail", "Pigtails", "Dreadlocks", "Mohawk", "Undercut", "Fade", "Buzz Cut",
         "Crew Cut", "Pixie Cut", "Afro", "Layered", "Wolf Cut", "Comma Hair", "Middle Part", "Side Part",
@@ -1695,7 +1695,7 @@ local WordBank = {
         "Fulani Braids", "Micro Braids", "Senegalese Twists", "Passion Twists", "Marley Twists", "Bantu Knots", "Locs", "Sisterlocks",
         "Freeform Locs", "Wicks", "Finger Coils", "Wash and Go", "Twist Out", "Braid Out", "Silk Press", "Blowout",
     },
-    ["Hobbies"] = {
+    ["Hobi"] = {
         "Reading", "Writing", "Painting", "Drawing", "Photography", "Videography", "Music", "Singing",
         "Dancing", "Cooking", "Gardening", "Fishing", "Hiking", "Camping", "Traveling", "Cycling",
         "Swimming", "Running", "Yoga", "Meditation", "Chess", "Gaming", "Stamp Collecting", "Coin Collecting",
@@ -1717,7 +1717,7 @@ local WordBank = {
         "Coffee Brewing", "Tea Tasting", "Wine Tasting", "Homebrewing", "Beekeeping", "Aquascaping", "Bonsai", "Flower Arranging",
         "Interior Design", "Fashion Design", "Thrifting", "Antiquing", "Volunteering", "Genealogy", "Stargazing", "Birding",
     },
-    ["Holidays and Celebrations"] = {
+    ["Liburan dan Perayaan"] = {
         "Eid al-Fitr", "Eid al-Adha", "Christmas", "New Year", "Chinese New Year", "Vesak", "Nyepi", "Ramadan",
         "Easter", "Halloween", "Valentine's Day", "Birthday", "Wedding", "Graduation", "Mother's Day", "Father's Day",
         "Teacher's Day", "Children's Day", "Independence Day", "Islamic New Year", "Lantern Festival", "Diwali", "Hanukkah", "Thanksgiving",
@@ -1736,7 +1736,7 @@ local WordBank = {
         "Bachelor Party", "Bachelorette Party", "Housewarming", "Retirement Party", "Farewell Party", "Welcome Party", "Prom", "Homecoming",
         "Gala", "Masquerade Ball",
     },
-    ["Ice Cream Flavors"] = {
+    ["Rasa Es Krim"] = {
         "Chocolate", "Vanilla", "Strawberry", "Mint Chocolate Chip", "Cookies and Cream", "Butterscotch", "Caramel", "Peanut",
         "Almond", "Pistachio", "Hazelnut", "Tiramisu", "Matcha", "Taro", "Ube", "Durian",
         "Mango", "Pineapple", "Coconut", "Pandan", "Melon", "Watermelon", "Lychee", "Rambutan",
@@ -1756,7 +1756,7 @@ local WordBank = {
         "Kahlua", "Honey", "Honey Lavender", "Earl Grey", "Chai", "Thai Tea", "Hojicha", "Black Sesame",
         "Sweet Corn", "Avocado Chocolate", "Olive Oil", "Dulce de Leche",
     },
-    ["Indoor Activities"] = {
+    ["Aktivitas Dalam Ruangan"] = {
         "Reading a Book", "Watching a Movie", "Playing Video Games", "Cooking", "Studying", "Writing", "Painting", "Sleeping",
         "Watching TV", "Drawing", "Sewing", "Singing", "Meditating", "Organizing Books", "Cleaning the Room", "Listening to Music",
         "Doing Homework", "Tidying the Desk", "Sweeping the Floor", "Mopping the Floor", "Washing Dishes", "Playing Chess", "Playing Piano", "Playing Guitar",
@@ -1776,7 +1776,7 @@ local WordBank = {
         "Ice Skating Rink", "Indoor Swimming", "Visiting a Museum", "Visiting an Art Gallery", "Visiting a Library", "Shopping at the Mall", "Watching a Play", "Going to a Concert",
         "Dining at a Restaurant", "Drinking at a Cafe", "Working Out at the Gym", "Boxing Training",
     },
-    ["Insects and Bugs"] = {
+    ["Serangga"] = {
         "Butterfly", "Bee", "Ant", "Mosquito", "Fly", "Cockroach", "Grasshopper", "Dragonfly",
         "Beetle", "Caterpillar", "Termite", "Wasp", "Flea", "Moth", "Ladybug", "Flying Termite",
         "Praying Mantis", "Damselfly", "Rhinoceros Beetle", "Weaver Ant", "Red Ant", "Black Ant", "Honeybee", "Bedbug",
@@ -1796,7 +1796,7 @@ local WordBank = {
         "Gnat", "Midge", "No-See-Um", "Chigger", "Chrysalis", "Pupa", "Larva", "Nymph",
         "Grub", "Mealworm", "Waxworm", "Superworm",
     },
-    ["Internet Slang and Acronyms"] = {
+    ["Singkatan dan Slang Internet"] = {
         "LOL", "LMAO", "ROFL", "BRB", "BTW", "IDK", "IDC", "IMO",
         "IMHO", "TBH", "NGL", "IKR", "IRL", "AFK", "TTYL", "GTG",
         "G2G", "FYI", "ASAP", "DM", "PM", "TMI", "JK", "OMG",
@@ -1808,7 +1808,7 @@ local WordBank = {
         "AF", "AFAIK", "AFA", "LMK", "NVM", "WTH", "WTF", "ISTG",
         "HBU", "HMU", "TBD", "TBA", "ETA", "FAQ", "DM me",
     },
-    ["Jobs"] = {
+    ["Pekerjaan"] = {
         "Doctor", "Nurse", "Teacher", "Pilot", "Chef", "Police Officer", "Farmer", "Fisherman",
         "Judge", "Designer", "Firefighter", "Photographer", "Pharmacist", "Dentist", "Accountant", "Lawyer",
         "Journalist", "Architect", "Engineer", "Programmer", "Train Driver", "Ship Captain", "Tailor", "Carpenter",
@@ -1835,7 +1835,7 @@ local WordBank = {
         "Marine Biologist", "Zoologist", "Botanist", "Meteorologist", "Seismologist", "Oceanographer", "Ecologist", "Conservationist",
         "Florist", "Event Planner", "Travel Agent", "Tour Guide", "Real Estate Agent", "Insurance Agent", "Bank Teller",
     },
-    ["Junk Food"] = {
+    ["Makanan Tidak Sehat"] = {
         "Burger", "Cheeseburger", "Hamburger", "French Fries", "Pizza", "Hot Dog", "Fried Chicken", "Chicken Nuggets",
         "Chicken Wings", "Chicken Tenders", "Taco", "Burrito", "Quesadilla", "Nachos", "Sandwich", "Sub",
         "Wrap", "Panini", "Grilled Cheese", "BLT", "Fish and Chips", "Corndog", "Onion Rings", "Mozzarella Sticks",
@@ -1852,7 +1852,7 @@ local WordBank = {
         "Garlic Knots", "Breadsticks", "Pizza Rolls", "Bagel Bites", "Hot Pocket", "Instant Noodles", "Ramen", "Satay",
         "Fried Banana", "Fritters", "Tofu", "Meatballs", "Skewer", "Grilled Sausage", "Beef Jerky", "Trail Mix",
     },
-    ["Languages"] = {
+    ["Bahasa"] = {
         "Indonesian", "Malay", "English", "Japanese", "Korean", "Mandarin", "Arabic", "Spanish",
         "French", "German", "Russian", "Hindi", "Thai", "Vietnamese", "Italian", "Portuguese",
         "Dutch", "Turkish", "Greek", "Swedish", "Norwegian", "Polish", "Tagalog", "Buginese",
@@ -1873,7 +1873,7 @@ local WordBank = {
         "Sinhala", "Dhivehi", "Dzongkha", "Assamese", "Odia", "Maithili", "Bhojpuri", "Sindhi",
         "Kashmiri", "Konkani", "Manipuri", "Santali", "Dogri", "Bodo",
     },
-    ["Mammals"] = {
+    ["Mamalia"] = {
         "Cat", "Dog", "Cow", "Horse", "Elephant", "Lion", "Tiger", "Whale",
         "Monkey", "Bear", "Deer", "Rhinoceros", "Gorilla", "Rabbit", "Camel", "Goat",
         "Sheep", "Buffalo", "Wolf", "Fox", "Orangutan", "Hippopotamus", "Kangaroo", "Alpaca",
@@ -1900,7 +1900,7 @@ local WordBank = {
         "Elephant Seal", "Leopard Seal", "Moose", "Elk", "Caribou", "Impala", "Wildebeest", "Kudu",
         "Oryx", "Ibex", "Chamois", "Mountain Goat", "Bighorn Sheep", "Musk Ox", "Yak",
     },
-    ["Minecraft Items"] = {
+    ["Item Minecraft"] = {
         "Diamond", "Emerald", "Gold Ingot", "Iron Ingot", "Netherite", "Redstone", "Obsidian", "Crafting Table",
         "Furnace", "Chest", "Bed", "Torch", "Sword", "Pickaxe", "Axe", "Shovel",
         "Hoe", "Bow", "Arrow", "Shield", "Armor", "Helmet", "Bucket", "Water Bucket",
@@ -1927,7 +1927,7 @@ local WordBank = {
         "Wheat", "Seeds", "Bone", "Bone Meal", "Gunpowder", "Spider Eye", "Fermented Spider Eye", "Rotten Flesh",
         "Prismarine Shard", "Prismarine Crystals", "Phantom Membrane", "Scute", "Turtle Shell", "Wolf Armor", "Wind Charge", "Breeze Rod",
     },
-    ["Movies"] = {
+    ["Film"] = {
         "Avengers: Endgame", "Avatar", "Titanic", "Star Wars", "The Dark Knight", "Inception", "Interstellar", "The Matrix",
         "The Lord of the Rings", "Harry Potter", "Jurassic Park", "The Lion King", "Toy Story", "Finding Nemo", "Up", "WALL-E",
         "Frozen", "Moana", "Coco", "Soul", "Spider-Man", "Iron Man", "Thor", "Captain America",
@@ -1954,7 +1954,7 @@ local WordBank = {
         "Tomb Raider", "Resident Evil", "Silent Hill", "Your Name", "Weathering with You", "Suzume", "Akira", "Ghost in the Shell",
         "A Silent Voice", "Ponyo", "Kiki's Delivery Service", "Castle in the Sky", "Nausicaa", "The Boy and the Heron", "Luca", "Cars 2",
     },
-    ["Musical Instruments"] = {
+    ["Alat Musik"] = {
         "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone",
         "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele",
         "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo",
@@ -1975,7 +1975,7 @@ local WordBank = {
         "Bass Drum", "Tom-Tom", "Hi-Hat", "Crash Cymbal", "Ride Cymbal", "Tam-Tam", "Steelpan", "Steel Drum",
         "Bodhran", "Taiko", "Darbuka", "Doumbek", "Frame Drum", "Bells",
     },
-    ["Outdoor Activities"] = {
+    ["Aktivitas Luar Ruangan"] = {
         "Cycling", "Running", "Picnicking", "Camping", "Fishing", "Playing Ball", "Swimming", "Gardening",
         "Walking", "Jogging", "Playing Basketball", "Playing Volleyball", "Taking Photos", "Playing Soccer", "Sunbathing", "Morning Run",
         "Flying a Kite", "Playing Badminton", "Nature Exploring", "Beach Swimming", "Skateboarding", "City Sightseeing", "Mountain Climbing", "Hiking",
@@ -1996,7 +1996,7 @@ local WordBank = {
         "Hopscotch", "Jump Rope", "Chalk Drawing", "Bubble Blowing", "Water Balloon Fight", "Squirt Gun Fight", "Dog Walking", "Outdoor Painting",
         "Plein Air Painting", "Outdoor Dining", "Street Fair", "Farmers Market", "Amusement Park", "Sightseeing",
     },
-    ["Reptiles"] = {
+    ["Reptil"] = {
         "Komodo Dragon", "Crocodile", "Alligator", "Iguana", "Monitor Lizard", "Gecko", "House Gecko", "Chameleon",
         "Tortoise", "Sea Turtle", "Cobra", "Python", "Reticulated Python", "Banded Krait", "Anaconda", "Sea Snake",
         "Tree Snake", "Lizard", "Snake", "Tokay Gecko", "Tuatara", "Gharial", "Saltwater Crocodile", "Nile Crocodile",
@@ -2015,7 +2015,7 @@ local WordBank = {
         "Taipan", "Inland Taipan", "Coastal Taipan", "Tiger Snake", "Brown Snake", "Eastern Brown Snake", "Death Adder", "Yellow-Bellied Sea Snake",
         "Blind Snake", "Threadsnake",
     },
-    ["Roblox Games"] = {
+    ["Game Roblox"] = {
         "Blox Fruits", "Brookhaven", "Adopt Me", "Tower of Hell", "Jailbreak", "Doors", "Arsenal", "Piggy",
         "Royale High", "MeepCity", "Murder Mystery 2", "Bee Swarm Simulator", "Natural Disaster Survival", "Build A Boat For Treasure", "Pet Simulator 99", "Anime Defenders",
         "Dress to Impress", "Work at a Pizza Place", "Survive the Killer", "BedWars", "Evade", "Fisch", "Rivals", "Blade Ball",
@@ -2035,7 +2035,7 @@ local WordBank = {
         "Horrific Housing", "Plates of Fate", "Lab Experiment", "Outlaster", "Total Roblox Drama", "Eviction Notice", "Flicker", "In Plain Sight 2",
         "Spy", "Assassin", "Knife Ability Test", "Super Striker League",
     },
-    ["Salty Foods"] = {
+    ["Makanan Asin"] = {
         "Potato Chips", "French Fries", "Pretzels", "Salted Peanuts", "Popcorn", "Bacon", "Ham", "Sausage",
         "Pepperoni", "Salami", "Beef Jerky", "Anchovies", "Salted Fish", "Caviar", "Smoked Salmon", "Tuna",
         "Sardines", "Pickles", "Olives", "Capers", "Cheese", "Feta Cheese", "Parmesan", "Cheddar",
@@ -2052,7 +2052,7 @@ local WordBank = {
         "Meatloaf", "Chili", "Stew", "Curry", "Canned Soup", "Canned Beans", "Canned Vegetables", "Tomato Juice",
         "V8 Juice", "Sports Drink", "Gatorade", "Salted Crackers", "Ritz Crackers", "Cheez-Its", "Goldfish Crackers", "Trail Mix",
     },
-    ["Sauces and Condiments"] = {
+    ["Saus dan Bumbu"] = {
         "Stove", "Pot", "Frying Pan", "Spatula", "Spoon", "Fork", "Kitchen Knife", "Cutting Board",
         "Bowl", "Plate", "Glass", "Refrigerator", "Blender", "Mixer", "Oven", "Microwave",
         "Rice Cooker", "Can Opener", "Measuring Cup", "Ladle", "Turner", "Sieve", "Strainer", "Grater",
@@ -2097,7 +2097,7 @@ local WordBank = {
         "Peanut Sauce", "Ponzu", "Hoisin", "Maple Syrup", "Honey", "Jam", "Marmalade", "Apple Sauce",
         "Horseradish", "Wasabi", "Dijon Mustard", "Yellow Mustard", "Chili Oil", "Sesame Dressing",
     },
-    ["School Supplies"] = {
+    ["Perlengkapan Sekolah"] = {
         "Pencil", "Pen", "Eraser", "Ruler", "Pencil Sharpener", "Marker", "Notebook", "Notepad",
         "Backpack", "Printer Paper", "Stapler", "Highlighter", "Whiteboard", "Chalk", "Crayons", "Glue Stick",
         "Tape", "Compass", "Calculator", "Correction Tape", "Pencil Case", "Colored Pencils", "Scissors", "Sketchbook",
@@ -2117,7 +2117,7 @@ local WordBank = {
         "Sneakers", "Padlock", "Combination Lock", "Locker Mirror", "Locker Shelf", "Hand Sanitizer", "Tissues", "Wet Wipes",
         "Band-Aids", "Umbrella", "Raincoat", "USB Flash Drive",
     },
-    ["Sea Creatures"] = {
+    ["Makhluk Laut"] = {
         "Whale", "Dolphin", "Shark", "Stingray", "Octopus", "Jellyfish", "Crab", "Lobster",
         "Shrimp", "Sea Turtle", "Squid", "Clam", "Cuttlefish", "Starfish", "Seahorse", "Sea Anemone",
         "Clownfish", "Grouper", "Tuna", "Salmon", "Moray Eel", "Sea Snail", "Sea Cucumber", "Sea Urchin",
@@ -2142,7 +2142,7 @@ local WordBank = {
         "Damselfish", "Wrasse", "Triggerfish", "Boxfish", "Stonefish", "Scorpionfish", "Leafy Seadragon", "Pipefish",
         "Hagfish", "Lamprey", "Tube Worm", "Tardigrade",
     },
-    ["Snacks"] = {
+    ["Camilan"] = {
         "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts",
         "Fritters", "Fried Banana", "Stuffed Tofu", "Vegetable Fritters", "Sweet Pancake", "Cookies", "Cheese Sticks", "Churros",
         "Crackers", "Sponge Cake", "Layer Cake", "Spring Roll", "Pastel", "Donut", "Ice Cream", "Pudding",
@@ -2162,7 +2162,7 @@ local WordBank = {
         "French Fries", "Tater Tots", "Chicken Nuggets", "Chicken Wings", "Mini Hot Dogs", "Pigs in a Blanket", "Bruschetta", "Garlic Knots",
         "Soft Pretzel", "Bagel Bites", "Pizza Rolls", "Empanada",
     },
-    ["Sports"] = {
+    ["Olahraga"] = {
         "Soccer", "Basketball", "Volleyball", "Badminton", "Tennis", "Swimming", "Running", "Boxing",
         "Chess", "Golf", "Archery", "Gymnastics", "Cycling", "Skiing", "Hockey", "Rugby",
         "Karate", "Taekwondo", "Judo", "Futsal", "Rowing", "Table Tennis", "Long Jump", "Relay Race",
@@ -2183,7 +2183,7 @@ local WordBank = {
         "Heptathlon", "Pentathlon", "Modern Pentathlon", "Darts", "Croquet", "Bocce", "Lawn Bowls", "Arm Wrestling",
         "Tug of War", "Cheerleading", "DanceSport", "Breakdancing", "Bouldering",
     },
-    ["Sports Equipment"] = {
+    ["Peralatan Olahraga"] = {
         "Soccer Ball", "Basketball", "Volleyball", "Boxing Gloves", "Badminton Racket", "Shuttlecock", "Tennis Racket", "Tennis Ball",
         "Golf Club", "Golf Ball", "Yoga Mat", "Dumbbell", "Barbell", "Treadmill", "Running Shoes", "Futsal Shoes",
         "Basketball Shoes", "Bike Helmet", "Bicycle", "Jump Rope", "Swimming Goggles", "Swim Cap", "Swimsuit", "Life Buoy",
@@ -2204,7 +2204,7 @@ local WordBank = {
         "Training Cones", "Hurdles", "Starting Block", "Baton", "Vaulting Pole", "Hammer", "Fencing Foil", "Epee",
         "Saber", "Fencing Mask", "Karate Belt", "Sparring Gear", "Headgear", "Speed Bag",
     },
-    ["Steps in a Morning Routine"] = {
+    ["Rutinitas Pagi Hari"] = {
         "Waking Up", "Washing Face", "Brushing Teeth", "Taking a Shower", "Eating Breakfast", "Drinking Coffee", "Drinking Tea", "Drinking Water",
         "Making the Bed", "Getting Dressed", "Putting on Shoes", "Praying", "Warming Up", "Morning Exercise", "Jogging", "Checking Phone",
         "Reading the News", "Checking the Weather", "Packing a Bag", "Going to Work", "Going to School", "Preparing Breakfast", "Putting on Uniform", "Combing Hair",
@@ -2221,7 +2221,7 @@ local WordBank = {
         "Cleaning the Litter Box", "Checking Traffic", "Starting the Engine", "Driving to Work", "Riding a Bike", "Commuting", "Greeting Coworkers", "Greeting Classmates",
         "Clocking In", "Opening Laptop", "Starting the Day", "Taking Deep Breaths", "Sun Salutation", "Drinking Warm Lemon Water", "Taking Probiotics", "Rinsing Mouth",
     },
-    ["Summer Things"] = {
+    ["Hal-Hal Musim Panas"] = {
         "Beach", "Sun", "Heat", "Ice Cream", "Swimming Pool", "Swimsuit", "Sunglasses", "Sun Hat",
         "Beach Umbrella", "Flip-Flops", "Sunscreen", "Surfing", "Snorkeling", "Scuba Diving", "Jet Ski", "Banana Boat",
         "Parasailing", "Beach Volleyball", "Frisbee", "Water Balloon", "Water Gun", "Barbecue", "Picnic", "Fresh Juice",
@@ -2243,7 +2243,7 @@ local WordBank = {
         "Gardening", "Outdoor Concert", "Drive-In Movie", "Fair", "Amusement Park", "Roller Coaster", "Ferris Wheel", "Cotton Candy",
         "Funnel Cake", "Lemonade Stand", "Car Wash", "Convertible", "Bicycle", "Skateboard", "Rollerblades", "Splash Pad",
     },
-    ["Superheroes and Villains"] = {
+    ["Superhero dan Penjahat"] = {
         "Spider-Man", "Batman", "Superman", "Iron Man", "Thor", "Captain America", "Wonder Woman", "Hulk",
         "Black Widow", "Doctor Strange", "Joker", "Thanos", "Loki", "Magneto", "Venom", "Green Goblin",
         "Scarlet Witch", "Harley Quinn", "Lex Luthor", "Darkseid", "Ultron", "Wolverine", "Ant-Man", "Hawkeye",
@@ -2270,7 +2270,7 @@ local WordBank = {
         "Shocker", "Hobgoblin", "Morbius", "Miles Morales", "Spider-Gwen", "Invincible", "Omni-Man", "Homelander",
         "Billy Butcher", "Starlight", "Spawn", "Hellboy", "Rorschach", "Doctor Manhattan", "Ozymandias", "Peacemaker",
     },
-    ["Superpowers"] = {
+    ["Kekuatan Super"] = {
         "Telekinesis", "Telepathy", "Flight", "Invisibility", "Regeneration", "Super Speed", "Super Strength", "Time Travel",
         "Laser Vision", "X-Ray Vision", "Super Hearing", "Dimensional Portal", "Fire Manipulation", "Water Manipulation", "Earth Manipulation", "Air Manipulation",
         "Lightning Manipulation", "Ice Manipulation", "Gravity Manipulation", "Shapeshifting", "Cloning", "Invulnerability", "Mind Reading", "Time Stop",
@@ -2290,7 +2290,7 @@ local WordBank = {
         "Fear Inducement", "Luck Manipulation", "Probability Manipulation", "Age Manipulation", "Biological Manipulation", "Size Shifting", "Giant Form", "Miniaturization",
         "Vampirism", "Lycanthropy", "Dragon Transformation", "Phoenix Rebirth",
     },
-    ["Things at a Beach"] = {
+    ["Benda di Pantai"] = {
         "Sand", "Waves", "Ocean", "Sun", "Beach Umbrella", "Beach Chair", "Beach Towel", "Sunglasses",
         "Sunscreen", "Beach Ball", "Seashell", "Coral", "Coconut Tree", "Crab", "Starfish", "Jellyfish",
         "Fish", "Coral Reef", "Fishing Boat", "Boat", "Life Buoy", "Beach Mat", "Flip-Flops", "Sun Hat",
@@ -2311,7 +2311,7 @@ local WordBank = {
         "Bay", "Lagoon", "Island", "Peninsula", "Beach Volleyball", "Beach Soccer", "Paddle Ball", "Spikeball",
         "Cornhole", "Sunburn", "Tan", "Tanning Oil", "Lip Balm", "After-Sun Lotion",
     },
-    ["Things at a Grocery Store"] = {
+    ["Benda di Supermarket"] = {
         "Rice", "Cooking Oil", "Sugar", "Salt", "Flour", "Eggs", "Milk", "Bread",
         "Butter", "Cheese", "Yogurt", "Cereal", "Oatmeal", "Pasta", "Noodles", "Instant Noodles",
         "Canned Tuna", "Canned Soup", "Canned Beans", "Tomato Sauce", "Ketchup", "Mayonnaise", "Mustard", "Soy Sauce",
@@ -2332,7 +2332,7 @@ local WordBank = {
         "Frozen Fries", "Chicken Nuggets", "Waffles", "Bagels", "Muffins", "Donuts", "Cake", "Pie",
         "Deli Meat", "Sliced Cheese", "Cream Cheese", "Sour Cream", "Heavy Cream", "Condensed Milk",
     },
-    ["Things at a Party"] = {
+    ["Benda di Pesta"] = {
         "Balloon", "Birthday Cake", "Candle", "Confetti", "Party Hat", "Party Horn", "Fireworks", "Decorations",
         "Photo Booth", "Fairy Lights", "Music", "DJ", "Invitation", "Gift", "Present", "Ribbon",
         "Banner", "Stage", "MC", "Food", "Drinks", "Soda", "Tart", "Pinata",
@@ -2351,7 +2351,7 @@ local WordBank = {
         "Musical Chairs", "Charades", "Limbo", "Trivia", "Raffle", "Prizes", "Trophy", "Medal",
         "Toast", "Champagne",
     },
-    ["Things at a Restaurant"] = {
+    ["Benda di Restoran"] = {
         "Menu", "Waiter", "Dining Table", "Chair", "Plate", "Spoon", "Fork", "Glass",
         "Napkin", "Cashier", "Kitchen", "Chef", "Food", "Drinks", "Tray", "Receipt",
         "Sauce Bottle", "Pepper", "Salt", "Toothpick", "Menu Book", "Dining Room", "Queue", "Order",
@@ -2371,7 +2371,7 @@ local WordBank = {
         "POS System", "Tip Jar", "Check", "Invoice", "Split Bill", "Discount", "Coupon", "Gift Voucher",
         "Doggy Bag", "Foil Wrap", "Plastic Cutlery", "Delivery Bag",
     },
-    ["Things at a Theme Park"] = {
+    ["Benda di Taman Hiburan"] = {
         "Balloon", "Birthday Cake", "Candle", "Confetti", "Party Hat", "Party Horn", "Fireworks", "Decorations",
         "Photo Booth", "Fairy Lights", "Music", "DJ", "Invitation", "Gift", "Present", "Ribbon",
         "Banner", "Stage", "MC", "Food", "Drinks", "Soda", "Tart", "Pinata",
@@ -2432,7 +2432,7 @@ local WordBank = {
         "Observation Wheel", "Dinosaur Exhibit", "Simulator Ride", "Dark Ride", "Tea Cups", "Swing Ride", "Pirate Ship Ride", "Spinning Ride",
         "Park Bench", "Locker", "First Aid Station", "Drinking Fountain",
     },
-    ["Things at a Wedding"] = {
+    ["Benda di Pernikahan"] = {
         "Eid al-Fitr", "Eid al-Adha", "Christmas", "New Year", "Chinese New Year", "Vesak", "Nyepi", "Ramadan",
         "Easter", "Halloween", "Valentine's Day", "Birthday", "Wedding", "Graduation", "Mother's Day", "Father's Day",
         "Teacher's Day", "Children's Day", "Independence Day", "Islamic New Year", "Lantern Festival", "Diwali", "Hanukkah", "Thanksgiving",
@@ -2492,7 +2492,7 @@ local WordBank = {
         "Guest Book", "Wedding Favors", "Rice", "Bubbles", "First Dance", "Father-Daughter Dance", "Wedding Toast", "Champagne Glass",
         "Photographer", "Videographer", "Wedding March", "Honeymoon", "Save-the-Date Card", "Thank-You Card",
     },
-    ["Things at an Airport"] = {
+    ["Benda di Bandara"] = {
         "Airplane", "Terminal", "Suitcase", "Passport", "Ticket", "Boarding Pass", "Gate", "Luggage",
         "X-Ray Machine", "Immigration", "Customs", "Runway", "Control Tower", "Pilot", "Flight Attendant", "Waiting Lounge",
         "VIP Lounge", "Security Officer", "Luggage Cart", "Flight Schedule Board", "Jet Bridge", "Luggage Tag", "Airport Map", "Check-In Counter",
@@ -2512,7 +2512,7 @@ local WordBank = {
         "Travel Insurance", "Neck Pillow", "Eye Mask", "Earplugs", "Headphones", "Duty-Free Perfume", "Duty-Free Chocolate", "Currency",
         "Foreign Exchange", "Car Rental", "Hotel Shuttle", "Subway Station",
     },
-    ["Things at the Mall"] = {
+    ["Benda di Mall"] = {
         "Escalator", "Elevator", "Food Court", "Movie Theater", "Clothing Store", "Shoe Store", "Parking Lot", "ATM",
         "Cashier", "Chandelier", "Directory Sign", "Public Restroom", "Emergency Exit", "Discount", "Loyalty Card", "Shopping Bag",
         "Mannequin", "Kiosk", "Waiting Bench", "Security Guard", "Electronics Store", "Bookstore", "Pharmacy", "Convenience Store",
@@ -2532,7 +2532,7 @@ local WordBank = {
         "Shopping List", "Coupon", "Voucher", "Clearance Rack", "New Arrivals", "Bestseller", "Size Chart", "Dressing Room",
         "Shoe Horn", "Mirror Stand", "Security Tag", "Sensor Gate",
     },
-    ["Things Bigger Than a Car"] = {
+    ["Benda Yang Lebih Besar Dari Mobil"] = {
         "Truck", "Bus", "Train", "Airplane", "Ship", "Submarine", "Helicopter", "Crane",
         "Excavator", "Bulldozer", "Tractor", "Tank", "Rocket", "Space Shuttle", "Space Station", "Aircraft Carrier",
         "Tanker Ship", "Ferry", "Cruise Ship", "Zeppelin", "Hot Air Balloon", "Building", "House", "Warehouse",
@@ -2553,7 +2553,7 @@ local WordBank = {
         "Museum", "Theater", "Cinema", "Supermarket", "Parking Garage", "Iceberg", "Glacier", "Volcano",
         "Hill", "Canyon", "Valley", "Lake", "Ocean", "Planet",
     },
-    ["Things in a Backpack"] = {
+    ["Benda dalam Tas Ransel"] = {
         "Notebook", "Pencil", "Pen", "Eraser", "Ruler", "Laptop", "Charger", "Water Bottle",
         "Wallet", "Keys", "Earphones", "Power Bank", "Marker", "Tissues", "Glasses", "Calculator",
         "Pencil Sharpener", "Headset", "Binder", "Notepad", "Correction Tape", "Hand Sanitizer", "Textbook", "Foldable Umbrella",
@@ -2574,7 +2574,7 @@ local WordBank = {
         "Gym Clothes", "Sneakers", "Towel", "Passport", "Boarding Pass", "Itinerary", "Map", "Guidebook",
         "Camera", "Tripod", "Binoculars", "Whistle", "Multi-Tool",
     },
-    ["Things in a Bathroom"] = {
+    ["Benda di Kamar Mandi"] = {
         "Soap", "Shampoo", "Conditioner", "Toothbrush", "Toothpaste", "Towel", "Dipper", "Bucket",
         "Mirror", "Shower", "Toilet Brush", "Bath Mat", "Deodorant", "Body Scrub", "Sink", "Faucet",
         "Flip-Flops", "Floor Cleaner", "Basin", "Scrub Brush", "Bathtub", "Toilet Paper", "Facial Cleanser", "Rinse Cup",
@@ -2591,7 +2591,7 @@ local WordBank = {
         "Hair Gel", "Hair Mousse", "Dry Shampoo", "Hair Tie", "Bobby Pin", "Headband", "Hand Towel", "Bath Sheet",
         "Washcloth", "Shower Caddy", "Soap Dispenser", "Tissue Box", "Exhaust Fan", "Heated Towel Rail", "Nightlight", "Scale",
     },
-    ["Things in a Bedroom"] = {
+    ["Benda di Kamar Tidur"] = {
         "Bed", "Pillow", "Bolster", "Blanket", "Bedsheet", "Wardrobe", "Dressing Table", "Mirror",
         "Nightlight", "Alarm Clock", "Fan", "Air Conditioner", "TV", "Remote", "Book", "Bookshelf",
         "Study Desk", "Chair", "Computer", "Laptop", "Charger", "Smartphone", "Earphones", "Stuffed Animal",
@@ -2613,7 +2613,7 @@ local WordBank = {
         "Hair Dryer", "Deodorant", "Lip Balm", "Hand Cream", "Eye Mask", "Earplugs", "Heating Pad", "First Aid Kit",
         "Flashlight", "Umbrella", "Coat", "Jacket", "Sweater", "Socks", "Underwear", "Slippers",
     },
-    ["Things in a Car"] = {
+    ["Benda di Mobil"] = {
         "Steering Wheel", "Seatbelt", "Seat", "Dashboard", "Speedometer", "Fuel Gauge", "Gear Shift", "Handbrake",
         "Gas Pedal", "Brake Pedal", "Clutch Pedal", "Rearview Mirror", "Side Mirror", "Windshield", "Windshield Wipers", "Headlights",
         "Taillights", "Turn Signals", "Horn", "Airbag", "Radio", "Stereo", "Speaker", "Air Conditioner",
@@ -2633,7 +2633,7 @@ local WordBank = {
         "Coolant", "Windshield Washer Fluid", "Aux Cable", "Bluetooth Adapter", "CD", "Pillows", "Shopping Bags", "Luggage",
         "Backpack", "Gym Bag", "Stroller", "Pet Carrier",
     },
-    ["Things in a City"] = {
+    ["Benda di Kota"] = {
         "Skyscraper", "Highway", "Sidewalk", "Crosswalk", "Traffic Light", "Road Sign", "Bridge", "Tunnel",
         "Bus Stop", "Train Station", "Bus Terminal", "City Park", "Playground", "Town Square", "Monument", "Statue",
         "Fountain", "Trash Can", "Park Bench", "Streetlight", "Security Camera", "Billboard", "Banner", "Utility Pole",
@@ -2654,7 +2654,7 @@ local WordBank = {
         "Storefront", "Awning", "Window Display", "Graffiti", "Mural", "Pigeon", "Stray Cat", "Dog Walker",
         "Crowd", "Commuter", "Tourist", "Police Officer", "Street Sweeper", "Recycling Bin",
     },
-    ["Things in a Classroom"] = {
+    ["Benda di Kelas"] = {
         "Desk", "Chair", "Whiteboard", "Marker", "Whiteboard Eraser", "Textbook", "Notebook", "Pencil",
         "Pen", "Ruler", "Eraser", "Pencil Sharpener", "Compass", "Protractor", "Calculator", "Globe",
         "World Map", "Projector", "Projector Screen", "Computer", "Laptop", "Printer", "Bookcase", "Bookshelf",
@@ -2675,7 +2675,7 @@ local WordBank = {
         "Lunchbox", "Coat Hook", "Cubby", "Blinds", "Curtains", "Light Switch", "Power Outlet", "Extension Cord",
         "WiFi Router", "Tablet", "iPad", "Headphones", "Teacher", "Student",
     },
-    ["Things in a Fridge"] = {
+    ["Benda di Kulkas"] = {
         "Milk", "Eggs", "Butter", "Cheese", "Yogurt", "Juice", "Water Bottle", "Soda",
         "Leftovers", "Chicken", "Beef", "Fish", "Vegetables", "Fruits", "Apples", "Oranges",
         "Grapes", "Strawberries", "Carrots", "Lettuce", "Spinach", "Broccoli", "Tomatoes", "Cucumbers",
@@ -2695,7 +2695,7 @@ local WordBank = {
         "Potato Salad", "Macaroni Salad", "Soup", "Stew", "Curry", "Rice", "Noodles", "Pizza",
         "Sandwich", "Wrap", "Burrito", "Sushi",
     },
-    ["Things in a Garden"] = {
+    ["Benda di Kebun"] = {
         "Soil", "Flower Pot", "Fertilizer", "Hoe", "Shovel", "Garden Fork", "Pruning Shears", "Water Hose",
         "Sprinkler", "Bucket", "Wheelbarrow", "Gardening Gloves", "Sun Hat", "Rubber Boots", "Seeds", "Seedlings",
         "Compost", "Pesticide", "Herbicide", "Watering Can", "Well", "Hedge", "Trellis", "Greenhouse",
@@ -2716,7 +2716,7 @@ local WordBank = {
         "Dandelions", "Clover", "Moss", "Ferns", "Shrubs", "Bushes", "Vines", "Ivy",
         "Roses", "Tulips", "Sunflowers", "Vegetables", "Herbs", "Fruit Trees",
     },
-    ["Things in a Hospital"] = {
+    ["Benda di Rumah Sakit"] = {
         "Ambulance", "Emergency Room", "Hospital Ward", "Operating Room", "Pharmacy", "Stethoscope", "Syringe", "IV Drip",
         "Wheelchair", "Stretcher", "Surgical Mask", "Medical Gloves", "Thermometer", "Doctor", "Nurse", "Patient",
         "Prescription", "Examination Table", "Surgical Light", "Queue Board", "Blood Pressure Monitor", "Weighing Scale", "X-Ray", "Laboratory",
@@ -2737,7 +2737,7 @@ local WordBank = {
         "First Aid Kit", "Crash Cart", "Morgue", "Chapel", "Cafeteria", "Gift Shop", "Elevator", "Ramp",
         "Handrail", "Visitor Pass", "Discharge Papers", "Medical Bill", "Insurance", "Chart",
     },
-    ["Things in a House"] = {
+    ["Benda di Rumah"] = {
         "Living Room", "Bedroom", "Kitchen", "Bathroom", "Sofa", "Bed", "Wardrobe", "Dining Table",
         "Chair", "Television", "Refrigerator", "Lamp", "Window", "Door", "Roof", "Front Yard",
         "Garage", "Doormat", "Curtains", "Wall Clock", "Broom", "Mop", "Garden", "Fence",
@@ -2758,7 +2758,7 @@ local WordBank = {
         "Bed Frame", "Headboard", "Alarm Clock", "Table Lamp", "Floor Lamp", "Ceiling Fan", "Chandelier", "Dishwasher",
         "Toaster", "Blender", "Coffee Maker", "Kettle", "Trash Bin", "Recycling Bin",
     },
-    ["Things in a Kitchen"] = {
+    ["Benda di Dapur"] = {
         "Stove", "Pot", "Frying Pan", "Spatula", "Spoon", "Fork", "Kitchen Knife", "Cutting Board",
         "Bowl", "Plate", "Glass", "Refrigerator", "Blender", "Mixer", "Oven", "Microwave",
         "Rice Cooker", "Can Opener", "Measuring Cup", "Ladle", "Turner", "Sieve", "Strainer", "Grater",
@@ -2778,7 +2778,7 @@ local WordBank = {
         "Stand Mixer", "Hand Mixer", "Scale", "Spice Jar", "Pepper Mill", "Oil Dispenser", "Vinegar Bottle", "Butter Dish",
         "Gravy Boat", "Pitcher", "Carafe", "Wine Glass",
     },
-    ["Things in a Suitcase"] = {
+    ["Benda di Koper"] = {
         "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap",
         "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book",
         "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf",
@@ -2799,7 +2799,7 @@ local WordBank = {
         "Packing Cubes", "Ziploc Bags", "Reusable Water Bottle", "Snacks", "Travel Guide", "Map", "Itinerary", "Boarding Pass",
         "Visa", "Driver's License", "Credit Card", "Foreign Currency", "Notebook", "Pen",
     },
-    ["Things in Nature"] = {
+    ["Benda di Alam"] = {
         "Rock", "Soil", "Sand", "Water", "Mud", "Gravel", "Coral", "Moss",
         "Dry Leaf", "Twig", "Wood", "Root", "Seed", "Wildflower", "Grass", "Reeds",
         "Fern", "Mushroom", "Thorn", "Tree Bark", "Bird's Nest", "Anthill", "Beehive", "Bird Egg",
@@ -2819,7 +2819,7 @@ local WordBank = {
         "Sea Glass", "Icicle", "Snowflake", "Hailstone", "Raindrop", "Puddle", "Stream", "Spring Water",
         "Salt", "Sea Salt", "Geode", "Gold Nugget",
     },
-    ["Things in Space"] = {
+    ["Benda di Luar Angkasa"] = {
         "Black Hole", "Space Station", "Space Shuttle", "Asteroid Belt", "Telescope", "Spacecraft", "Saturn's Rings", "Milky Way",
         "Supernova", "Nebula", "Asteroid", "Comet", "Meteor", "Meteoroid", "Astronaut", "Satellite",
         "Solar System", "Planet", "Galaxy", "Star", "Moon", "Sun", "Rocket", "Mars",
@@ -2840,7 +2840,7 @@ local WordBank = {
         "Leo", "Taurus", "Gemini", "Zodiac", "North Star", "Polaris", "Sirius", "Alpha Centauri",
         "Proxima Centauri", "Betelgeuse", "Rigel", "Vega", "Antares", "Aldebaran",
     },
-    ["Things in the Ocean"] = {
+    ["Benda di Lautan"] = {
         "Coral Reef", "Ocean Trench", "Submarine", "Cruise Ship", "Cargo Ship", "Fishing Boat", "Lighthouse", "Starfish",
         "Seahorse", "Jellyfish", "Octopus", "Whale", "Shark", "Stingray", "Dolphin", "Sea Turtle",
         "Seaweed", "Clam", "Crab", "Lobster", "Wave", "Ocean Current", "Buoy", "Anchor",
@@ -2865,7 +2865,7 @@ local WordBank = {
         "Aircraft Carrier", "Destroyer", "Tugboat", "Coast Guard", "Pirate Ship", "Galleon", "Oil Rig", "Offshore Wind Turbine",
         "Underwater Cable", "Sea Wall", "Breakwater", "Jetty",
     },
-    ["Things Made of Metal"] = {
+    ["Benda Terbuat dari Logam"] = {
         "Nail", "Bolt", "Nut", "Screw", "Hammer", "Screwdriver", "Pliers", "Wrench",
         "Scissors", "Knife", "Fork", "Spoon", "Frying Pan", "Pot", "Pot Lid", "Refrigerator",
         "Washing Machine", "Air Conditioner", "Fan", "Gas Stove", "Gas Cylinder", "Key", "Padlock", "Chain",
@@ -2891,7 +2891,7 @@ local WordBank = {
         "Aluminum Foil", "Tin Foil", "Barbed Wire", "Chicken Wire", "Mesh", "Screen", "Sieve", "Hinge",
         "Doorknob", "Door Handle", "Deadbolt", "Latch", "Hook",
     },
-    ["Things Made of Plastic"] = {
+    ["Benda Terbuat dari Plastik"] = {
         "Water Bottle", "Plastic Bag", "Straw", "Plastic Plate", "Plastic Cup", "Plastic Spoon", "Plastic Fork", "Jar",
         "Bucket", "Basin", "Dipper", "Comb", "Toothbrush", "Ruler", "Pen", "Marker",
         "Pencil Case", "Flip-Flops", "Helmet", "Toy", "Lego", "Doll", "Action Figure", "TV Remote",
@@ -2912,7 +2912,7 @@ local WordBank = {
         "Pacifier", "Baby Bottle", "Sippy Cup", "High Chair", "Stroller", "Car Seat", "Bicycle Helmet", "Kayak",
         "Surfboard", "Snowboard", "Ski Boots", "Fishing Lure", "Tackle Box", "Tent",
     },
-    ["Things Made of Wood"] = {
+    ["Benda Terbuat dari Kayu"] = {
         "Table", "Chair", "Wardrobe", "Door", "Window", "Wooden Floor", "Stairs", "Bed Frame",
         "Bookshelf", "Chalkboard", "Pencil", "Chopsticks", "Wooden Spoon", "Wooden Spatula", "Wooden Bowl", "Wooden Tray",
         "Wooden Pallet", "Photo Frame", "Picture Frame", "Wooden Statue", "Wooden Mask", "Puppet", "Chessboard", "Wooden Toy",
@@ -2938,7 +2938,7 @@ local WordBank = {
         "Woodblock", "Skateboard Deck", "Hockey Stick", "Lacrosse Stick", "Golf Club Head", "Pool Cue", "Ping Pong Paddle", "Croquet Mallet",
         "Bowling Lane", "Bowling Pin", "Fence Post", "Telephone Pole", "Railroad Tie", "Wheelbarrow",
     },
-    ["Things on a Farm"] = {
+    ["Benda di Pertanian"] = {
         "Cow Barn", "Chicken Coop", "Pasture", "Hay", "Tractor", "Milk Pail", "Wooden Fence", "Barn",
         "Dairy Cow", "Horse", "Goat", "Sheep", "Chicken", "Duck", "Pig", "Farmer",
         "Shovel", "Wheelbarrow", "Water Trough", "Animal Feed", "Field", "Fish Pond", "Pigsty", "Horse Stable",
@@ -2959,7 +2959,7 @@ local WordBank = {
         "Workshop", "Generator", "Solar Panel", "Weather Vane", "Barbed Wire", "Electric Fence", "Latch", "Padlock",
         "Lantern", "Flashlight", "Overalls", "Flannel Shirt", "Work Gloves", "Watering Can",
     },
-    ["Things Smaller Than a Shoe"] = {
+    ["Benda Yang Lebih Kecil Dari Sepatu"] = {
         "Marble", "Coin", "Ring", "Earring", "Safety Pin", "Paper Clip", "Staple", "Battery",
         "Button", "Needle", "Eraser", "Pencil Sharpener", "Cotton", "Tissue", "Candy", "Chocolate",
         "Nut", "Seed", "Ant", "Beetle", "Flea", "Mosquito", "Caterpillar", "Ladybug",
@@ -2981,7 +2981,7 @@ local WordBank = {
         "Lipstick", "Mascara", "Eye Drops", "Perfume Sample", "Credit Card", "ID Card", "Driver's License", "Ticket",
         "Receipt", "Banknote", "Postage Stamp", "Bee", "Fly", "Spider", "Acorn",
     },
-    ["Things That Are Black"] = {
+    ["Benda Berwarna Hitam"] = {
         "Charcoal", "Ink", "Tire", "Asphalt", "Coal", "Coffee", "Dark Chocolate", "Panther",
         "Crow", "Bat", "Piano", "Black Marker", "Chalkboard", "Suit", "Black Tie", "Black Shoes",
         "Leather Bag", "Black Umbrella", "Smartphone", "TV Remote", "Computer Mouse", "Keyboard", "Power Cable", "Pipe",
@@ -3002,7 +3002,7 @@ local WordBank = {
         "Camera", "Tripod", "Microphone", "Guitar Case", "Steering Wheel", "Dashboard", "Wiper Blade", "Umbrella",
         "Briefcase", "Backpack", "Trash Bag", "Electrical Tape", "Binoculars", "Telescope",
     },
-    ["Things That Are Blue"] = {
+    ["Benda Berwarna Biru"] = {
         "Sky", "Ocean", "Sapphire", "Blue Jeans", "Blue Ball", "Blue Light", "Lavender", "Iris Flower",
         "Blueberry", "Plum", "Blue Grape", "Blue Butterfly", "Swimming Pool", "Seawater", "Blue Topaz", "Blue Ink",
         "Blue Paint", "Blue Pen", "Blue Book", "Blue Bag", "Blue Shoes", "Blue T-Shirt", "Blue Shirt", "Blue Umbrella",
@@ -3022,7 +3022,7 @@ local WordBank = {
         "BMW Logo", "Volkswagen Logo", "NASA Logo", "UN Flag", "EU Flag", "Cookie Monster", "Sulley", "Dory",
         "Cinderella's Dress", "Elsa's Dress", "Avatar",
     },
-    ["Things That Are Cold"] = {
+    ["Benda Yang Dingin"] = {
         "Ice Cube", "Snow", "Ice Cream", "Refrigerator", "Freezer", "Cold Water", "Antarctica", "North Pole",
         "South Pole", "Ice Water", "Iced Tea", "Iced Orange Juice", "Shaved Ice", "Popsicle", "Iced Coconut", "Cold Mineral Water",
         "Night Breeze", "Mountain Wind", "Air-Conditioned Room", "Mint Leaf", "Mint Candy", "Menthol", "Iceberg", "Glacier",
@@ -3041,7 +3041,7 @@ local WordBank = {
         "Dawn", "Autumn Breeze", "Sea Breeze", "Fan", "Ceiling Fan", "Mist Fan", "Chiller", "Radiator",
         "Freon", "Coolant",
     },
-    ["Things That Are Cute"] = {
+    ["Benda Yang Lucu"] = {
         "Cat", "Dog", "Cow", "Buffalo", "Goat", "Sheep", "Horse", "Elephant",
         "Lion", "Tiger", "Leopard", "Bear", "Panda", "Wolf", "Fox", "Zebra",
         "Giraffe", "Rhinoceros", "Deer", "Kangaroo", "Koala", "Monkey", "Gorilla", "Orangutan",
@@ -3138,7 +3138,7 @@ local WordBank = {
         "Persian Cat", "Munchkin Cat", "Purring Cat", "Ladybug", "Firefly", "Penguin Chick", "Baby Turtle", "Parrotlet",
         "Budgie", "Dolphin Calf",
     },
-    ["Things That Are Funny"] = {
+    ["Hal Yang Lucu"] = {
         "Joke", "Meme", "Comedy", "Stand-Up Comedy", "Sitcom", "Parody", "Satire", "Pun",
         "Dad Joke", "Knock-Knock Joke", "Prank", "Practical Joke", "Bloopers", "Outtakes", "Fail Video", "Cat Video",
         "Dog Video", "Funny Animal", "Silly Face", "Tickling", "Laughter", "Giggling", "Clown", "Jester",
@@ -3152,7 +3152,7 @@ local WordBank = {
         "Funny Face Filter", "Face Swap", "Stickers", "GIFs", "Emojis", "Satirical News", "Comedy Movie", "Comedy Club",
         "Improv Show", "Sketch Comedy",
     },
-    ["Things That Are Green"] = {
+    ["Benda Berwarna Hijau"] = {
         "Leaf", "Grass", "Tree", "Cactus", "Spinach", "Broccoli", "Cucumber", "Avocado",
         "Kiwi", "Green Apple", "Green Grape", "Bush", "Moss", "Forest", "Rice Plant", "Emerald",
         "Matcha", "Tea Leaf", "Mustard Greens", "Lime", "Emerald Stone", "Green Paint", "Green Ink", "Green T-Shirt",
@@ -3176,7 +3176,7 @@ local WordBank = {
         "Spotify Logo", "WhatsApp Logo", "Xbox Logo", "Android Logo", "Starbucks Logo", "Subway Logo", "Heineken Bottle", "Sprite Bottle",
         "Mountain Dew", "7UP",
     },
-    ["Things That Are Gross"] = {
+    ["Benda Yang Menjijikkan"] = {
         "Poop", "Feces", "Animal Waste", "Cat Poop", "Dog Poop", "Bird Poop", "Vomit", "Mucus",
         "Snot", "Phlegm", "Spit", "Saliva", "Sweat", "Earwax", "Urine", "Pee",
         "Pus", "Blood", "Mold", "Rotten Food", "Spoiled Milk", "Rotten Eggs", "Rotten Meat", "Garbage",
@@ -3191,7 +3191,7 @@ local WordBank = {
         "Chewed Gum", "Used Tissue", "Used Band-Aid", "Dirty Sponge", "Stinky Rag", "Moldy Shower", "Rusty Water", "Port-a-Potty",
         "Public Restroom", "Landfill", "Dumpster", "Sludge",
     },
-    ["Things That Are Heavy"] = {
+    ["Benda Yang Berat"] = {
         "Boulder", "Concrete", "Iron", "Steel", "Truck", "Tank", "Ship", "Airplane",
         "Locomotive", "Shipping Container", "Safe", "Iron Cabinet", "Piano", "Pipe Organ", "Engine", "Generator",
         "Tractor", "Bulldozer", "Crane", "Excavator", "Forklift", "Anchor", "Ship Propeller", "Giant Wheel",
@@ -3213,7 +3213,7 @@ local WordBank = {
         "Galapagos Tortoise", "Anaconda", "Dumbbell", "Kettlebell", "Weight Plate", "Wrecking Ball", "Shot Put", "Hammer",
         "Sledgehammer", "Jackhammer", "Manhole Cover", "Fire Hydrant", "Steel Beam", "Girder", "Railroad Track", "Chain",
     },
-    ["Things That Are Hot"] = {
+    ["Benda Yang Panas"] = {
         "Fire", "Sun", "Lava", "Magma", "Stove", "Iron", "Oven", "Embers",
         "Hot Water", "Boiling Water", "Sunlight", "Desert", "Volcanic Crater", "Exhaust Pipe", "Car Engine", "Steam",
         "Hot Pan", "Hot Coffee", "Hot Tea", "Hot Soup", "Hot Milk", "Campfire", "Hot Iron", "Soldering Iron",
@@ -3233,7 +3233,7 @@ local WordBank = {
         "Air Fryer", "Pressure Cooker", "Rice Cooker", "Steamer", "Hot Dog", "Jalapeno", "Habanero", "Ghost Pepper",
         "Cayenne", "Mustard", "Horseradish", "Boiling Oil",
     },
-    ["Things That Are Red"] = {
+    ["Benda Berwarna Merah"] = {
         "Red Apple", "Tomato", "Strawberry", "Chili Pepper", "Red Rose", "Blood", "Red Lipstick", "Red Brick",
         "Red Light", "Red Flag", "Cherry", "Pomegranate", "Ruby", "Ruby Stone", "Bird's Eye Chili", "Watermelon",
         "Red T-Shirt", "Red Shirt", "Red Hat", "Red Bag", "Red Shoes", "Red Paint", "Red Ball", "Brake Light",
@@ -3257,7 +3257,7 @@ local WordBank = {
         "McDonald's Fries Box", "KitKat Wrapper", "Elmo", "Clifford the Big Red Dog", "Lightning McQueen", "Angry Bird Red", "Knuckles", "Hellboy",
         "Daredevil", "Scarlet Witch",
     },
-    ["Things That Are Round"] = {
+    ["Benda Yang Bulat"] = {
         "Ball", "Marble", "Coin", "Plate", "Globe", "Watermelon", "Orange", "Apple",
         "Tomato", "Meatball", "Donut", "Egg", "Basketball", "Soccer Ball", "Tennis Ball", "Ping Pong Ball",
         "Golf Ball", "Car Tire", "Wheel", "Ring", "Bracelet", "Wall Clock", "Light Bulb", "Bottle Cap",
@@ -3278,7 +3278,7 @@ local WordBank = {
         "Mangosteen", "Cantaloupe", "Honeydew", "Pumpkin", "Cabbage", "Lettuce", "Radish", "Turnip",
         "Beet", "Garlic", "Mushroom Cap", "Berry", "Cranberry", "Raspberry",
     },
-    ["Things That Are Sharp"] = {
+    ["Benda Yang Tajam"] = {
         "Knife", "Scissors", "Razor Blade", "Needle", "Nail", "Sword", "Machete", "Axe",
         "Spear", "Saw", "Dagger", "Sickle", "Box Cutter", "Scythe", "Fishhook", "Syringe",
         "Barbed Wire", "Pocket Knife", "Kitchen Knife", "Bread Knife", "Hacksaw", "Chisel", "Flathead Screwdriver", "Drill Bit",
@@ -3295,7 +3295,7 @@ local WordBank = {
         "Pushpin", "Tack", "Spike", "Spur", "Barb", "Splinter", "Shard", "Obsidian",
         "Flint", "Serrated Blade", "Circular Saw", "Jigsaw", "Band Saw", "Miter Saw", "Lawnmower Blade", "Blender Blade",
     },
-    ["Things That Are Soft"] = {
+    ["Benda Yang Lembut"] = {
         "Cotton", "Feather", "Sponge", "Pillow", "Bolster", "Blanket", "Stuffed Animal", "Teddy Bear",
         "Marshmallow", "Jelly", "Tofu", "White Bread", "Sponge Cake", "Cotton Candy", "Ice Cream", "Pudding",
         "Agar-Agar", "Porridge", "Rice", "Banana", "Avocado", "Mango", "Foam", "Silk",
@@ -3315,7 +3315,7 @@ local WordBank = {
         "Kiwi", "Ripe Tomato", "Slime", "Putty", "Kinetic Sand", "Memory Foam", "Gel", "Silicone",
         "Bubble Bath", "Shaving Cream", "Lotion", "Lip Balm",
     },
-    ["Things That Are Sweet"] = {
+    ["Benda Yang Manis"] = {
         "Sugar", "Honey", "Chocolate", "Candy", "Marshmallow", "Ice Cream", "Cake", "Sponge Cake",
         "Donut", "Wafer", "Biscuit", "Cookies", "Brownies", "Cheesecake", "Tiramisu", "Macaron",
         "Lollipop", "Caramel", "Nougat", "Fudge", "Jelly", "Agar-Agar", "Pudding", "Fried Banana",
@@ -3336,7 +3336,7 @@ local WordBank = {
         "Pear", "Plum", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Fig", "Papaya",
         "Guava", "Passion Fruit", "Dragon Fruit", "Persimmon", "Pomegranate", "Orange",
     },
-    ["Things That Are White"] = {
+    ["Benda Berwarna Putih"] = {
         "Snow", "Ice", "Milk", "Rice", "Flour", "Sugar", "Salt", "Cotton",
         "Clouds", "Paper", "Notebook", "Wall", "White Paint", "Chalk", "Marble", "Pearl",
         "Teeth", "Bone", "Egg", "Egg White", "Tofu", "Yogurt", "Cheese", "Mayonnaise",
@@ -3358,7 +3358,7 @@ local WordBank = {
         "Beluga Whale", "Snowy Owl", "Seagull", "Pelican", "Egret", "Cockatoo", "Albatross", "Goose",
         "White Tiger", "Albino", "Ghost", "Skeleton", "Skull", "Moon", "Stars", "Milky Way",
     },
-    ["Things That Are Yellow"] = {
+    ["Benda Berwarna Kuning"] = {
         "Sun", "Banana", "Lemon", "Lime", "Corn", "Butter", "Omelet", "Cheese",
         "Pineapple", "Mango", "Papaya", "Sunflower", "Marigold", "Dandelion", "Traffic Light", "Taxi",
         "School Bus", "Pencil", "Sticky Notes", "Yellow Marker", "Highlighter", "Hard Hat", "Safety Vest", "Warning Sign",
@@ -3380,7 +3380,7 @@ local WordBank = {
         "Pluto", "Woodstock", "Charmander", "Jolteon", "Zapdos", "Psyduck", "Raincoat", "Rubber Gloves",
         "Sponge", "Post-it Note", "Yellow Pages", "Hazard Tape", "Caution Cone", "Bulldozer", "Excavator", "Crane",
     },
-    ["Things That Bite or Sting"] = {
+    ["Hewan Yang Menggigit atau Menyengat"] = {
         "Butterfly", "Bee", "Ant", "Mosquito", "Fly", "Cockroach", "Grasshopper", "Dragonfly",
         "Beetle", "Caterpillar", "Termite", "Wasp", "Flea", "Moth", "Ladybug", "Flying Termite",
         "Praying Mantis", "Damselfly", "Rhinoceros Beetle", "Weaver Ant", "Red Ant", "Black Ant", "Honeybee", "Bedbug",
@@ -3473,7 +3473,7 @@ local WordBank = {
         "Tick", "Bed Bug", "Deer Fly", "Centipede", "Scorpion", "Black Widow Spider", "Brown Recluse Spider", "Tarantula",
         "Funnel-Web Spider", "Portuguese Man o War", "Cone Snail", "Venomous Snake", "Vampire Bat", "Leech", "Horse Leech", "Dragonfly Nymph",
     },
-    ["Things That Come in Pairs"] = {
+    ["Benda Yang Berpasangan"] = {
         "Shoes", "Sandals", "Socks", "Gloves", "Earrings", "Cufflinks", "Shoelaces", "Chopsticks",
         "Glasses", "Skis", "Ski Poles", "Crutches", "Dumbbells", "Roller Skates", "Oars", "Rackets",
         "Hands", "Feet", "Eyes", "Ears", "Wings", "Wheels", "Train Tracks", "Headphones",
@@ -3493,7 +3493,7 @@ local WordBank = {
         "Cymbals", "Maracas", "Castanets", "Dice", "Dominoes", "Playing Cards", "Twins", "Bride and Groom",
         "Husband and Wife", "Parents", "Grandparents", "Paddles",
     },
-    ["Things That Fly"] = {
+    ["Benda Yang Bisa Terbang"] = {
         "Airplane", "Helicopter", "Drone", "Kite", "Hot Air Balloon", "Rocket", "Bird", "Butterfly",
         "Bee", "Dragonfly", "Mosquito", "Fly", "Beetle", "Eagle", "Pigeon", "Seagull",
         "Stork", "Bat", "Flying Squirrel", "Paraglider", "Hang Glider", "Fighter Jet", "Helium Balloon", "Paper Airplane",
@@ -3513,7 +3513,7 @@ local WordBank = {
         "Mayfly", "Damselfly", "Fruit Fly", "Horsefly", "Gnat", "Flea", "Flying Lemur", "Sugar Glider",
         "Flying Fox", "Fruit Bat", "Vampire Bat", "Pterodactyl",
     },
-    ["Things That Glow"] = {
+    ["Benda Yang Bercahaya"] = {
         "Sun", "Moon", "Star", "Lamp", "Candle", "Flashlight", "Fire", "Lightning",
         "Aurora", "Lava", "Phosphorus", "Firefly", "Jellyfish", "Bioluminescent Mushroom", "Crystal", "Diamond",
         "Prism", "TV Screen", "Phone Screen", "Laptop Screen", "LED Light", "Neon Light", "Streetlight", "Red Light",
@@ -3533,7 +3533,7 @@ local WordBank = {
         "X-Ray", "Laser Pointer", "Lightsaber", "Lighter", "Incense Ember", "Glowing Charcoal", "Hot Iron", "Molten Metal",
         "Toaster Coil", "Stove Burner", "Pilot Light", "Sky Lantern",
     },
-    ["Things That Grow"] = {
+    ["Benda Yang Tumbuh"] = {
         "Tree", "Flower", "Grass", "Moss", "Mushroom", "Rice Plant", "Corn", "Cassava",
         "Sweet Potato", "Potato", "Carrot", "Radish", "Onion", "Cabbage", "Spinach", "Water Spinach",
         "Tomato", "Chili Pepper", "Eggplant", "Cucumber", "Watermelon", "Melon", "Banana", "Mango",
@@ -3558,7 +3558,7 @@ local WordBank = {
         "Volcano", "City", "Population", "Economy", "Business", "Company", "Account", "Savings",
         "Interest", "Debt", "Knowledge", "Skill",
     },
-    ["Things That Have a Tail"] = {
+    ["Benda Yang Punya Ekor"] = {
         "Dog", "Cat", "Cow", "Horse", "Pig", "Goat", "Sheep", "Rabbit",
         "Mouse", "Squirrel", "Fox", "Wolf", "Lion", "Tiger", "Cheetah", "Jaguar",
         "Leopard", "Elephant", "Giraffe", "Zebra", "Deer", "Monkey", "Bear", "Panda",
@@ -3580,7 +3580,7 @@ local WordBank = {
         "Newt", "Axolotl", "Horseshoe Crab", "Springtail", "Whip Scorpion", "Pheasant", "Turkey", "Rooster",
         "Swallow", "Lyrebird", "Bird of Paradise", "Quetzal", "Toucan", "Macaw", "Parrot", "Coat",
     },
-    ["Things That Make Noise"] = {
+    ["Benda Yang Berisik"] = {
         "Bomb", "Firecracker", "Fireworks", "Thunder", "Jet Engine", "Factory Machine", "Drill", "Chainsaw",
         "Air Compressor", "Generator", "Car Horn", "Siren", "Alarm", "School Bell", "Drums", "Gong",
         "Trumpet", "Megaphone", "Speaker", "Subwoofer", "Helicopter", "Truck", "Train", "Motorcycle",
@@ -3600,7 +3600,7 @@ local WordBank = {
         "Sonic Boom", "Rocket Launch", "Space Shuttle", "Volcanic Eruption", "Avalanche", "Landslide", "Tornado", "Hailstorm",
         "Heavy Rain", "Wind", "Buzzer",
     },
-    ["Things That Make You Cry"] = {
+    ["Hal Yang Membuat Menangis"] = {
         "Chopping Onions", "Sad Movie", "Heartbreak", "Breakup", "Loss of a Loved One", "Funeral", "Goodbye", "Moving Away",
         "Loneliness", "Homesickness", "Failure", "Failing an Exam", "Losing a Job", "Betrayal", "Getting Lied To", "Bullying",
         "Rejection", "Disappointment", "Regret", "Guilt", "Physical Pain", "Stubbing Your Toe", "Stepping on a Lego", "Paper Cut",
@@ -3614,7 +3614,7 @@ local WordBank = {
         "Coco Ending", "Hachiko", "Marley & Me", "The Lion King", "Grave of the Fireflies", "Losing Money", "Broken Phone", "Car Accident",
         "Getting Lost", "Being Scolded",
     },
-    ["Things That Smell Good"] = {
+    ["Benda Yang Harum"] = {
         "Perfume", "Deodorant", "Soap", "Shampoo", "Conditioner", "Lotion", "Face Cream", "Lip Balm",
         "Body Scrub", "Essential Oil", "Diffuser", "Scented Candle", "Incense", "Rose", "Jasmine", "Lavender",
         "Ylang-Ylang", "Sandalwood", "Agarwood", "Cinnamon", "Vanilla", "Chocolate", "Coffee", "Toast",
@@ -3635,7 +3635,7 @@ local WordBank = {
         "Honey", "Maple Syrup", "Caramel", "New Car", "New Book", "Crayons", "Play-Doh", "Clean Laundry",
         "Dryer Sheets", "Toothpaste", "Mouthwash", "Scented Eraser", "Scented Marker", "Bouquet",
     },
-    ["Things That Spin"] = {
+    ["Benda Yang Berputar"] = {
         "Wheel", "Fan", "Propeller", "Spinning Top", "Electric Drill", "Blender", "Ferris Wheel", "Steering Wheel",
         "Washing Machine", "CD", "DVD", "Bicycle Wheel", "Car Wheel", "Mixer", "Windmill", "Merry-Go-Round",
         "Turbine", "Gear", "Pulley", "Vinyl Record", "Helicopter Rotor", "Cable Reel", "Compass Needle", "Cassette Tape",
@@ -3652,7 +3652,7 @@ local WordBank = {
         "Projector", "Kaleidoscope", "Pinwheel", "Weather Vane", "Anemometer", "Turnstile", "Carousel", "Tilt-A-Whirl",
         "Gravitron", "Spinning Chair", "Office Chair", "Bar Stool", "Globe", "Disco Ball", "Radar Dish", "Washing Drum",
     },
-    ["Things That Use Electricity"] = {
+    ["Benda Yang Menggunakan Listrik"] = {
         "Lamp", "TV", "Refrigerator", "Washing Machine", "Air Conditioner", "Fan", "Computer", "Laptop",
         "Smartphone", "Charger", "Printer", "Scanner", "Blender", "Mixer", "Rice Cooker", "Microwave",
         "Electric Oven", "Toaster", "Iron", "Hair Dryer", "Vacuum Cleaner", "Sewing Machine", "Dishwasher", "Water Dispenser",
@@ -3673,7 +3673,7 @@ local WordBank = {
         "Subway", "Tram", "Trolleybus", "Golf Cart", "Electric Scooter", "Hoverboard", "Segway", "Forklift",
         "Crane", "X-Ray Machine", "MRI Machine", "Ultrasound Machine", "Defibrillator", "Ventilator",
     },
-    ["Things With Legs"] = {
+    ["Benda Yang Punya Kaki"] = {
         "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder",
         "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey",
         "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab",
@@ -3698,7 +3698,7 @@ local WordBank = {
         "Moth", "Termite", "Flea", "Tick", "Mite", "Praying Mantis", "Caterpillar", "Hermit Crab",
         "Horseshoe Crab", "Tarantula", "Robot", "Android",
     },
-    ["Things You Can Bake"] = {
+    ["Makanan Yang Bisa Dipanggang"] = {
         "Fried Rice", "Fried Noodles", "Chicken Satay", "Meatballs", "Chicken Soup", "Beef Rendang", "Gado-Gado", "Padang Rice",
         "Fried Chicken", "Grilled Chicken", "Fried Catfish", "Stir-Fried Vegetables", "Coconut Rice", "Chicken Porridge", "Rice Cake", "Fried Tofu",
         "Fried Tempeh", "Black Beef Soup", "Jackfruit Stew", "Fish Cake", "Stuffed Pancake", "Yellow Rice", "Grilled Fish", "Soup",
@@ -3753,7 +3753,7 @@ local WordBank = {
         "Stuffed Peppers", "Focaccia", "Bagels", "Cinnamon Rolls", "Banana Bread", "Zucchini Bread", "Macarons", "Meringues",
         "Brownie Bites", "Baked Donuts", "Calzone",
     },
-    ["Things You Can Do on a Phone"] = {
+    ["Hal Yang Bisa Dilakukan di Ponsel"] = {
         "Calling", "Texting", "Chatting", "Video Calling", "Taking Photos", "Recording Videos", "Scrolling Social Media", "Watching YouTube",
         "Watching TikTok", "Watching Movies", "Listening to Music", "Listening to Podcasts", "Playing Games", "Browsing the Internet", "Reading News", "Reading E-Books",
         "Reading Comics", "Online Shopping", "Ordering Food", "Booking a Ride", "Mobile Banking", "Transferring Money", "Paying Bills", "Checking Emails",
@@ -3765,7 +3765,7 @@ local WordBank = {
         "Hotspotting", "Connecting to Bluetooth", "Controlling Smart Home Devices", "Casting to TV", "Booking Flights", "Booking Hotels", "Checking Bus Schedules", "Ordering Groceries",
         "Tracking Packages", "Reading Reviews", "Writing Reviews", "Posting Stories", "Going Live", "Streaming", "Vlogging", "Podcasting",
     },
-    ["Things You Can Throw"] = {
+    ["Benda Yang Bisa Dilempar"] = {
         "Ball", "Rock", "Spear", "Arrow", "Boomerang", "Grenade", "Bomb", "Throwing Knife",
         "Shuriken", "Frisbee", "Discus", "Javelin", "Hammer", "Shot Put", "Basketball", "Soccer Ball",
         "Tennis Ball", "Golf Ball", "Baseball", "Bowling Ball", "Paper", "Sponge", "Pillow", "Doll",
@@ -3786,7 +3786,7 @@ local WordBank = {
         "Stuffed Animal", "Teddy Bear", "Action Figure", "Toy Car", "Lego Brick", "Block", "Aerobie", "Chakram",
         "Baton", "Pom-Pom", "Life Preserver", "Anchor", "Shuttlecock",
     },
-    ["Types of Fish"] = {
+    ["Jenis Ikan"] = {
         "Catfish", "Tilapia", "Carp", "Gourami", "Tuna", "Salmon", "Shark", "Stingray",
         "Betta", "Koi", "Sardine", "Snapper", "Pomfret", "Pangasius", "Mackerel Tuna", "Guppy",
         "Eel", "Oscar", "Skipjack Tuna", "Rabbitfish", "Spanish Mackerel", "Arowana", "Milkfish", "Mackerel",
@@ -3810,7 +3810,7 @@ local WordBank = {
         "Bluefin Tuna", "Yellowfin Tuna", "Atlantic Salmon", "Chinook Salmon", "Sockeye Salmon", "Rainbow Trout", "Brook Trout", "Brown Trout",
         "Char", "Arctic Char",
     },
-    ["Vehicles"] = {
+    ["Kendaraan"] = {
         "Car", "Motorcycle", "Bicycle", "Bus", "Truck", "Train", "Airplane", "Helicopter",
         "Ship", "Boat", "Taxi", "Subway", "Light Rail", "Ferry", "Scooter", "Rickshaw",
         "Ambulance", "Tractor", "Canoe", "Submarine", "Bullet Train", "Semi-Truck", "Pickup Truck", "Fire Truck",
@@ -3835,7 +3835,7 @@ local WordBank = {
         "Zamboni", "Golf Cart", "Dune Buggy", "Sandrail", "Wheelbarrow", "Wheelchair", "Stroller", "Baby Carriage",
         "Shopping Cart", "Sleigh", "Toboggan", "Dog Sled",
     },
-    ["Video Game Characters"] = {
+    ["Karakter Video Game"] = {
         "Mario", "Luigi", "Princess Peach", "Bowser", "Link", "Zelda", "Ganondorf", "Sonic",
         "Tails", "Knuckles", "Pikachu", "Kratos", "Master Chief", "CJ", "Trevor Philips", "Michael De Santa",
         "Franklin Clinton", "Arthur Morgan", "John Marston", "Cloud Strife", "Sephiroth", "Tifa Lockhart", "Aerith Gainsborough", "Solid Snake",
@@ -3862,7 +3862,7 @@ local WordBank = {
         "Thresh", "Teemo", "Pudge", "Invoker", "Juggernaut", "Bayonetta", "2B", "9S",
         "A2", "Joker", "Morgana", "Noctis", "Lightning", "Squall", "Tidus", "Cloud",
     },
-    ["Ways to Move"] = {
+    ["Cara Bergerak"] = {
         "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping",
         "Crawling", "Creeping", "Climbing", "Swimming", "Diving", "Floating", "Flying", "Gliding",
         "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Skiing", "Snowboarding", "Surfing",
@@ -3879,7 +3879,7 @@ local WordBank = {
         "Hang Gliding", "Teleporting", "Levitating", "Moonwalking", "Shuffling", "Waddling", "Scuttling", "Scurrying",
         "Scampering", "Writhing", "Wiggling", "Squirming", "Inchworming", "Burrowing", "Digging",
     },
-    ["Weapons"] = {
+    ["Senjata"] = {
         "Sword", "Spear", "Bow and Arrow", "Dagger", "Pistol", "Rifle", "Axe", "Arrow",
         "Machete", "Katana", "Shield", "Landmine", "Grenade", "Boomerang", "Nunchucks", "Battle Axe",
         "Whip", "Wooden Sword", "Machine Gun", "Nuclear Weapon", "Bomb", "Missile", "Torpedo", "Cannon",
@@ -3898,7 +3898,7 @@ local WordBank = {
         "Atomic Bomb", "Hydrogen Bomb", "ICBM", "Cruise Missile", "Guided Missile", "Depth Charge", "Sea Mine", "Anti-Aircraft Gun",
         "Howitzer", "Tank Gun",
     },
-    ["Weather and Disasters"] = {
+    ["Cuaca dan Bencana"] = {
         "Rain", "Storm", "Thunder", "Lightning", "Overcast", "Sunny", "Fog", "Strong Wind",
         "Drizzle", "Scorching Heat", "Cloudy", "Whirlwind", "Tornado", "Blizzard", "Hail", "Typhoon",
         "Hurricane", "Cyclone", "Sandstorm", "Heatwave", "Wildfire", "Flood", "Flash Flood", "Landslide",
@@ -3917,7 +3917,7 @@ local WordBank = {
         "Locust Swarm", "Red Tide", "Algal Bloom", "Oil Spill", "Nuclear Meltdown", "Radiation Leak", "Chemical Spill", "Power Outage",
         "Blackout", "Solar Flare",
     },
-    ["Winter Things"] = {
+    ["Hal-Hal Musim Dingin"] = {
         "Rain", "Storm", "Thunder", "Lightning", "Overcast", "Sunny", "Fog", "Strong Wind",
         "Drizzle", "Scorching Heat", "Cloudy", "Whirlwind", "Tornado", "Blizzard", "Hail", "Typhoon",
         "Hurricane", "Cyclone", "Sandstorm", "Heatwave", "Wildfire", "Flood", "Flash Flood", "Landslide",
@@ -5113,7 +5113,7 @@ local function vip_submit_answer(word)
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
         set_vip_status("Kirim: " .. word, Theme.Green)
-        task.delay(0.15, function() vip_submitting = false end)
+        task.delay(0.06, function() vip_submitting = false end)
         return true
     end
 
@@ -5126,7 +5126,7 @@ local function vip_submit_answer(word)
     end)
 
     set_vip_status("Kirim (retry): " .. word, Theme.Green)
-    task.delay(0.2, function() vip_submitting = false end)
+    task.delay(0.08, function() vip_submitting = false end)
     return true
 end
 
@@ -5308,7 +5308,7 @@ end)
 -- ==========================================
 task.spawn(function()
     while is_running do
-        task.wait(0.15)
+        task.wait(0.08)
         local raw = scan_raw_category()
 
         if vip_auto_check then
@@ -5396,7 +5396,7 @@ end)
 
 task.spawn(function()
     while is_running do
-        task.wait(0.25)
+        task.wait(0.08)
         if is_vip_unlocked and vip_auto_answer and not vip_submitting then
             if vip_auto_check then
                 local immediate_cat = scan_raw_category()
