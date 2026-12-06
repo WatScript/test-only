@@ -4066,7 +4066,7 @@ local function vip_submit_answer(word)
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
         set_vip_status("Send: " .. word, Theme.Green)
-        task.delay(0.15, function() vip_submitting = false end)
+        task.delay(0.05, function() vip_submitting = false end)
         return true
     end
 
@@ -4079,7 +4079,7 @@ local function vip_submit_answer(word)
     end)
 
     set_vip_status("Kirim (retry): " .. word, Theme.Green)
-    task.delay(0.2, function() vip_submitting = false end)
+    task.delay(0.1, function() vip_submitting = false end)
     return true
 end
 
@@ -4349,7 +4349,7 @@ end)
 
 task.spawn(function()
     while is_running do
-        task.wait(0.25)
+        task.wait(0.1)
         if is_vip_unlocked and vip_auto_answer and not vip_submitting then
             if vip_auto_check then
                 local immediate_cat = scan_raw_category()
