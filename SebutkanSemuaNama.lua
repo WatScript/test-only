@@ -446,111 +446,179 @@ end
 -- WORDBANK (KATEGORI DAN JAWAPAN TERBAIK)
 -- ==========================================
 local WordBank = {
-    ["Video Game"] = {
-        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", "Rosalina",
-        "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp",
-        "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha",
-        "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain",
-        "Pikachu", "Charizard", "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario",
-        "Greninja", "Rayquaza", "Lugia", "Ho-Oh", "Arceus", "Dialga", "Palkia", "Giratina", "Mew", "Celebi",
-        "Kirby", "King Dedede", "Meta Knight", "Bandana Dee", "Marx", "Magolor", "Galacta Knight", "Taranza", "Susie", "Hyness",
-        "Donkey Kong", "Diddy Kong", "Dixie Kong", "Funky Kong", "Cranky Kong", "King K. Rool", "Lanky Kong", "Tiny Kong", "Chunky Kong", "Rambi",
-        "Fox McCloud", "Falco Lombardi", "Wolf O'Donnell", "Slippy Toad", "Peppy Hare", "Krystal", "Pigma Dengar", "Andrew Oikonny", "Leon Powalski", "Panther Caroso",
-        "Ness", "Lucas", "Paula", "Jeff", "Poo", "Kumatora", "Duster", "Flint", "Claus", "Giygas",
-        "Porky Minch", "Masked Man", "Ninten", "Ana", "Loid", "Teddy", "Earthbound", "Mother 3", "Fire Emblem", "Marth",
-        "Roy", "Ike", "Lucina", "Robin", "Corrin", "Byleth", "Chrom", "Lyndis", "Hector", "Eliwood",
-        "Sonic", "Tails", "Knuckles", "Amy Rose", "Shadow", "Rouge", "Silver", "Blaze", "Cream", "Cheese",
-        "Eggman", "Metal Sonic", "Mephiles", "Infinite", "Zavok", "Zazz", "Zomom", "Master Zik", "Zeena", "Zor",
-        "Mega Man", "Proto Man", "Bass", "Roll", "Dr Light", "Dr Wily", "Cut Man", "Guts Man", "Ice Man", "Fire Man",
-        "Bomb Man", "Elec Man", "Air Man", "Bubble Man", "Quick Man", "Crash Man", "Flash Man", "Heat Man", "Wood Man", "Metal Man",
-        "Ryu", "Ken", "Chun-Li", "Guile", "Blanka", "Zangief", "Dhalsim", "Balrog", "Vega", "Sagat",
-        "M. Bison", "Akuma", "Cammy", "T. Hawk", "Fei Long", "Dee Jay", "E. Honda", "Dan", "Sakura", "Karin",
-        "Pac-Man", "Ms. Pac-Man", "Blinky", "Pinky", "Inky", "Clyde", "Galaga", "Space Invaders", "Asteroids", "Pong",
-        "Tetris", "Frogger", "Donkey Kong Arcade", "Q-Bert", "Centipede", "Missile Command", "Defender", "Zaxxon", "Dig Dug", "Galaga",
-        "Lara Croft", "Master Chief", "Cortana", "Arbiter", "Sergeant Johnson", "Captain Price", "Ghost", "Soap", "Roach", "Shepherd",
-        "Kratos", "Atreus", "Deimos", "Ares", "Athena", "Zeus", "Poseidon", "Hades", "Freya", "Baldur",
-        "Thor", "Odin", "Tyr", "Mimir", "Brok", "Sindri", "Angrboda", "Surtr", "Nidhogg", "Fenrir",
-        "Nathan Drake", "Victor Sullivan", "Elena Fisher", "Chloe Frazer", "Sam Drake", "Rafe Adler", "Avery", "Nadine Ross", "Cassie Drake", "Marisa Chase",
-        "Joel", "Ellie", "Tess", "Bill", "Henry", "Sam", "Tommy", "Maria", "Dina", "Jesse",
-        "Abby", "Owen", "Mel", "Manny", "Nora", "Lev", "Yara", "Isaac", "David", "Riley",
-        "Aloy", "Erend", "Varl", "Sylens", "Avad", "Talanah", "Zo", "Kotallo", "Hekarro", "Beta",
-        "Jin Sakai", "Yuna", "Shimura", "Ryuzo", "Khotun Khan", "Norio", "Sensei Ishikawa", "Lady Masako", "Taka", "Kenji",
-        "Cloud Strife", "Tifa Lockhart", "Aerith Gainsborough", "Sephiroth", "Barret Wallace", "Red XIII", "Cid Highwind", "Yuffie Kisaragi", "Vincent Valentine", "Cait Sith",
-        "Zack Fair", "Genesis Rhapsodos", "Angeal Hewley", "Rufus Shinra", "Tseng", "Elena", "Rude", "Reno", "Hojo", "Lucrecia",
-        "Lightning", "Snow", "Hope", "Fang", "Vanille", "Sazh", "Noctis", "Ignis", "Gladiolus", "Prompto",
-        "Lunafreya", "Ardyn", "Cor", "Aranea", "Iris", "Tidus", "Yuna", "Auron", "Lulu", "Wakka",
-        "Kimahri", "Rikku", "Seymour", "Jecht", "Braska", "Tidus Sr", "Terra Branford", "Locke Cole", "Celes Chere", "Edgar Figaro",
-        "Sabin Figaro", "Shadow", "Cyan Garamonde", "Gau", "Setzer Gabbiani", "Mog", "Umaro", "Gogo", "Relm Arrowny", "Strago Magus",
-        "Kefka Palazzo", "Gestahl", "Bartz Klauser", "Lenna Charlotte", "Galuf Halm", "Faris Scherwiz", "Krile Mayer", "Exdeath", "Gilgamesh", "Enkidu",
-        "Cecil Harvey", "Rosa Joanna", "Kain Highwind", "Rydia", "Yang Fang Leiden", "Edward Chris", "Tellah", "Palom", "Porom", "Golbez",
-        "Zeromus", "Firion", "Maria", "Guy", "Minwu", "Leon", "Leila", "Ricard", "Emperor Mateus", "Deumion",
-        "Warrior of Light", "Garland", "Onion Knight", "Dark Knight", "Master", "Chaos", "Ezio Auditore", "Altair Ibn-La'Ahad", "Connor Kenway", "Edward Kenway",
-        "Arno Dorian", "Jacob Frye", "Evie Frye", "Bayek", "Kassandra", "Alexios", "Eivor", "Basim", "Desmond Miles", "Lucy Stillman",
-        "Geralt of Rivia", "Ciri", "Yennefer", "Triss Merigold", "Dandelion", "Zoltan", "Vesemir", "Lambert", "Eskel", "Regis",
-        "Arthur Morgan", "John Marston", "Dutch van der Linde", "Hosea Matthews", "Bill Williamson", "Javier Escuella", "Charles Smith", "Lenny Summers", "Sean MacGuire", "Micah Bell",
-        "Niko Bellic", "Roman Bellic", "Little Jacob", "Brucie Kibbutz", "Dwayne Forge", "Luis Lopez", "Gay Tony", "Trevor Philips", "Michael De Santa", "Franklin Clinton",
-        "Lamar Davis", "Amanda De Santa", "Jimmy De Santa", "Tracey De Santa", "Ron Jakowski", "Wade Hebert", "Lester Crest", "Dave Norton", "Steve Haines", "Devin Weston",
-        "CJ", "Sweet", "Big Smoke", "Ryder", "OG Loc", "Catalina", "Zero", "Woozie", "Caesar", "Kendl",
-        "Tommy Vercetti", "Ken Rosenberg", "Lance Vance", "Sonny Forelli", "Ricardo Diaz", "Colonel Cortez", "Avery Carrington", "Mercedes Cortez", "Phil Cassidy", "Umberto Robina",
-        "Doom Slayer", "Samuel Hayden", "VEGA", "Deag Nilox", "Deag Ranak", "Deag Grav", "Khan Maykr", "Icon of Sin", "BJ Blazkowicz", "Anya",
-        "Set Roth", "Sigrun", "Fergus", "Wyatt", "Gordon Freeman", "Alyx Vance", "Eli Vance", "Barney Calhoun", "Wallace Breen", "G-Man",
-        "Chell", "GLaDOS", "Wheatley", "Cave Johnson", "Caroline", "Atlas", "P-Body", "Turret", "Companion Cube", "Aperture",
-        "Commander Shepard", "Garrus Vakarian", "Liara T'Soni", "Urdnot Wrex", "Tali'Zorah", "Ashley Williams", "Kaidan Alenko", "Jack", "Miranda Lawson", "Thane Krios",
-        "Grunt", "Mordin Solus", "Samara", "Legion", "Javik", "James Vega", "EDI", "Admiral Hackett", "The Illusive Man", "Kai Leng",
-        "Solid Snake", "Big Boss", "Raiden", "Ocelot", "Meryl Silverburgh", "Hal Emmerich", "Naomi Hunter", "Liquid Snake", "Vulcan Raven", "Psycho Mantis",
-        "Sniper Wolf", "Decoy Octopus", "Revolver Ocelot", "Gray Fox", "Vamp", "Fortune", "Fatman", "Olga Gurlukovich", "Solidus Snake", "Dead Cell",
-        "Dante", "Vergil", "Nero", "Lady", "Trish", "Nico", "V", "Sparda", "Mundus", "Arkham",
-        "Bayonetta", "Jeanne", "Luka", "Rodin", "Cereza", "Enzo", "Ithavoll", "Balder", "Loptr", "Aesir",
-        "2B", "9S", "A2", "Commander", "Devola", "Popola", "Emil", "Adam", "Eve", "Red Girl",
-        "Shovel Knight", "Shield Knight", "King Knight", "Plague Knight", "Specter Knight", "Mage Knight", "Propeller Knight", "Polar Knight", "Tinker Knight", "Treasure Knight",
-        "Hollow Knight", "Hornet", "Grimm", "Grimmchild", "Zote", "Bretta", "Cornifer", "Iselda", "Lemm", "Millibelle",
-        "Ori", "Naru", "Ku", "Gumo", "Sein", "Shriek", "Will", "Chaos", "Niwen", "Baur",
-        "Cuphead", "Mugman", "Chalice", "King Dice", "The Devil", "Grim Matchstick", "Djimmi", "Beppi", "Wally Warbles", "Werner Werman",
-        "Crash Bandicoot", "Coco Bandicoot", "Aku Aku", "Dr Neo Cortex", "Dr N Gin", "Dingodile", "Tiny Tiger", "Dr Nefarious Tropy", "Nitrus Brio", "Oxide",
-        "Spyro", "Sparx", "Gnasty Gnorc", "Ripto", "Gulp", "Crush", "Hunter", "Elora", "Bianca", "Red",
-        "Ratchet", "Clank", "Jak", "Daxter", "Sackboy", "Ico", "Yorda", "Wander", "Agro", "Dormin",
-        "Sora", "Riku", "Kairi", "Roxas", "Axel", "Namine", "Xemnas", "Ansem", "Terra", "Aqua",
-        "Ventus", "Xehanort", "Master Eraqus", "Luxord", "Larxene", "Marluxia", "Vexen", "Lexaeus", "Zexion", "Saix",
-        "Rayman", "Globox", "Ly the Fairy", "Barbara", "Teensies", "Mr Dark", "Rabbid", "Betilla", "Murfy", "Ting",
-        "Banjo", "Kazooie", "Mumbo Jumbo", "Tooty", "Bottles", "Gruntilda", "Humba Wumba", "Jamjars", "Klungo", "Brentilda",
-        "Conker", "Berri", "The Great Mighty Poo", "Professor Von Kripplespac", "Don Weaso", "Master", "Panther King", "Heinrich", "Little Girl", "Buga",
-        "Steve", "Alex", "Creeper", "Enderman", "Skeleton", "Zombie", "Spider", "Villager", "Herobrine", "Notch",
-        "Among Us Crewmate", "Among Us Impostor", "Rocket", "Groot", "Starlord", "Gamora", "Mantis", "Drax", "Nebula", "Thanos",
-        "Halo Master Chief", "Arbiter", "Guilty Spark", "Sergeant Avery Johnson", "Miranda Keyes", "Captain Keyes", "Prophet of Truth", "Prophet of Regret", "Prophet of Mercy", "Didact",
-        "Isaac Clarke", "Ellie Langford", "John Carver", "Nicole Brennan", "Stross", "Kendra Daniels", "Chen Hammond", "Daina Le Guin", "Jacob Temple", "Nolan Stross",
-        "Alien", "Predator", "Ellen Ripley", "Dutch", "Billy", "Mac", "Dillon", "Hawkins", "Poncho", "Anna",
-        "Marcus Fenix", "Dom Santiago", "Cole Train", "Baird", "Carmine", "Anya Stroud", "Sam Byrne", "Jace Stratton", "Sofia Hendrick", "Paduk",
-        "Lancer", "Hammerburst", "Gnasher", "Boomshot", "Longshot", "Scorcher", "Torque Bow", "Mortar", "Mulcher", "Booshka",
-        "Agent 47", "Diana Burnwood", "Lucas Grey", "Olivia Hall", "Arthur Edwards", "Providence", "Sam Fisher", "Victor Coste", "Anna Grimsdottir", "Lambert",
-        "Altus", "Snake Pass", "Yooka", "Laylee", "Trowzer", "Kartos", "Dr Puzz", "Capital B", "Dr Quack", "Five Tonics",
-        "Shovel", "Flame Sprite", "Paddle Star", "Chaos Orb", "Relic", "Whetstone", "Heirlooms", "Wraith", "Bloodhound", "Bangalore",
-        "Caustic", "Mirage", "Pathfinder", "Gibraltar", "Lifeline", "Crypto", "Wattson", "Revenant", "Loba", "Rampart",
-        "Horizon", "Fuse", "Valkyrie", "Seer", "Ash", "Mad Maggie", "Newcastle", "Vantage", "Catalyst", "Ballistic",
-        "Conduit", "Alter", "Sparrow", "Titan Hunter", "Warlock", "Hunter", "Destiny Ghost", "Cayde-6", "Zavala", "Ikora Rey",
-        "Eris Morn", "Drifter", "Crow", "Mara Sov", "Uldren Sov", "Ana Bray", "Osiris", "Saint-14", "Mithrax", "Empress Caiatl",
-        "Oryx", "Crota", "Savathun", "Rhulk", "Calus", "Dominus Ghaul", "Riven", "Fikrul", "Taniks", "Quria",
-        "Doom", "Quake", "Unreal Tournament", "Half-Life", "Portal", "Team Fortress 2", "Left 4 Dead", "Payday", "PUBG", "Fortnite",
-        "Apex Legends", "Warzone", "Valorant", "Overwatch", "Halo", "Call of Duty", "Battlefield", "Counter-Strike", "Rainbow Six", "Escape from Tarkov",
-        "Minecraft", "Terraria", "Stardew Valley", "Factorio", "Rimworld", "Dwarf Fortress", "Valheim", "Subnautica", "No Man's Sky", "Astroneer",
-        "Dark Souls", "Elden Ring", "Bloodborne", "Sekiro", "Demon's Souls", "Nioh", "Monster Hunter", "Dragon's Dogma", "Mortal Shell", "Salt and Sanctuary",
-        "Resident Evil", "Silent Hill", "Outlast", "Amnesia", "SOMA", "Alien Isolation", "Five Nights at Freddy's", "Phasmophobia", "Visage", "Layers of Fear",
-        "The Witcher", "Skyrim", "Oblivion", "Morrowind", "Dragon Age", "Mass Effect", "Baldur's Gate", "Divinity", "Pillars of Eternity", "Planescape Torment",
-        "Cyberpunk 2077", "Deus Ex", "Prey", "Dishonored", "Bioshock", "System Shock", "Prey 2017", "Wolfenstein", "Doom Eternal", "Quake Champions",
-        "Super Smash Bros", "Tekken", "Mortal Kombat", "Street Fighter", "Guilty Gear", "BlazBlue", "King of Fighters", "Virtua Fighter", "Dead or Alive", "Soul Calibur",
-        "Gran Turismo", "Forza Horizon", "Need for Speed", "Mario Kart", "F-Zero", "Burnout", "Ridge Racer", "Wipeout", "Daytona USA", "OutRun",
-        "FIFA", "PES", "NBA 2K", "Madden", "NHL", "MLB The Show", "Tony Hawk", "SSX", "Skate", "Punch-Out",
-        "Wii Sports", "Ring Fit", "Just Dance", "Guitar Hero", "Rock Band", "Dance Dance Revolution", "Beatmania", "Taiko no Tatsujin", "Osu", "Cytus",
-        "Nintendo Switch", "PlayStation 5", "Xbox Series X", "Game Boy", "GameCube", "Wii", "Wii U", "PS1", "PS2", "PS3",
-        "PS4", "Xbox", "Xbox 360", "Xbox One", "Dreamcast", "Sega Genesis", "SNES", "NES", "N64", "Atari",
-        "Steam Deck", "PC Gaming", "Arcade Machine", "Pinball Machine", "VR Headset", "Oculus", "PSVR", "HTC Vive", "Meta Quest", "Joy-Con",
-        "DualSense", "Xbox Controller", "GameCube Controller", "N64 Controller", "Keyboard Mouse", "Joystick", "Fight Stick", "Steering Wheel", "Dance Pad", "Light Gun",
-        "Amiibo", "Skylanders", "Disney Infinity", "Loot Box", "Battle Pass", "Season Pass", "DLC", "Expansion Pack", "Microtransaction", "Gacha",
-        "RPG", "FPS", "MOBA", "Battle Royale", "Sandbox", "Survival", "Horror", "Platformer", "Fighting Game", "Racing Game",
-        "Sports Game", "Simulation", "Strategy", "Tower Defense", "Roguelike", "Roguelite", "Metroidvania", "Visual Novel", "Rhythm Game", "Puzzle Game",
-        "Open World", "Linear", "Multiplayer", "Co-op", "PvP", "PvE", "MMO", "MMORPG", "LAN Party", "Esports",
-        "Speedrun", "Noclip", "Glitch", "Easter Egg", "Secret Area", "Boss Fight", "Final Boss", "Side Quest", "Main Quest", "Lore",
-        "Cutscene", "NPC", "Respawn", "Checkpoint", "Save Point", "Game Over", "1UP", "Extra Life", "High Score", "Achievement",
-        "Trophy", "Platinum Trophy", "100 Percent", "New Game Plus", "Hard Mode", "Permadeath", "Roguelike Run", "Leaderboard", "Ranked Match", "Casual Match",
+        ["Video Game"] = {
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", 
+        "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", 
+        "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", 
+        "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", 
+        "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain", "Pikachu", "Charizard", 
+        "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario", 
+        "Greninja", "Rayquaza", "Lugia", "Ho-Oh", "Arceus", "Dialga", "Palkia", "Giratina", "Mew", 
+        "Celebi", "Kirby", "King Dedede", "Meta Knight", "Bandana Dee", "Marx", "Magolor", 
+        "Galacta Knight", "Taranza", "Susie", "Hyness", "Donkey Kong", "Diddy Kong", "Dixie Kong", 
+        "Funky Kong", "Cranky Kong", "King K. Rool", "Lanky Kong", "Tiny Kong", "Chunky Kong", 
+        "Rambi", "Fox McCloud", "Falco Lombardi", "Wolf O'Donnell", "Slippy Toad", "Peppy Hare", 
+        "Krystal", "Pigma Dengar", "Andrew Oikonny", "Leon Powalski", "Panther Caroso", "Ness", 
+        "Lucas", "Paula", "Jeff", "Poo", "Kumatora", "Duster", "Flint", "Claus", "Giygas", 
+        "Porky Minch", "Masked Man", "Ninten", "Ana", "Loid", "Teddy", "Earthbound", "Mother 3", 
+        "Fire Emblem", "Marth", "Roy", "Ike", "Lucina", "Robin", "Corrin", "Byleth", "Chrom", 
+        "Lyndis", "Hector", "Eliwood", "Sonic", "Tails", "Knuckles", "Amy Rose", "Shadow", "Rouge", 
+        "Silver", "Blaze", "Cream", "Cheese", "Eggman", "Metal Sonic", "Mephiles", "Infinite", 
+        "Zavok", "Zazz", "Zomom", "Master Zik", "Zeena", "Zor", "Mega Man", "Proto Man", "Bass", 
+        "Roll", "Dr Light", "Dr Wily", "Cut Man", "Guts Man", "Ice Man", "Fire Man", "Bomb Man", 
+        "Elec Man", "Air Man", "Bubble Man", "Quick Man", "Crash Man", "Flash Man", "Heat Man", 
+        "Wood Man", "Metal Man", "Ryu", "Ken", "Chun-Li", "Guile", "Blanka", "Zangief", "Dhalsim", 
+        "Balrog", "Vega", "Sagat", "M. Bison", "Akuma", "Cammy", "T. Hawk", "Fei Long", "Dee Jay", 
+        "E. Honda", "Dan", "Sakura", "Karin", "Pac-Man", "Ms. Pac-Man", "Blinky", "Pinky", "Inky", 
+        "Clyde", "Galaga", "Space Invaders", "Asteroids", "Pong", "Tetris", "Frogger", 
+        "Donkey Kong Arcade", "Q-Bert", "Centipede", "Missile Command", "Defender", "Zaxxon", 
+        "Dig Dug", "Lara Croft", "Master Chief", "Cortana", "Arbiter", "Sergeant Johnson", 
+        "Captain Price", "Ghost", "Soap", "Roach", "Shepherd", "Kratos", "Atreus", "Deimos", 
+        "Ares", "Athena", "Zeus", "Poseidon", "Hades", "Freya", "Baldur", "Thor", "Odin", "Tyr", 
+        "Mimir", "Brok", "Sindri", "Angrboda", "Surtr", "Nidhogg", "Fenrir", "Nathan Drake", 
+        "Victor Sullivan", "Elena Fisher", "Chloe Frazer", "Sam Drake", "Rafe Adler", "Avery", 
+        "Nadine Ross", "Cassie Drake", "Marisa Chase", "Joel", "Ellie", "Tess", "Bill", "Henry", 
+        "Sam", "Tommy", "Maria", "Dina", "Jesse", "Abby", "Owen", "Mel", "Manny", "Nora", "Lev", 
+        "Yara", "Isaac", "David", "Riley", "Aloy", "Erend", "Varl", "Sylens", "Avad", "Talanah", 
+        "Zo", "Kotallo", "Hekarro", "Beta", "Jin Sakai", "Yuna", "Shimura", "Ryuzo", "Khotun Khan", 
+        "Norio", "Sensei Ishikawa", "Lady Masako", "Taka", "Kenji", "Cloud Strife", 
+        "Tifa Lockhart", "Aerith Gainsborough", "Sephiroth", "Barret Wallace", "Red XIII", 
+        "Cid Highwind", "Yuffie Kisaragi", "Vincent Valentine", "Cait Sith", "Zack Fair", 
+        "Genesis Rhapsodos", "Angeal Hewley", "Rufus Shinra", "Tseng", "Elena", "Rude", "Reno", 
+        "Hojo", "Lucrecia", "Lightning", "Snow", "Hope", "Fang", "Vanille", "Sazh", "Noctis", 
+        "Ignis", "Gladiolus", "Prompto", "Lunafreya", "Ardyn", "Cor", "Aranea", "Iris", "Tidus", 
+        "Auron", "Lulu", "Wakka", "Kimahri", "Rikku", "Seymour", "Jecht", "Braska", "Tidus Sr", 
+        "Terra Branford", "Locke Cole", "Celes Chere", "Edgar Figaro", "Sabin Figaro", 
+        "Cyan Garamonde", "Gau", "Setzer Gabbiani", "Mog", "Umaro", "Gogo", "Relm Arrowny", 
+        "Strago Magus", "Kefka Palazzo", "Gestahl", "Bartz Klauser", "Lenna Charlotte", 
+        "Galuf Halm", "Faris Scherwiz", "Krile Mayer", "Exdeath", "Gilgamesh", "Enkidu", 
+        "Cecil Harvey", "Rosa Joanna", "Kain Highwind", "Rydia", "Yang Fang Leiden", 
+        "Edward Chris", "Tellah", "Palom", "Porom", "Golbez", "Zeromus", "Firion", "Guy", "Minwu", 
+        "Leon", "Leila", "Ricard", "Emperor Mateus", "Deumion", "Warrior of Light", "Garland", 
+        "Onion Knight", "Dark Knight", "Master", "Chaos", "Ezio Auditore", "Altair Ibn-La'Ahad", 
+        "Connor Kenway", "Edward Kenway", "Arno Dorian", "Jacob Frye", "Evie Frye", "Bayek", 
+        "Kassandra", "Alexios", "Eivor", "Basim", "Desmond Miles", "Lucy Stillman", 
+        "Geralt of Rivia", "Ciri", "Yennefer", "Triss Merigold", "Dandelion", "Zoltan", "Vesemir", 
+        "Lambert", "Eskel", "Regis", "Arthur Morgan", "John Marston", "Dutch van der Linde", 
+        "Hosea Matthews", "Bill Williamson", "Javier Escuella", "Charles Smith", "Lenny Summers", 
+        "Sean MacGuire", "Micah Bell", "Niko Bellic", "Roman Bellic", "Little Jacob", 
+        "Brucie Kibbutz", "Dwayne Forge", "Luis Lopez", "Gay Tony", "Trevor Philips", 
+        "Michael De Santa", "Franklin Clinton", "Lamar Davis", "Amanda De Santa", "Jimmy De Santa", 
+        "Tracey De Santa", "Ron Jakowski", "Wade Hebert", "Lester Crest", "Dave Norton", 
+        "Steve Haines", "Devin Weston", "CJ", "Sweet", "Big Smoke", "Ryder", "OG Loc", "Catalina", 
+        "Zero", "Woozie", "Caesar", "Kendl", "Tommy Vercetti", "Ken Rosenberg", "Lance Vance", 
+        "Sonny Forelli", "Ricardo Diaz", "Colonel Cortez", "Avery Carrington", "Mercedes Cortez", 
+        "Phil Cassidy", "Umberto Robina", "Doom Slayer", "Samuel Hayden", "Deag Nilox", 
+        "Deag Ranak", "Deag Grav", "Khan Maykr", "Icon of Sin", "BJ Blazkowicz", "Anya", 
+        "Set Roth", "Sigrun", "Fergus", "Wyatt", "Gordon Freeman", "Alyx Vance", "Eli Vance", 
+        "Barney Calhoun", "Wallace Breen", "G-Man", "Chell", "GLaDOS", "Wheatley", "Cave Johnson", 
+        "Caroline", "Atlas", "P-Body", "Turret", "Companion Cube", "Aperture", "Commander Shepard", 
+        "Garrus Vakarian", "Liara T'Soni", "Urdnot Wrex", "Tali'Zorah", "Ashley Williams", 
+        "Kaidan Alenko", "Jack", "Miranda Lawson", "Thane Krios", "Grunt", "Mordin Solus", 
+        "Samara", "Legion", "Javik", "James Vega", "EDI", "Admiral Hackett", "The Illusive Man", 
+        "Kai Leng", "Solid Snake", "Big Boss", "Raiden", "Ocelot", "Meryl Silverburgh", 
+        "Hal Emmerich", "Naomi Hunter", "Liquid Snake", "Vulcan Raven", "Psycho Mantis", 
+        "Sniper Wolf", "Decoy Octopus", "Revolver Ocelot", "Gray Fox", "Vamp", "Fortune", "Fatman", 
+        "Olga Gurlukovich", "Solidus Snake", "Dead Cell", "Dante", "Vergil", "Nero", "Lady", 
+        "Trish", "Nico", "V", "Sparda", "Mundus", "Arkham", "Bayonetta", "Jeanne", "Luka", "Rodin", 
+        "Cereza", "Enzo", "Ithavoll", "Balder", "Loptr", "Aesir", "2B", "9S", "A2", "Commander", 
+        "Devola", "Popola", "Emil", "Adam", "Eve", "Red Girl", "Shovel Knight", "Shield Knight", 
+        "King Knight", "Plague Knight", "Specter Knight", "Mage Knight", "Propeller Knight", 
+        "Polar Knight", "Tinker Knight", "Treasure Knight", "Hollow Knight", "Hornet", "Grimm", 
+        "Grimmchild", "Zote", "Bretta", "Cornifer", "Iselda", "Lemm", "Millibelle", "Ori", "Naru", 
+        "Ku", "Gumo", "Sein", "Shriek", "Will", "Niwen", "Baur", "Cuphead", "Mugman", "Chalice", 
+        "King Dice", "The Devil", "Grim Matchstick", "Djimmi", "Beppi", "Wally Warbles", 
+        "Werner Werman", "Crash Bandicoot", "Coco Bandicoot", "Aku Aku", "Dr Neo Cortex", 
+        "Dr N Gin", "Dingodile", "Tiny Tiger", "Dr Nefarious Tropy", "Nitrus Brio", "Oxide", 
+        "Spyro", "Sparx", "Gnasty Gnorc", "Ripto", "Gulp", "Crush", "Hunter", "Elora", "Bianca", 
+        "Red", "Ratchet", "Clank", "Jak", "Daxter", "Sackboy", "Ico", "Yorda", "Wander", "Agro", 
+        "Dormin", "Sora", "Riku", "Kairi", "Roxas", "Axel", "Namine", "Xemnas", "Ansem", "Terra", 
+        "Aqua", "Ventus", "Xehanort", "Master Eraqus", "Luxord", "Larxene", "Marluxia", "Vexen", 
+        "Lexaeus", "Zexion", "Saix", "Rayman", "Globox", "Ly the Fairy", "Barbara", "Teensies", 
+        "Mr Dark", "Rabbid", "Betilla", "Murfy", "Ting", "Banjo", "Kazooie", "Mumbo Jumbo", 
+        "Tooty", "Bottles", "Gruntilda", "Humba Wumba", "Jamjars", "Klungo", "Brentilda", "Conker", 
+        "Berri", "The Great Mighty Poo", "Professor Von Kripplespac", "Don Weaso", "Panther King", 
+        "Heinrich", "Little Girl", "Buga", "Steve", "Alex", "Creeper", "Enderman", "Skeleton", 
+        "Zombie", "Spider", "Villager", "Herobrine", "Notch", "Among Us Crewmate", 
+        "Among Us Impostor", "Rocket", "Groot", "Starlord", "Gamora", "Mantis", "Drax", "Nebula", 
+        "Thanos", "Halo Master Chief", "Guilty Spark", "Sergeant Avery Johnson", "Miranda Keyes", 
+        "Captain Keyes", "Prophet of Truth", "Prophet of Regret", "Prophet of Mercy", "Didact", 
+        "Isaac Clarke", "Ellie Langford", "John Carver", "Nicole Brennan", "Stross", 
+        "Kendra Daniels", "Chen Hammond", "Daina Le Guin", "Jacob Temple", "Nolan Stross", "Alien", 
+        "Predator", "Ellen Ripley", "Dutch", "Billy", "Mac", "Dillon", "Hawkins", "Poncho", "Anna", 
+        "Marcus Fenix", "Dom Santiago", "Cole Train", "Baird", "Carmine", "Anya Stroud", 
+        "Sam Byrne", "Jace Stratton", "Sofia Hendrick", "Paduk", "Lancer", "Hammerburst", 
+        "Gnasher", "Boomshot", "Longshot", "Scorcher", "Torque Bow", "Mortar", "Mulcher", 
+        "Booshka", "Agent 47", "Diana Burnwood", "Lucas Grey", "Olivia Hall", "Arthur Edwards", 
+        "Providence", "Sam Fisher", "Victor Coste", "Anna Grimsdottir", "Altus", "Snake Pass", 
+        "Yooka", "Laylee", "Trowzer", "Kartos", "Dr Puzz", "Capital B", "Dr Quack", "Five Tonics", 
+        "Shovel", "Flame Sprite", "Paddle Star", "Chaos Orb", "Relic", "Whetstone", "Heirlooms", 
+        "Wraith", "Bloodhound", "Bangalore", "Caustic", "Mirage", "Pathfinder", "Gibraltar", 
+        "Lifeline", "Crypto", "Wattson", "Revenant", "Loba", "Rampart", "Horizon", "Fuse", 
+        "Valkyrie", "Seer", "Ash", "Mad Maggie", "Newcastle", "Vantage", "Catalyst", "Ballistic", 
+        "Conduit", "Alter", "Sparrow", "Titan Hunter", "Warlock", "Destiny Ghost", "Cayde-6", 
+        "Zavala", "Ikora Rey", "Eris Morn", "Drifter", "Crow", "Mara Sov", "Uldren Sov", 
+        "Ana Bray", "Osiris", "Saint-14", "Mithrax", "Empress Caiatl", "Oryx", "Crota", "Savathun", 
+        "Rhulk", "Calus", "Dominus Ghaul", "Riven", "Fikrul", "Taniks", "Quria", "Doom", "Quake", 
+        "Unreal Tournament", "Half-Life", "Portal", "Team Fortress 2", "Left 4 Dead", "Payday", 
+        "PUBG", "Fortnite", "Apex Legends", "Warzone", "Valorant", "Overwatch", "Halo", 
+        "Call of Duty", "Battlefield", "Counter-Strike", "Rainbow Six", "Escape from Tarkov", 
+        "Minecraft", "Terraria", "Stardew Valley", "Factorio", "Rimworld", "Dwarf Fortress", 
+        "Valheim", "Subnautica", "No Man's Sky", "Astroneer", "Dark Souls", "Elden Ring", 
+        "Bloodborne", "Sekiro", "Demon's Souls", "Nioh", "Monster Hunter", "Dragon's Dogma", 
+        "Mortal Shell", "Salt and Sanctuary", "Resident Evil", "Silent Hill", "Outlast", "Amnesia", 
+        "SOMA", "Alien Isolation", "Five Nights at Freddy's", "Phasmophobia", "Visage", 
+        "Layers of Fear", "The Witcher", "Skyrim", "Oblivion", "Morrowind", "Dragon Age", 
+        "Mass Effect", "Baldur's Gate", "Divinity", "Pillars of Eternity", "Planescape Torment", 
+        "Cyberpunk 2077", "Deus Ex", "Prey", "Dishonored", "Bioshock", "System Shock", "Prey 2017", 
+        "Wolfenstein", "Doom Eternal", "Quake Champions", "Super Smash Bros", "Tekken", 
+        "Mortal Kombat", "Street Fighter", "Guilty Gear", "BlazBlue", "King of Fighters", 
+        "Virtua Fighter", "Dead or Alive", "Soul Calibur", "Gran Turismo", "Forza Horizon", 
+        "Need for Speed", "Mario Kart", "F-Zero", "Burnout", "Ridge Racer", "Wipeout", 
+        "Daytona USA", "OutRun", "FIFA", "PES", "NBA 2K", "Madden", "NHL", "MLB The Show", 
+        "Tony Hawk", "SSX", "Skate", "Punch-Out", "Wii Sports", "Ring Fit", "Just Dance", 
+        "Guitar Hero", "Rock Band", "Dance Dance Revolution", "Beatmania", "Taiko no Tatsujin", 
+        "Osu", "Cytus", "Nintendo Switch", "PlayStation 5", "Xbox Series X", "Game Boy", 
+        "GameCube", "Wii", "Wii U", "PS1", "PS2", "PS3", "PS4", "Xbox", "Xbox 360", "Xbox One", 
+        "Dreamcast", "Sega Genesis", "SNES", "NES", "N64", "Atari", "Steam Deck", "PC Gaming", 
+        "Arcade Machine", "Pinball Machine", "VR Headset", "Oculus", "PSVR", "HTC Vive", 
+        "Meta Quest", "Joy-Con", "DualSense", "Xbox Controller", "GameCube Controller", 
+        "N64 Controller", "Keyboard Mouse", "Joystick", "Fight Stick", "Steering Wheel", 
+        "Dance Pad", "Light Gun", "Amiibo", "Skylanders", "Disney Infinity", "Loot Box", 
+        "Battle Pass", "Season Pass", "DLC", "Expansion Pack", "Microtransaction", "Gacha", "RPG", 
+        "FPS", "MOBA", "Battle Royale", "Sandbox", "Survival", "Horror", "Platformer", 
+        "Fighting Game", "Racing Game", "Sports Game", "Simulation", "Strategy", "Tower Defense", 
+        "Roguelike", "Roguelite", "Metroidvania", "Visual Novel", "Rhythm Game", "Puzzle Game", 
+        "Open World", "Linear", "Multiplayer", "Co-op", "PvP", "PvE", "MMO", "MMORPG", "LAN Party", 
+        "Esports", "Speedrun", "Noclip", "Glitch", "Easter Egg", "Secret Area", "Boss Fight", 
+        "Final Boss", "Side Quest", "Main Quest", "Lore", "Cutscene", "NPC", "Respawn", 
+        "Checkpoint", "Save Point", "Game Over", "1UP", "Extra Life", "High Score", "Achievement", 
+        "Trophy", "Platinum Trophy", "100 Percent", "New Game Plus", "Hard Mode", "Permadeath", 
+        "Roguelike Run", "Leaderboard", "Ranked Match", "Casual Match", "Roblox", "Free Fire", 
+        "Mobile Legends", "Among Us", "Genshin Impact", "Honkai: Star Rail", "Grand Theft Auto V", 
+        "Red Dead Redemption 2", "God of War", "The Last of Us", "The Witcher 3", "Overwatch 2", 
+        "Counter-Strike 2", "Clash Royale", "Clash of Clans", "EA Sports FC", "Super Mario Bros.", 
+        "The Legend of Zelda", "Pokemon", "Celeste", "Undertale", "Dead Cells", 
+        "Sekiro: Shadows Die Twice", "Devil May Cry", "Subway Surfers", "Temple Run", 
+        "Candy Crush Saga", "Angry Birds", "Dota 2", "League of Legends", "Rocket League", 
+        "Fall Guys", "It Takes Two", "The Sims 4", "Animal Crossing", "Borderlands", "Fallout", 
+        "Persona 5", "Final Fantasy", "Kingdom Hearts", "Baldur's Gate 3", "Starfield", 
+        "Hogwarts Legacy", "Uncharted", "Ghost of Tsushima", "Rainbow Six Siege", "Destiny 2", 
+        "Warframe", "Diablo", "World of Warcraft", "StarCraft", "Age of Empires", 
+        "Super Smash Bros.", "Splatoon", "Sonic the Hedgehog", "Assassin's Creed", "Far Cry", 
+        "Watch Dogs", "Palworld", "Lethal Company", "Dead by Daylight", "Rust", 
+        "ARK: Survival Evolved", "The Forest", "Sons of the Forest", "DayZ", "Sea of Thieves", 
+        "Star Citizen", "Elite Dangerous", "Kerbal Space Program", "Cities: Skylines", 
+        "Planet Zoo", "Planet Coaster", "RollerCoaster Tycoon", "Civilization VI", "Total War", 
+        "Crusader Kings III", "Europa Universalis IV", "Hearts of Iron IV", "Stellaris", "XCOM 2", 
+        "Divinity: Original Sin 2", "Dragon's Dogma 2", "Monster Hunter: World", 
+        "Monster Hunter Rise", "Nier: Automata", "Metal Gear Solid", "Death Stranding", "Control", 
+        "Alan Wake", "Max Payne", "Halo Infinite", "Gears of War", "Titanfall 2", "Destiny", 
+        "Payday 2", "Deep Rock Galactic", "Helldivers 2", "War Thunder", "World of Tanks", "osu!", 
+        "Geometry Dash", "Brawl Stars", "Clash Mini", "Hay Day", "Boom Beach", 
+        "Plants vs. Zombies", "Bloons TD 6", "Fruit Ninja", "Jetpack Joyride", "Crossy Road", 
+        "Cut the Rope", "Where's My Water?", "Monument Valley", "Alto's Adventure", "Plague Inc.", 
+        "Honkai Star Rail", "GTA V", "EA FC", "Super Mario Bros"
     },
     ["Makhluk Fiksi"] = {
         "Dragon", "Phoenix", "Unicorn", "Griffin", "Pegasus", "Minotaur", "Kraken", "Leviathan", "Hydra", "Cerberus",
@@ -572,6 +640,8 @@ local WordBank = {
         "Stymphalian Bird", "Erymanthian Boar", "Nemean Lion", "Lernaean Hydra", "Ceryneian Hind", "Cretan Bull", "Orthrus", "Echidna", "Typhon", "Argus",
         "Talos", "Automaton", "Homunculus", "Familiar", "Hellhound", "Black Dog", "Barghest", "Grim", "Cu Sith", "Cait Sith",
         "Nekomata", "Bakeneko", "Inugami", "Kamaitachi", "Tsukumogami", "Nurarihyon", "Umi Bozu", "Gashadokuro", "Jorogumo", "Yuki-onna"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat"
     },
     ["Hal-hal di Laut"] = {
         "Coral Reef", "Ocean Trench", "Submarine", "Cruise Ship", "Cargo Ship", "Fishing Boat", "Lighthouse", "Starfish", "Seahorse", "Jellyfish",
@@ -592,6 +662,8 @@ local WordBank = {
         "Lifebuoy", "Compass", "Nautical Chart", "Propeller", "Rudder", "Mast", "Sail", "Deck", "Cabin", "Porthole",
         "Yacht", "Catamaran", "Speedboat", "Jet Ski", "Kayak", "Surfboard", "Paddleboard", "Container Ship", "Aircraft Carrier", "Destroyer",
         "Tugboat", "Coast Guard", "Pirate Ship", "Galleon", "Oil Rig", "Offshore Wind Turbine", "Underwater Cable", "Sea Wall", "Breakwater", "Jetty"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter"
     },
     ["Hal-hal di Mal"] = {
         "Escalator", "Elevator", "Food Court", "Movie Theater", "Clothing Store", "Shoe Store", "Parking Lot", "ATM", "Cashier", "Chandelier",
@@ -608,6 +680,8 @@ local WordBank = {
         "Atrium", "Mezzanine", "Walkway", "Railing", "Benches", "Trash Bin", "Recycling Bin", "Vending Machine", "Water Fountain", "WiFi Hotspot",
         "Charging Station", "Digital Billboard", "Promotional Banner", "Holiday Decorations", "Christmas Tree", "Display Window", "Barcode Scanner", "POS Terminal", "Shopping List", "Coupon",
         "Voucher", "Clearance Rack", "New Arrivals", "Bestseller", "Size Chart", "Dressing Room", "Shoe Horn", "Mirror Stand", "Security Tag", "Sensor Gate"
+    
+        "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station", "Airport", "Harbor", "Church", "Mosque", "Temple", "Museum", "Library", "Hotel", "Office", "Factory", "Warehouse", "Prison", "Palace", "Fortress", "Tower", "Bridge", "Tunnel", "Stadium", "Park", "Zoo", "University", "Laboratory", "Bank", "Police Station", "Fire Station", "City Hall", "Embassy", "Military Base", "Bus Terminal", "Traditional Market", "Diner", "Salon", "Spa", "Gym", "Swimming Pool", "Sports Field", "Botanical Garden", "City Forest", "Cemetery", "Eiffel Tower", "Leaning Tower of Pisa", "Great Wall of China", "Taj Mahal", "Pyramid", "Borobudur", "Prambanan", "Monastery", "Shrine", "Clinic", "Health Center", "Post Office", "Repair Shop"
     },
     ["Hal-hal di Peternakan"] = {
         "Cow Barn", "Chicken Coop", "Pasture", "Hay", "Tractor", "Milk Pail", "Wooden Fence", "Barn", "Dairy Cow", "Horse",
@@ -625,6 +699,8 @@ local WordBank = {
         "Ear Tag", "Halter", "Bridle", "Reins", "Stirrup", "Whip", "Wagon", "Trailer", "Pickup Truck", "Quad Bike",
         "Chainsaw", "Axe", "Rake", "Trowel", "Pruning Shears", "Toolbox", "Workshop", "Generator", "Solar Panel", "Weather Vane",
         "Barbed Wire", "Electric Fence", "Latch", "Padlock", "Lantern", "Flashlight", "Overalls", "Flannel Shirt", "Work Gloves", "Watering Can"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain", "Pikachu", "Charizard", "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario"
     },
     ["Hal-hal di Rumah"] = {
         "Living Room", "Bedroom", "Kitchen", "Bathroom", "Sofa", "Bed", "Wardrobe", "Dining Table", "Chair", "Television",
@@ -642,6 +718,8 @@ local WordBank = {
         "Extension Cord", "Power Strip", "Surge Protector", "Curtain Rod", "Window Sill", "Door Handle", "Door Lock", "Hinge", "Peephole", "Welcome Mat",
         "Rug", "Throw Pillow", "Duvet", "Comforter", "Pillowcase", "Mattress", "Bed Frame", "Headboard", "Alarm Clock", "Table Lamp",
         "Floor Lamp", "Ceiling Fan", "Chandelier", "Dishwasher", "Toaster", "Blender", "Coffee Maker", "Kettle", "Trash Bin", "Recycling Bin"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt"
     },
     ["Hal-hal di Rumah Sakit"] = {
         "Ambulance", "Emergency Room", "Hospital Ward", "Operating Room", "Pharmacy", "Stethoscope", "Syringe", "IV Drip", "Wheelchair", "Stretcher",
@@ -659,6 +737,8 @@ local WordBank = {
         "Splint", "Neck Brace", "Sling", "Ice Pack", "Heating Pad", "Saline Solution", "Antibiotics", "Painkillers", "Vaccine", "Anesthesia",
         "Stitches", "Sutures", "Staples", "Forceps", "Clamp", "Tourniquet", "First Aid Kit", "Crash Cart", "Morgue", "Chapel",
         "Cafeteria", "Gift Shop", "Elevator", "Ramp", "Handrail", "Visitor Pass", "Discharge Papers", "Medical Bill", "Insurance", "Chart"
+    
+        "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station", "Airport", "Harbor", "Church", "Mosque", "Temple", "Museum", "Library", "Hotel", "Restaurant", "Office", "Factory", "Warehouse", "Prison", "Palace", "Fortress", "Tower", "Bridge", "Tunnel", "Stadium", "Movie Theater", "Park", "Zoo", "University", "Bank", "Police Station", "Fire Station", "City Hall", "Embassy", "Military Base", "Bus Terminal", "Traditional Market", "Supermarket", "Convenience Store", "Diner", "Cafe", "Salon", "Spa", "Gym", "Swimming Pool", "Sports Field", "Playground", "Botanical Garden"
     },
     ["Makanan"] = {
         "Fried Rice", "Fried Noodles", "Chicken Satay", "Meatballs", "Chicken Soup", "Beef Rendang", "Gado-Gado", "Padang Rice", "Fried Chicken", "Grilled Chicken",
@@ -676,6 +756,8 @@ local WordBank = {
         "Grilled Cheese", "BLT", "Club Sandwich", "Submarine Sandwich", "Panini", "Wrap", "Dumplings", "Wonton", "Gyoza", "Pad Thai",
         "Pho", "Banh Mi", "Laksa", "Nasi Lemak", "Char Kway Teow", "Hainanese Chicken Rice", "Peking Duck", "Sweet and Sour Pork", "Kung Pao Chicken", "Mapo Tofu",
         "Fried Calamari", "Grilled Salmon", "Tuna Steak", "Crab Cakes", "Shrimp Scampi", "Jambalaya", "Gumbo", "Chili", "Cornbread", "Beef Wellington"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry"
     },
     ["Hal-hal di Luar Angkasa"] = {
         "Black Hole", "Space Station", "Space Shuttle", "Asteroid Belt", "Telescope", "Spacecraft", "Saturn's Rings", "Milky Way", "Supernova", "Nebula",
@@ -693,6 +775,8 @@ local WordBank = {
         "Apollo", "Launchpad", "Booster Rocket", "Thruster", "Heat Shield", "Docking Port", "Airlock", "Module", "Observatory", "Planetarium",
         "Big Dipper", "Little Dipper", "Ursa Major", "Ursa Minor", "Cassiopeia", "Scorpius", "Leo", "Taurus", "Gemini", "Zodiac",
         "North Star", "Polaris", "Sirius", "Alpha Centauri", "Proxima Centauri", "Betelgeuse", "Rigel", "Vega", "Antares", "Aldebaran"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt"
     },
     ["Kekuatan Super"] = {
         "Telekinesis", "Telepathy", "Flight", "Invisibility", "Regeneration", "Super Speed", "Super Strength", "Time Travel", "Laser Vision", "X-Ray Vision",
@@ -709,6 +793,8 @@ local WordBank = {
         "Super Smell", "Super Taste", "Pain Immunity", "Disease Immunity", "Toxin Immunity", "Radiation Immunity", "Heat Immunity", "Cold Immunity", "Self-Destruction", "Resurrection",
         "Duplication", "Summoning", "Banishment", "Exorcism", "Soul Manipulation", "Dream Manipulation", "Memory Manipulation", "Emotion Manipulation", "Fear Inducement", "Luck Manipulation",
         "Probability Manipulation", "Age Manipulation", "Biological Manipulation", "Size Shifting", "Giant Form", "Miniaturization", "Vampirism", "Lycanthropy", "Dragon Transformation", "Phoenix Rebirth"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain", "Pikachu", "Charizard", "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario", "Greninja", "Rayquaza", "Lugia", "Ho-Oh", "Arceus", "Dialga", "Palkia", "Giratina", "Mew", "Celebi"
     },
     ["Reptil"] = {
         "Komodo Dragon", "Crocodile", "Alligator", "Iguana", "Monitor Lizard", "Gecko", "House Gecko", "Chameleon", "Tortoise", "Sea Turtle",
@@ -724,6 +810,8 @@ local WordBank = {
         "Garter Snake", "Bullsnake", "Gopher Snake", "Kingsnake", "Hognose Snake", "Ball Python", "Burmese Python", "Emerald Tree Boa", "Rainbow Boa", "Rosy Boa",
         "Copperhead", "Cottonmouth", "Water Moccasin", "Fer-de-Lance", "Bushmaster", "Gaboon Viper", "Puff Adder", "Saw-Scaled Viper", "Horned Viper", "Boomslang",
         "Taipan", "Inland Taipan", "Coastal Taipan", "Tiger Snake", "Brown Snake", "Eastern Brown Snake", "Death Adder", "Yellow-Bellied Sea Snake", "Blind Snake", "Threadsnake"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human", "Elephant", "Giraffe", "Lion", "Tiger", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Zebra", "Rhinoceros", "Hippopotamus", "Frog", "Bird", "Eagle", "Pigeon", "Flamingo", "Stork", "Mosquito", "Fly", "Bee", "Butterfly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair"
     },
     ["Hal-hal di Pesta"] = {
         "Balloon", "Birthday Cake", "Candle", "Confetti", "Party Hat", "Party Horn", "Fireworks", "Decorations", "Photo Booth", "Fairy Lights",
@@ -739,6 +827,8 @@ local WordBank = {
         "Marshmallows", "Lollipops", "Gummy Bears", "Jelly Beans", "Donuts", "Macarons", "Pie", "Pudding", "Catering", "Buffet",
         "Guestbook", "Polaroid Camera", "Selfie Stick", "Props", "Spotlight", "Fog Machine", "Bubble Machine", "Playlist", "Dance", "Games",
         "Musical Chairs", "Charades", "Limbo", "Trivia", "Raffle", "Prizes", "Trophy", "Medal", "Toast", "Champagne"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Swimming", "Diving", "Floating", "Flying", "Gliding", "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Skiing", "Snowboarding", "Surfing", "Rolling", "Tumbling", "Spinning", "Twirling", "Dancing", "Marching"
     },
     ["Alat Musik"] = {
         "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando",
@@ -756,6 +846,8 @@ local WordBank = {
         "Vibraphone", "Glockenspiel", "Chimes", "Tubular Bells", "Cowbell", "Woodblock", "Claves", "Guiro", "Cabasa", "Shaker",
         "Rainstick", "Agogo", "Cuica", "Surdo", "Timbales", "Snare Drum", "Bass Drum", "Tom-Tom", "Hi-Hat", "Crash Cymbal",
         "Ride Cymbal", "Tam-Tam", "Steelpan", "Steel Drum", "Bodhran", "Taiko", "Darbuka", "Doumbek", "Frame Drum", "Bells"
+    
+        "Television", "Laptop", "Smartphone", "Tablet", "Refrigerator", "Washing Machine", "Air Conditioner", "Fan", "Iron", "Microwave", "Speaker", "Camera", "Printer", "Projector", "Smartwatch", "Vacuum Cleaner", "Hair Dryer", "Router", "Power Bank", "Water Dispenser", "Hard Drive", "Flash Drive", "Headset", "Earphones", "LED Light", "Monitor", "Mouse", "Charger", "Radio", "DVD Player", "Security Camera", "Drone", "Action Camera", "Smart TV", "PlayStation", "Xbox", "Nintendo Switch", "Earbuds", "Webcam", "Scanner", "Modem", "Air Purifier", "Humidifier", "Rice Cooker", "Blender", "Headphones", "Joystick", "VR Headset", "Dashcam", "Digital Camera"
     },
     ["Aplikasi"] = {
         "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google",
@@ -773,6 +865,8 @@ local WordBank = {
         "Airbnb", "Booking.com", "Expedia", "Agoda", "TripAdvisor", "Skyscanner", "Uber Eats", "DoorDash", "Grubhub", "Deliveroo",
         "Foodpanda", "Zomato", "Yelp", "Venmo", "Cash App", "Zelle", "Stripe", "Wise", "Revolut", "Coinbase",
         "Binance", "Robinhood", "TradingView", "MetaTrader", "Strava", "MyFitnessPal", "Headspace", "Calm", "Fitbit", "Tinder"
+    
+        "Blox Fruits", "Brookhaven", "Adopt Me", "Tower of Hell", "Jailbreak", "Doors", "Arsenal", "Piggy", "Royale High", "MeepCity", "Murder Mystery 2", "Bee Swarm Simulator", "Natural Disaster Survival", "Build A Boat For Treasure", "Pet Simulator 99", "Anime Defenders", "Dress to Impress", "Work at a Pizza Place", "Survive the Killer", "BedWars", "Evade", "Fisch", "Rivals", "Blade Ball", "King Legacy", "Mic Up", "Obby Creator", "Escape Room", "Tycoon", "Simulator", "Deepwoken", "Arcane Odyssey", "Fruit Battlegrounds", "Sols RNG", "Funky Friday", "Islands", "Lumber Tycoon 2", "Mining Simulator", "Ninja Legends", "Ghost Simulator", "Shindo Life", "Demonfall", "Ro-Ghoul", "All Star Tower Defense", "Tower Defense Simulator", "The Mimic", "Apeirophobia", "3008", "Breaking Point", "Da Hood"
     },
     ["Bagian Tubuh"] = {
         "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth",
@@ -791,6 +885,8 @@ local WordBank = {
         "Humerus", "Radius", "Ulna", "Tibia", "Fibula", "Patella", "Tarsal", "Metatarsal", "Carpal", "Metacarpal",
         "Phalanges", "Sternum", "Scapula", "Shoulder Blade", "Abdomen", "Navel", "Belly Button", "Groin", "Hamstring", "Quadriceps",
         "Achilles Tendon", "Arch", "Instep", "Big Toe", "Pinky Toe", "Toenail", "Fingernail", "Cuticle", "Pore", "Sweat Gland"
+    
+        "Indonesian", "Malay", "English", "Japanese", "Korean", "Mandarin", "Arabic", "Spanish", "French", "German", "Russian", "Hindi", "Thai", "Vietnamese", "Italian", "Portuguese", "Dutch", "Turkish", "Greek", "Swedish", "Norwegian", "Polish", "Tagalog", "Buginese", "Madurese", "Tamil", "Sundanese", "Javanese", "Balinese", "Acehnese", "Batak", "Minangkabau", "Betawi", "Dayak", "Toraja", "Ambonese", "Papuan", "Ukrainian", "Romanian", "Czech"
     },
     ["Bahasa"] = {
         "Indonesian", "Malay", "English", "Japanese", "Korean", "Mandarin", "Arabic", "Spanish", "French", "German",
@@ -808,6 +904,8 @@ local WordBank = {
         "Malagasy", "Samoan", "Tongan", "Fijian", "Tahitian", "Chamorro", "Cebuano", "Ilocano", "Hiligaynon", "Waray",
         "Bikol", "Kapampangan", "Pangasinan", "Tausug", "Maranao", "Maguindanao", "Sinhala", "Dhivehi", "Dzongkha", "Assamese",
         "Odia", "Maithili", "Bhojpuri", "Sindhi", "Kashmiri", "Konkani", "Manipuri", "Santali", "Dogri", "Bodo"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain"
     },
     ["Barang di Dapur"] = {
         "Stove", "Pot", "Frying Pan", "Spatula", "Spoon", "Fork", "Kitchen Knife", "Cutting Board", "Bowl", "Plate",
@@ -824,6 +922,8 @@ local WordBank = {
         "Plastic Wrap", "Parchment Paper", "Wax Paper", "Ziploc Bag", "Napkins", "Placemat", "Coaster", "Trivet", "Pot Holder", "Dishwasher",
         "Freezer", "Espresso Machine", "Coffee Grinder", "French Press", "Waffle Maker", "Slow Cooker", "Instant Pot", "Food Processor", "Stand Mixer", "Hand Mixer",
         "Scale", "Spice Jar", "Pepper Mill", "Oil Dispenser", "Vinegar Bottle", "Butter Dish", "Gravy Boat", "Pitcher", "Carafe", "Wine Glass"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket"
     },
     ["Barang di Kamar Mandi"] = {
         "Soap", "Shampoo", "Conditioner", "Toothbrush", "Toothpaste", "Towel", "Dipper", "Bucket", "Mirror", "Shower",
@@ -838,6 +938,8 @@ local WordBank = {
         "Bubble Bath", "Shower Gel", "Body Wash", "Exfoliator", "Cleansing Oil", "Micellar Water", "Serum", "Eye Cream", "Lip Balm", "Aftershave",
         "Electric Shaver", "Trimmer", "Curling Iron", "Hair Spray", "Hair Gel", "Hair Mousse", "Dry Shampoo", "Hair Tie", "Bobby Pin", "Headband",
         "Hand Towel", "Bath Sheet", "Washcloth", "Shower Caddy", "Soap Dispenser", "Tissue Box", "Exhaust Fan", "Heated Towel Rail", "Nightlight", "Scale"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Pocket Mirror", "Sanitary Pad", "Face Cream", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Blanket", "Makeup Pouch", "ID Card", "Cash", "ATM Card", "Sunglasses", "Swimsuit", "Belt", "Tie", "Sweater", "Hoodie", "Cardigan", "Blazer", "Suit", "Coat", "Jeans", "Leggings", "Tracksuit", "Gym Clothes", "Sports Bra", "Boxers", "Briefs", "Undershirt", "Nightgown", "Beanie", "Sun Hat", "Cap", "Dress Shoes", "Boots", "Heels", "Running Shoes", "Water Shoes", "Hair Ties", "Bobby Pins", "Makeup Remover"
     },
     ["Barang Elektronik"] = {
         "Television", "Laptop", "Smartphone", "Tablet", "Refrigerator", "Washing Machine", "Air Conditioner", "Fan", "Iron", "Microwave",
@@ -854,6 +956,8 @@ local WordBank = {
         "Hair Straightener", "Massager", "Heating Pad", "Electric Blanket", "Dehumidifier", "Space Heater", "Ceiling Fan", "Exhaust Fan", "Dishwasher", "Dryer",
         "Freezer", "Wine Cooler", "Coffee Maker", "Espresso Machine", "Food Processor", "Stand Mixer", "Hand Mixer", "Slow Cooker", "Pressure Cooker", "Waffle Maker",
         "Sandwich Maker", "Juicer", "Induction Cooktop", "Range Hood", "Garbage Disposal", "Water Heater", "Smoke Detector", "Doorbell", "Intercom", "Smart Scale"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola", "Recorder", "Tuba", "Bell", "Ocarina", "French Horn", "Cornet", "Bugle", "Flugelhorn", "Euphonium", "Sousaphone"
     },
     ["Barang Mahal"] = {
         "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa",
@@ -869,6 +973,8 @@ local WordBank = {
         "Satellite", "Gold Coin", "Silver Bar", "Rhodium", "Palladium", "Tanzanite", "Alexandrite", "Opal", "Jade", "Rare Book",
         "First Edition Book", "Manuscript", "Fossil", "Dinosaur Skeleton", "Stradivarius Violin", "Antique Clock", "Faberge Egg", "Chandelier", "Marble Statue", "Bronze Sculpture",
         "Sports Team", "Record Label", "Movie Studio", "Tech Company", "Bank", "Vineyard", "Ranch", "Estate", "Chateau", "Ski Chalet"
+    
+        "Charcoal", "Ink", "Tire", "Asphalt", "Coal", "Coffee", "Dark Chocolate", "Panther", "Crow", "Bat", "Piano", "Black Marker", "Chalkboard", "Suit", "Black Tie", "Black Shoes", "Leather Bag", "Black Umbrella", "Smartphone", "TV Remote", "Computer Mouse", "Keyboard", "Power Cable", "Pipe", "Scrap Iron", "Carbon", "Graphite", "Obsidian", "Black Stone", "Volcanic Soil", "Black Cat", "Black Dog", "Black Horse", "Black Bear", "Gorilla", "Coffee Beans", "Black Pepper", "Black Sesame", "Blackberry", "Black Grape", "Black Olives", "Black Beans", "Speaker", "Headphones", "Earphones", "Watch", "Black Wallet", "Belt", "Sunglasses", "Black Hat", "Black Hoodie", "Leather Jacket", "Boots", "Boxing Gloves", "Dumbbell", "Yoga Mat", "Crude Oil", "Tar", "Night", "Shadow", "Black Hole", "Black Hair", "8-Ball", "Pot", "Frying Pan", "Wok", "Black Pen", "Pencil", "Squid Ink", "River Stone"
     },
     ["Benda Tajam"] = {
         "Knife", "Scissors", "Razor Blade", "Needle", "Nail", "Sword", "Machete", "Axe", "Spear", "Saw",
@@ -883,6 +989,8 @@ local WordBank = {
         "Pickaxe", "Ice Pick", "Awl", "Gouge", "Plane", "Scraper", "Razor", "Straight Razor", "Hair Shears", "Nail Clippers",
         "Cuticle Nipper", "Tweezers", "Lancet", "Pin", "Pushpin", "Tack", "Spike", "Spur", "Barb", "Splinter",
         "Shard", "Obsidian", "Flint", "Serrated Blade", "Circular Saw", "Jigsaw", "Band Saw", "Miter Saw", "Lawnmower Blade", "Blender Blade"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola", "Recorder", "Tuba", "Bell", "Ocarina", "French Horn", "Cornet", "Bugle", "Flugelhorn", "Euphonium", "Sousaphone", "Baritone Horn", "English Horn", "Contrabassoon", "Bass Clarinet", "Soprano Saxophone", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone", "Pan Flute", "Tin Whistle", "Fife", "Shakuhachi", "Dizi", "Bansuri", "Ney", "Duduk", "Zurna", "Shawm", "Melodica"
     },
     ["Benda yang Berputar"] = {
         "Wheel", "Fan", "Propeller", "Spinning Top", "Electric Drill", "Blender", "Ferris Wheel", "Steering Wheel", "Washing Machine", "CD",
@@ -897,6 +1005,8 @@ local WordBank = {
         "Polisher", "Buffer", "Food Processor", "Juicer", "Coffee Grinder", "Pepper Mill", "Can Opener", "Salad Spinner", "Microwave Turntable", "Lazy Susan",
         "Record Player", "Turntable", "Tape Reel", "Film Reel", "Projector", "Kaleidoscope", "Pinwheel", "Weather Vane", "Anemometer", "Turnstile",
         "Carousel", "Tilt-A-Whirl", "Gravitron", "Spinning Chair", "Office Chair", "Bar Stool", "Globe", "Disco Ball", "Radar Dish", "Washing Drum"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola", "Recorder", "Tuba", "Bell", "Ocarina", "French Horn", "Cornet", "Bugle", "Flugelhorn", "Euphonium", "Sousaphone", "Baritone Horn", "English Horn", "Contrabassoon", "Bass Clarinet", "Soprano Saxophone", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone", "Pan Flute", "Tin Whistle", "Fife", "Shakuhachi", "Dizi", "Bansuri", "Ney", "Duduk", "Zurna", "Shawm", "Melodica"
     },
     ["Benda yang Bulat"] = {
         "Ball", "Marble", "Coin", "Plate", "Globe", "Watermelon", "Orange", "Apple", "Tomato", "Meatball",
@@ -914,6 +1024,8 @@ local WordBank = {
         "English Muffin", "Cinnamon Roll", "Cupcake", "Tart", "Quiche", "Frittata", "Omelet", "Grapefruit", "Tangerine", "Mandarin",
         "Clementine", "Apricot", "Nectarine", "Fig", "Pomegranate", "Guava", "Mangosteen", "Cantaloupe", "Honeydew", "Pumpkin",
         "Cabbage", "Lettuce", "Radish", "Turnip", "Beet", "Garlic", "Mushroom Cap", "Berry", "Cranberry", "Raspberry"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ"
     },
     ["Buah dan Sayuran"] = {
         "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato",
@@ -931,6 +1043,8 @@ local WordBank = {
         "Arugula", "Bok Choy", "Napa Cabbage", "Brussels Sprouts", "Artichoke", "Leek", "Onion", "Red Onion", "White Onion", "Sweet Onion",
         "Chives", "Fennel", "Turnip", "Parsnip", "Rutabaga", "Yam", "Acorn Squash", "Spaghetti Squash", "Yellow Squash", "Jalapeno",
         "Habanero", "Cayenne Pepper", "Serrano Pepper", "Poblano Pepper", "Ghost Pepper", "Carolina Reaper", "Snap Pea", "Snow Pea", "Lima Bean", "Rhubarb"
+    
+        "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts", "Fritters", "Fried Banana", "Stuffed Tofu", "Vegetable Fritters", "Sweet Pancake", "Cookies", "Cheese Sticks", "Churros", "Crackers", "Sponge Cake", "Layer Cake", "Spring Roll", "Pastel", "Donut", "Ice Cream", "Pudding", "Jelly", "Agar-Agar", "Oreo", "Pringles", "Snickers", "KitKat", "Marshmallow", "Pretzel", "Nachos", "Almonds", "Cashews", "Granola Bar", "Mochi", "Takoyaki", "Breadfruit Chips", "Taro Chips", "Spinach Chips", "Banana Chips", "Tempeh Chips", "Tofu Chips", "Pocky", "Chocolate Bar", "Brownies", "Cupcake", "Muffin", "Croissant"
     },
     ["Bunga dan Tanaman"] = {
         "Rose", "Jasmine", "Orchid", "Sunflower", "Tulip", "Cactus", "Rafflesia", "Edelweiss", "Lavender", "Cherry Blossom",
@@ -948,6 +1062,8 @@ local WordBank = {
         "Poison Ivy", "Vines", "Grapevine", "Hops", "Mint", "Basil", "Rosemary", "Thyme", "Oregano", "Sage",
         "Parsley", "Cilantro", "Dill", "Chives", "Tarragon", "Bay Laurel", "Eucalyptus", "Willow Tree", "Maple Tree", "Birch Tree",
         "Redwood Tree", "Sequoia", "Cedar Tree", "Cypress Tree", "Spruce Tree", "Fir Tree", "Baobab Tree", "Acacia Tree", "Olive Tree", "Fig Tree"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain", "Pikachu", "Charizard", "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario", "Greninja"
     },
     ["Burung"] = {
         "Eagle", "Pigeon", "Peacock", "Flamingo", "Penguin", "Cockatoo", "Bird of Paradise", "Cassowary", "Stork", "Crow",
@@ -965,6 +1081,8 @@ local WordBank = {
         "Snipe", "Woodcock", "Avocet", "Stilt", "Oystercatcher", "Turnstone", "Phalarope", "Crane", "Whooping Crane", "Sandhill Crane",
         "Heron", "Great Blue Heron", "Bittern", "Spoonbill", "Bustard", "Rail", "Coot", "Moorhen", "Grebe", "Loon",
         "Pheasant", "Peafowl", "Grouse", "Partridge", "Ptarmigan", "Guinea Fowl", "Budgerigar", "Cockatiel", "Conure", "African Grey Parrot"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human", "Elephant", "Giraffe", "Lion", "Tiger", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Zebra", "Rhinoceros", "Hippopotamus", "Crocodile", "Tortoise", "Sea Turtle", "Lizard"
     },
     ["Camilan"] = {
         "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts", "Fritters", "Fried Banana",
@@ -981,6 +1099,8 @@ local WordBank = {
         "Lollipop", "Cotton Candy", "Popsicle", "Frozen Yogurt", "Sorbet", "Gelato", "Rice Krispies Treats", "Fruit Snacks", "Applesauce", "Hummus and Pita",
         "Guacamole and Chips", "Salsa and Chips", "Cheese and Crackers", "Peanut Butter Crackers", "Deviled Eggs", "Mozzarella Sticks", "Jalapeno Poppers", "Onion Rings", "French Fries", "Tater Tots",
         "Chicken Nuggets", "Chicken Wings", "Mini Hot Dogs", "Pigs in a Blanket", "Bruschetta", "Garlic Knots", "Soft Pretzel", "Bagel Bites", "Pizza Rolls", "Empanada"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote"
     },
     ["Cuaca dan Bencana"] = {
         "Rain", "Storm", "Thunder", "Lightning", "Overcast", "Sunny", "Fog", "Strong Wind", "Drizzle", "Scorching Heat",
@@ -996,6 +1116,8 @@ local WordBank = {
         "Storm Surge", "Coastal Flooding", "River Flooding", "Dam Failure", "Rockslide", "Debris Flow", "Lahar", "Lava Flow", "Magma", "Tremor",
         "Seismic Wave", "Fault Line", "Epicenter", "Ring of Fire", "Geyser", "Hot Spring", "Forest Fire", "Bushfire", "Grass Fire", "Infestation",
         "Locust Swarm", "Red Tide", "Algal Bloom", "Oil Spill", "Nuclear Meltdown", "Radiation Leak", "Chemical Spill", "Power Outage", "Blackout", "Solar Flare"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket", "Makeup Pouch", "ID Card", "Cash", "ATM Card", "Sunglasses", "Swimsuit", "Belt", "Tie", "Wet Wipes", "Sweater"
     },
     ["Emosi"] = {
         "Happy", "Sad", "Angry", "Scared", "Anxious", "Shy", "Love", "Hate", "Bored", "Annoyed",
@@ -1013,22 +1135,42 @@ local WordBank = {
         "Mournful", "Melancholic", "Gloomy", "Miserable", "Dismal", "Bleak", "Hopeless", "Defeated", "Humiliated", "Embarrassed",
         "Ashamed", "Remorseful", "Contrite", "Apologetic", "Humble", "Modest", "Arrogant", "Smug", "Superior", "Contempt",
         "Scorn", "Disdain", "Loathing", "Resentment", "Bitterness", "Hostility", "Rage", "Wrath", "Outrage", "Exasperated"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain"
     },
-    ["Game Roblox"] = {
-        "Blox Fruits", "Brookhaven", "Adopt Me", "Tower of Hell", "Jailbreak", "Doors", "Arsenal", "Piggy", "Royale High", "MeepCity",
-        "Murder Mystery 2", "Bee Swarm Simulator", "Natural Disaster Survival", "Build A Boat For Treasure", "Pet Simulator 99", "Anime Defenders", "Dress to Impress", "Work at a Pizza Place", "Survive the Killer", "BedWars",
-        "Evade", "Fisch", "Rivals", "Blade Ball", "King Legacy", "Mic Up", "Obby Creator", "Escape Room", "Tycoon", "Simulator",
-        "Deepwoken", "Arcane Odyssey", "Fruit Battlegrounds", "Sols RNG", "Funky Friday", "Islands", "Lumber Tycoon 2", "Mining Simulator", "Ninja Legends", "Ghost Simulator",
-        "Shindo Life", "Demonfall", "Ro-Ghoul", "All Star Tower Defense", "Tower Defense Simulator", "The Mimic", "Apeirophobia", "3008", "Breaking Point", "Da Hood",
-        "Criminality", "Phantom Forces", "Zombie Attack", "Tower Battles", "Entry Point", "The Strongest Battlegrounds", "Flood Escape 2", "Catalog Avatar Creator", "Welcome to Bloxburg", "Pet Simulator X",
-        "Toilet Tower Defense", "Dandy's World", "Jujutsu Shenanigans", "Counter Blox", "Theme Park Tycoon 2", "Restaurant Tycoon 2", "Vehicle Simulator", "Driving Empire", "Greenville", "Car Dealership Tycoon",
-        "Mad City", "Prison Life", "Flee the Facility", "Rainbow Friends", "Anime Adventures", "Anime Vanguards", "Grand Piece Online", "Your Bizarre Adventure", "Slap Battles", "Combat Warriors",
-        "Livetopia", "Berry Avenue", "Epic Minigames", "Speed Run 4", "Loomian Legacy", "Creatures of Sonaria", "Dragon Adventures", "Hide and Seek Extreme", "KAT", "Dusty Trip",
-        "A Dusty Trip", "Regretevator", "Pressure", "Guts & Blackpowder", "Decaying Winter", "Pilgrammed", "Vesteria", "World Zero", "Dungeon Quest", "Treasure Quest",
-        "Bad Business", "Frontlines", "Rolling Thunder", "Energy Assault", "Aimblox", "Big Paintball", "Strucid", "Island Royale", "Apocalypse Rising 2", "State of Anarchy",
-        "Blackhawk Rescue Mission 5", "Deadline", "Zeppelin Wars", "Naval Warfare", "Airship Assault", "Centaura", "Entrenched", "Blood & Iron", "Rise of Nations", "Emergency Response Liberty County",
-        "Southwest Florida", "Pacifico 2", "Ultimate Driving", "Midnight Racing Tokyo", "Car Crushers 2", "Destruction Simulator", "Super Bomb Survival", "Survive the Disasters 2", "Horrific Housing", "Plates of Fate",
-        "Lab Experiment", "Outlaster", "Total Roblox Drama", "Eviction Notice", "Flicker", "In Plain Sight 2", "Spy", "Assassin", "Knife Ability Test", "Super Striker League"
+        ["Game Roblox"] = {
+        "Blox Fruits", "Brookhaven", "Adopt Me", "Tower of Hell", "Jailbreak", "Doors", "Arsenal", 
+        "Piggy", "Royale High", "MeepCity", "Murder Mystery 2", "Bee Swarm Simulator", 
+        "Natural Disaster Survival", "Build A Boat For Treasure", "Pet Simulator 99", 
+        "Anime Defenders", "Dress to Impress", "Work at a Pizza Place", "Survive the Killer", 
+        "BedWars", "Evade", "Fisch", "Rivals", "Blade Ball", "King Legacy", "Mic Up", 
+        "Obby Creator", "Escape Room", "Tycoon", "Simulator", "Deepwoken", "Arcane Odyssey", 
+        "Fruit Battlegrounds", "Sols RNG", "Funky Friday", "Islands", "Lumber Tycoon 2", 
+        "Mining Simulator", "Ninja Legends", "Ghost Simulator", "Shindo Life", "Demonfall", 
+        "Ro-Ghoul", "All Star Tower Defense", "Tower Defense Simulator", "The Mimic", 
+        "Apeirophobia", "3008", "Breaking Point", "Da Hood", "Criminality", "Phantom Forces", 
+        "Zombie Attack", "Tower Battles", "Entry Point", "The Strongest Battlegrounds", 
+        "Flood Escape 2", "Catalog Avatar Creator", "Welcome to Bloxburg", "Pet Simulator X", 
+        "Toilet Tower Defense", "Dandy's World", "Jujutsu Shenanigans", "Counter Blox", 
+        "Theme Park Tycoon 2", "Restaurant Tycoon 2", "Vehicle Simulator", "Driving Empire", 
+        "Greenville", "Car Dealership Tycoon", "Mad City", "Prison Life", "Flee the Facility", 
+        "Rainbow Friends", "Anime Adventures", "Anime Vanguards", "Grand Piece Online", 
+        "Your Bizarre Adventure", "Slap Battles", "Combat Warriors", "Livetopia", "Berry Avenue", 
+        "Epic Minigames", "Speed Run 4", "Loomian Legacy", "Creatures of Sonaria", 
+        "Dragon Adventures", "Hide and Seek Extreme", "KAT", "Dusty Trip", "A Dusty Trip", 
+        "Regretevator", "Pressure", "Guts & Blackpowder", "Decaying Winter", "Pilgrammed", 
+        "Vesteria", "World Zero", "Dungeon Quest", "Treasure Quest", "Bad Business", "Frontlines", 
+        "Rolling Thunder", "Energy Assault", "Aimblox", "Big Paintball", "Strucid", 
+        "Island Royale", "Apocalypse Rising 2", "State of Anarchy", "Blackhawk Rescue Mission 5", 
+        "Deadline", "Zeppelin Wars", "Naval Warfare", "Airship Assault", "Centaura", "Entrenched", 
+        "Blood & Iron", "Rise of Nations", "Emergency Response Liberty County", 
+        "Southwest Florida", "Pacifico 2", "Ultimate Driving", "Midnight Racing Tokyo", 
+        "Car Crushers 2", "Destruction Simulator", "Super Bomb Survival", 
+        "Survive the Disasters 2", "Horrific Housing", "Plates of Fate", "Lab Experiment", 
+        "Outlaster", "Total Roblox Drama", "Eviction Notice", "Flicker", "In Plain Sight 2", "Spy", 
+        "Assassin", "Knife Ability Test", "Super Striker League"
+    
+        "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut", "Canva", "Roblox", "Twitch", "Reddit", "Twitter", "X", "Waze", "Lazada", "Traveloka", "OVO", "GoPay", "Dana", "Microsoft Teams", "Notion", "Trello", "Slack", "Figma", "Photoshop", "Lightroom", "Shazam", "SoundCloud", "Threads", "Signal", "Viber", "Line", "KakaoTalk", "WeChat", "Skype", "FaceTime", "Vimeo", "Bilibili", "Crunchyroll", "Disney+", "Apple TV", "Prime Video", "Tumblr"
     },
     ["Gaya Rambut"] = {
         "Short", "Long", "Bald", "Bob", "Curly", "Straight", "Wavy", "Braid", "Bun", "Ponytail",
@@ -1043,20 +1185,41 @@ local WordBank = {
         "Jheri Curl", "Finger Waves", "Pin Curls", "Victory Rolls", "Beehive", "Bouffant", "Updo", "Half-Up Half-Down", "Waterfall Braid", "Crown Braid",
         "Halo Braid", "Milkmaid Braid", "Boxer Braids", "Goddess Braids", "Fulani Braids", "Micro Braids", "Senegalese Twists", "Passion Twists", "Marley Twists", "Bantu Knots",
         "Locs", "Sisterlocks", "Freeform Locs", "Wicks", "Finger Coils", "Wash and Go", "Twist Out", "Braid Out", "Silk Press", "Blowout"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain", "Bone Marrow", "Nerve", "Heart", "Lung", "Liver", "Gallbladder", "Pancreas", "Spleen", "Kidney", "Bladder", "Large Intestine", "Small Intestine", "Appendix", "Esophagus", "Thyroid", "Tonsil", "Throat", "Tendon", "Ligament", "Eyelid", "Eyeball", "Jaw", "Gums", "Palate", "Collarbone", "Shin", "Thumb", "Index Finger", "Middle Finger", "Ring Finger"
     },
-    ["Benda yang Bercahaya"] = {
-        "Lamp", "Candle", "Fire", "Flashlight", "Match", "Torch", "Lantern", "LED Light", "Streetlight", "Nightlight",
-        "Fireworks", "Neon Light", "Disco Light", "Lighthouse", "Campfire", "Phone Screen", "Traffic Light", "Emergency Light", "Spotlight", "Shooting Star",
-        "Lighter", "Embers", "Camera Flash", "Christmas Lights", "Firefly", "Lava", "Meteor", "Star", "Sun", "Lightning",
-        "Phosphorus", "Incandescent Bulb", "Laser", "Flare", "Desk Lamp", "Car Headlight", "Motorcycle Headlight", "TV Screen", "Laptop Screen", "Monitor Screen",
-        "Chandelier", "Garden Light", "Headlamp", "Mining Lamp", "Oil Lamp", "Gas Stove", "Birthday Candle", "Scented Candle", "Sparkler", "Firecracker",
-        "Magma", "Glowing Charcoal", "Burning Wood", "Burning Paper", "Glowstick", "Anglerfish", "Jellyfish", "Bioluminescent Plankton", "Glowworm", "Aurora",
-        "Supernova", "Comet", "Plasma", "Welding Torch", "Blowtorch", "Bunsen Burner", "Fireplace", "Bonfire", "Wildfire", "Forge",
-        "Neon Sign", "Exit Sign", "Billboard", "Smartwatch Screen", "Tablet Screen", "E-Reader Screen", "Projector", "Hologram", "X-Ray Lightbox", "Lava Lamp",
-        "Salt Lamp", "Fairy Lights", "String Lights", "Floodlight", "Searchlight", "Beacon", "Strobe Light", "Hazard Lights", "Brake Light", "Turn Signal",
-        "Tail Light", "Dashboard Light", "Domelight", "Reading Light", "Book Light", "Ring Light", "Softbox", "Stage Light", "Blacklight", "UV Light",
-        "Infrared Light", "Laser Pointer", "Lightsaber", "Blaster", "Taser", "Electric Arc", "Spark", "Static Electricity", "Hot Iron", "Toaster Coil",
-        "Space Heater Coil", "Stove Burner", "Pilot Light", "Incense", "Tiki Torch", "Jack-o'-Lantern", "Paper Lantern", "Sky Lantern", "Moon", "Glowing Mushroom"
+        ["Benda yang Bercahaya"] = {
+        "Lamp", "Candle", "Fire", "Flashlight", "Match", "Torch", "Lantern", "LED Light", 
+        "Streetlight", "Nightlight", "Fireworks", "Neon Light", "Disco Light", "Lighthouse", 
+        "Campfire", "Phone Screen", "Traffic Light", "Emergency Light", "Spotlight", 
+        "Shooting Star", "Lighter", "Embers", "Camera Flash", "Christmas Lights", "Firefly", 
+        "Lava", "Meteor", "Star", "Sun", "Lightning", "Phosphorus", "Incandescent Bulb", "Laser", 
+        "Flare", "Desk Lamp", "Car Headlight", "Motorcycle Headlight", "TV Screen", 
+        "Laptop Screen", "Monitor Screen", "Chandelier", "Garden Light", "Headlamp", "Mining Lamp", 
+        "Oil Lamp", "Gas Stove", "Birthday Candle", "Scented Candle", "Sparkler", "Firecracker", 
+        "Magma", "Glowing Charcoal", "Burning Wood", "Burning Paper", "Glowstick", "Anglerfish", 
+        "Jellyfish", "Bioluminescent Plankton", "Glowworm", "Aurora", "Supernova", "Comet", 
+        "Plasma", "Welding Torch", "Blowtorch", "Bunsen Burner", "Fireplace", "Bonfire", 
+        "Wildfire", "Forge", "Neon Sign", "Exit Sign", "Billboard", "Smartwatch Screen", 
+        "Tablet Screen", "E-Reader Screen", "Projector", "Hologram", "X-Ray Lightbox", "Lava Lamp", 
+        "Salt Lamp", "Fairy Lights", "String Lights", "Floodlight", "Searchlight", "Beacon", 
+        "Strobe Light", "Hazard Lights", "Brake Light", "Turn Signal", "Tail Light", 
+        "Dashboard Light", "Domelight", "Reading Light", "Book Light", "Ring Light", "Softbox", 
+        "Stage Light", "Blacklight", "UV Light", "Infrared Light", "Laser Pointer", "Lightsaber", 
+        "Blaster", "Taser", "Electric Arc", "Spark", "Static Electricity", "Hot Iron", 
+        "Toaster Coil", "Space Heater Coil", "Stove Burner", "Pilot Light", "Incense", 
+        "Tiki Torch", "Jack-o'-Lantern", "Paper Lantern", "Sky Lantern", "Moon", 
+        "Glowing Mushroom", "Bioluminescent Mushroom", "Crystal", "Diamond", "Prism", "Red Light", 
+        "Light Bulb", "Monitor", "Smartwatch", "Nebula", "Sparks", "Mirror", "Glass", "Gold", 
+        "Gemstone", "Lanternfish", "Vampire Squid", "Sea Sparkle", "Krill", "Fluorescent Light", 
+        "Halogen Bulb", "Sconce", "Gas Flame", "Welding Arc", "Electric Spark", "Plasma Ball", 
+        "Tesla Coil", "Lightning Bug", "Constellation", "Galaxy", "Milky Way", "Quasar", "Pulsar", 
+        "White Dwarf", "Red Giant", "Blue Giant", "Corona", "Solar Flare", "Eclipse Ring", 
+        "Rainbow", "Sunbeam", "Moonbeam", "Reflector", "Cat's Eye", "High-Visibility Vest", 
+        "Glow-in-the-Dark Sticker", "Radium Watch", "Tritium", "Uranium", "Plutonium", "X-Ray", 
+        "Incense Ember", "Molten Metal"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone"
     },
     ["Hal yang Bisa Terbang"] = {
         "Airplane", "Helicopter", "Drone", "Kite", "Hot Air Balloon", "Rocket", "Bird", "Butterfly", "Bee", "Dragonfly",
@@ -1073,6 +1236,8 @@ local WordBank = {
         "Robin", "Swallow", "Swift", "Toucan", "Macaw", "Cockatoo", "Canary", "Finch", "Kingfisher", "Heron",
         "Crane", "Swan", "Puffin", "Hornet", "Bumblebee", "Yellowjacket", "Cicada", "Locust", "Mayfly", "Damselfly",
         "Fruit Fly", "Horsefly", "Gnat", "Flea", "Flying Lemur", "Sugar Glider", "Flying Fox", "Fruit Bat", "Vampire Bat", "Pterodactyl"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain", "Pikachu", "Charizard", "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario", "Greninja", "Rayquaza", "Lugia", "Ho-Oh", "Arceus", "Dialga", "Palkia", "Giratina", "Mew", "Celebi"
     },
     ["Hal yang Dingin"] = {
         "Ice Cube", "Snow", "Ice Cream", "Refrigerator", "Freezer", "Cold Water", "Antarctica", "North Pole", "South Pole", "Ice Water",
@@ -1088,6 +1253,8 @@ local WordBank = {
         "Alps", "Andes", "Rockies", "Subzero Temperature", "Wind Chill", "Hypothermia", "Frostbite", "Shivering", "Goosebumps", "Cold Sweat",
         "Metal", "Steel", "Glass", "Stone", "Concrete", "Basement", "Cellar", "Cave", "Shade", "Nighttime",
         "Dawn", "Autumn Breeze", "Sea Breeze", "Fan", "Ceiling Fan", "Mist Fan", "Chiller", "Radiator", "Freon", "Coolant"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket", "Makeup Pouch", "ID Card", "Cash", "ATM Card", "Sunglasses", "Swimsuit", "Belt", "Tie", "Wet Wipes", "Sweater"
     },
     ["Hal yang Panas"] = {
         "Fire", "Sun", "Lava", "Magma", "Stove", "Iron", "Oven", "Embers", "Hot Water", "Boiling Water",
@@ -1104,6 +1271,8 @@ local WordBank = {
         "Overheating Phone", "CPU", "Graphics Card", "Exhaust", "Tailpipe", "Brake Pad", "Friction", "Explosion", "Bomb", "Forest Fire",
         "Arson", "Candle Flame", "Gas Burner", "Induction Stove", "Waffle Iron", "Panini Press", "Curling Iron", "Deep Fryer", "Air Fryer", "Pressure Cooker",
         "Rice Cooker", "Steamer", "Hot Dog", "Jalapeno", "Habanero", "Ghost Pepper", "Cayenne", "Mustard", "Horseradish", "Boiling Oil"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket"
     },
     ["Hal-hal Berwarna Biru"] = {
         "Sky", "Ocean", "Sapphire", "Blue Jeans", "Blue Ball", "Blue Light", "Lavender", "Iris Flower", "Blueberry", "Plum",
@@ -1120,6 +1289,8 @@ local WordBank = {
         "Blue Cheese", "Blue Raspberry", "Cotton Candy", "Slushie", "Gatorade", "Powerade", "Windex", "Mouthwash", "Toothpaste", "Blueprints",
         "Blue Screen of Death", "PlayStation Logo", "Intel Logo", "HP Logo", "Dell Logo", "Samsung Logo", "IBM Logo", "Ford Logo", "BMW Logo", "Volkswagen Logo",
         "NASA Logo", "UN Flag", "EU Flag", "Cookie Monster", "Sulley", "Dory", "Cinderella's Dress", "Elsa's Dress", "Avatar"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Ruby", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag", "Dior Bag", "Prada Bag", "Gucci Bag", "Patek Philippe Watch", "Richard Mille Watch", "Supercar", "Hypercar", "Gold", "Platinum", "Crown", "Tiara", "Castle", "Limousine", "Porsche", "Bentley", "Aston Martin", "McLaren", "Antique Statue", "Antiques", "Rare Coin", "Rare Stamp"
     },
     ["Hal-hal Berwarna Hijau"] = {
         "Leaf", "Grass", "Tree", "Cactus", "Spinach", "Broccoli", "Cucumber", "Avocado", "Kiwi", "Green Apple",
@@ -1139,6 +1310,8 @@ local WordBank = {
         "Peridot", "Malachite", "Tourmaline", "Aventurine", "Serpentine", "Mint", "Sage", "Olive", "Lime Green", "Forest Green",
         "Neon Green", "Pastel Green", "Seafoam Green", "Hunter Green", "Kelly Green", "Chartreuse", "Pistachio Ice Cream", "Mint Chocolate Chip", "Relish", "Pesto",
         "Spotify Logo", "WhatsApp Logo", "Xbox Logo", "Android Logo", "Starbucks Logo", "Subway Logo", "Heineken Bottle", "Sprite Bottle", "Mountain Dew", "7UP"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Ruby", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection"
     },
     ["Hal-hal Berwarna Merah"] = {
         "Red Apple", "Tomato", "Strawberry", "Chili Pepper", "Red Rose", "Blood", "Red Lipstick", "Red Brick", "Red Light", "Red Flag",
@@ -1158,6 +1331,8 @@ local WordBank = {
         "Garnet", "Red Jasper", "Carnelian", "Coral", "Cinnabar", "Crimson", "Scarlet", "Maroon", "Burgundy", "Vermilion",
         "Magenta", "Rose", "Ruby Red", "Cherry Red", "Fire Engine Red", "Brick Red", "Blood Red", "Target Logo", "Nintendo Logo", "KFC Logo",
         "McDonald's Fries Box", "KitKat Wrapper", "Elmo", "Clifford the Big Red Dog", "Lightning McQueen", "Angry Bird Red", "Knuckles", "Hellboy", "Daredevil", "Scarlet Witch"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine"
     },
     ["Hal-hal di Bandara"] = {
         "Airplane", "Terminal", "Suitcase", "Passport", "Ticket", "Boarding Pass", "Gate", "Luggage", "X-Ray Machine", "Immigration",
@@ -1174,6 +1349,8 @@ local WordBank = {
         "Escalator", "Elevator", "Revolving Door", "Automatic Door", "PA System", "Loudspeaker", "Boarding Announcement", "Flight Delay", "Cancellation", "Layover",
         "Connecting Flight", "Direct Flight", "International Flight", "Domestic Flight", "Round-Trip Ticket", "One-Way Ticket", "E-Ticket", "Itinerary", "Travel Insurance", "Neck Pillow",
         "Eye Mask", "Earplugs", "Headphones", "Duty-Free Perfume", "Duty-Free Chocolate", "Currency", "Foreign Exchange", "Car Rental", "Hotel Shuttle", "Subway Station"
+    
+        "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station", "Airport", "Harbor", "Church", "Mosque", "Temple", "Museum", "Library", "Hotel", "Restaurant", "Office", "Factory", "Warehouse", "Prison", "Palace", "Fortress", "Tower", "Bridge", "Tunnel", "Stadium", "Movie Theater", "Park", "Zoo", "University", "Laboratory", "Pharmacy", "Bank", "Police Station", "Fire Station", "City Hall", "Embassy", "Military Base", "Bus Terminal", "Traditional Market", "Supermarket", "Convenience Store", "Diner", "Salon", "Spa", "Gym", "Swimming Pool", "Sports Field", "Playground", "Botanical Garden", "City Forest", "Cemetery", "Eiffel Tower", "Leaning Tower of Pisa", "Great Wall of China", "Taj Mahal", "Pyramid", "Borobudur", "Prambanan"
     },
     ["Hal-hal di Pantai"] = {
         "Sand", "Waves", "Ocean", "Sun", "Beach Umbrella", "Beach Chair", "Beach Towel", "Sunglasses", "Sunscreen", "Beach Ball",
@@ -1191,6 +1368,8 @@ local WordBank = {
         "Diving Mask", "Sand Toys", "Plastic Spade", "Mold", "Conch Shell", "Clam Shell", "Oyster", "Mussel", "Barnacle", "Sand Dollar",
         "Sea Urchin", "Sea Anemone", "Tide Pool", "Rock Pool", "Cliff", "Cove", "Bay", "Lagoon", "Island", "Peninsula",
         "Beach Volleyball", "Beach Soccer", "Paddle Ball", "Spikeball", "Cornhole", "Sunburn", "Tan", "Tanning Oil", "Lip Balm", "After-Sun Lotion"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers"
     },
     ["Hal-hal di Restoran"] = {
         "Menu", "Waiter", "Dining Table", "Chair", "Plate", "Spoon", "Fork", "Glass", "Napkin", "Cashier",
@@ -1207,6 +1386,8 @@ local WordBank = {
         "Side Plate", "Saucer", "Teacup", "Coffee Pot", "Teapot", "Carafe", "Decanter", "Champagne Flute", "Beer Mug", "Cocktail Glass",
         "Ice Bucket", "Tongs", "Ladle", "Serving Spoon", "Platter", "Chafing Dish", "Heat Lamp", "Order Ticket", "POS System", "Tip Jar",
         "Check", "Invoice", "Split Bill", "Discount", "Coupon", "Gift Voucher", "Doggy Bag", "Foil Wrap", "Plastic Cutlery", "Delivery Bag"
+    
+        "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station", "Airport", "Harbor", "Church", "Mosque", "Temple", "Museum", "Library", "Hotel", "Restaurant", "Office", "Factory", "Warehouse", "Prison", "Palace", "Fortress", "Tower", "Bridge", "Tunnel", "Stadium", "Movie Theater", "Park", "Zoo", "University", "Laboratory", "Pharmacy", "Bank", "Police Station", "Fire Station", "City Hall", "Embassy", "Military Base", "Bus Terminal", "Traditional Market", "Supermarket", "Convenience Store", "Cafe", "Salon", "Spa", "Gym", "Swimming Pool", "Sports Field", "Playground", "Botanical Garden", "City Forest", "Cemetery", "Eiffel Tower", "Leaning Tower of Pisa", "Great Wall of China", "Taj Mahal", "Pyramid", "Borobudur", "Prambanan"
     },
     ["Hari Raya dan Perayaan"] = {
         "Eid al-Fitr", "Eid al-Adha", "Christmas", "New Year", "Chinese New Year", "Vesak", "Nyepi", "Ramadan", "Easter", "Halloween",
@@ -1222,6 +1403,8 @@ local WordBank = {
         "Hari Raya Haji", "Malaysia Day", "National Day", "Anzac Day", "Waitangi Day", "Australia Day", "Super Bowl Sunday", "Black Friday", "Cyber Monday", "International Women's Day",
         "International Men's Day", "World Environment Day", "World Health Day", "World Book Day", "World Music Day", "Pi Day", "Star Wars Day", "May the Fourth", "Baby Shower", "Bridal Shower",
         "Bachelor Party", "Bachelorette Party", "Housewarming", "Retirement Party", "Farewell Party", "Welcome Party", "Prom", "Homecoming", "Gala", "Masquerade Ball"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Swimming", "Diving", "Floating", "Flying", "Gliding", "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Skiing", "Snowboarding", "Surfing", "Rolling", "Tumbling", "Spinning", "Twirling", "Dancing", "Marching"
     },
     ["Hewan"] = {
         "Cat", "Dog", "Cow", "Buffalo", "Goat", "Sheep", "Horse", "Elephant", "Lion", "Tiger",
@@ -1242,6 +1425,8 @@ local WordBank = {
         "Chinchilla", "Gerbil", "Mole", "Shrew", "Vole", "Lemming", "Narwhal", "Beluga", "Orca", "Manatee",
         "Dugong", "Alligator", "Caiman", "Gharial", "Monitor Lizard", "Bearded Dragon", "Skink", "Anole", "Toad", "Salamander",
         "Newt", "Axolotl", "Lobster", "Crab", "Shrimp", "Squid", "Starfish", "Seahorse", "Snail", "Spider"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Turkey", "Ostrich", "Ant", "Cockroach", "Centipede", "Millipede", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human"
     },
     ["Ibu Kota Negara"] = {
         "Jakarta", "Tokyo", "Seoul", "Beijing", "Bangkok", "Singapore", "Kuala Lumpur", "Manila", "Hanoi", "Phnom Penh",
@@ -1263,6 +1448,8 @@ local WordBank = {
         "Moroni", "Gaborone", "Windhoek", "Maseru", "Mbabane", "Lilongwe", "Bujumbura", "Juba", "Mogadishu", "Djibouti",
         "Asmara", "Bamako", "Ouagadougou", "Niamey", "N'Djamena", "Bangui", "Yaounde", "Libreville", "Brazzaville", "Malabo",
         "Sao Tome", "Conakry", "Freetown", "Monrovia", "Yamoussoukro", "Lome", "Porto-Novo", "Banjul", "Bissau", "Praia"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth"
     },
     ["Isi Tas Ransel"] = {
         "Notebook", "Pencil", "Pen", "Eraser", "Ruler", "Laptop", "Charger", "Water Bottle", "Wallet", "Keys",
@@ -1280,6 +1467,8 @@ local WordBank = {
         "Earbuds", "Laptop Sleeve", "Laptop Stand", "Mouse Pad", "External Hard Drive", "SD Card", "USB Hub", "Adapter", "Extension Cord", "Portable Fan",
         "Raincoat", "Poncho", "Scarf", "Beanie", "Sunglasses", "Spare T-Shirt", "Gym Clothes", "Sneakers", "Towel", "Passport",
         "Boarding Pass", "Itinerary", "Map", "Guidebook", "Camera", "Tripod", "Binoculars", "Whistle", "Multi-Tool"
+    
+        "Shirt", "Pants", "Underwear", "Shoes", "Sandals", "Soap", "Shampoo", "Cosmetics", "Book", "USB Cable", "Power Adapter", "Umbrella", "Face Cream", "Memory Card", "Pajamas", "Hotel Slippers", "Padlock", "Luggage Tag", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Flip-Flops", "Blanket", "Makeup Pouch", "Swimsuit", "Belt", "Tie", "Sweater", "Hoodie", "Cardigan", "Blazer", "Suit", "Coat", "Jeans", "Leggings", "Tracksuit", "Sports Bra", "Boxers", "Briefs", "Undershirt", "Nightgown", "Bathrobe", "Sun Hat", "Cap", "Dress Shoes", "Boots", "Heels"
     },
     ["Item Minecraft"] = {
         "Diamond", "Emerald", "Gold Ingot", "Iron Ingot", "Netherite", "Redstone", "Obsidian", "Crafting Table", "Furnace", "Chest",
@@ -1321,6 +1510,8 @@ local WordBank = {
         "Cowfish", "Porcupinefish", "Wrasse", "Cleaner Wrasse", "Napoleon Wrasse", "Damselfish", "Chromis", "Blenny", "Goby", "Mudskipper",
         "Mandarinfish", "Pipefish", "Leafy Seadragon", "Weedy Seadragon", "Oarfish", "Opah", "Mahi-Mahi", "Wahoo", "Bonito", "Albacore",
         "Bluefin Tuna", "Yellowfin Tuna", "Atlantic Salmon", "Chinook Salmon", "Sockeye Salmon", "Rainbow Trout", "Brook Trout", "Brown Trout", "Char", "Arctic Char"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Ladybug"
     },
     ["Jenis Pakaian"] = {
         "T-Shirt", "Shirt", "Skirt", "Jacket", "Hoodie", "Sweater", "Gown", "Suit", "Vest", "Blouse",
@@ -1339,6 +1530,8 @@ local WordBank = {
         "Mini Dress", "Maxi Dress", "Sundress", "Cocktail Dress", "Evening Gown", "Prom Dress", "Bridesmaid Dress", "Ball Gown", "Romper", "Bodysuit",
         "Lingerie", "Bra", "Sports Bra", "Briefs", "Panties", "Slip", "Nightgown", "Onesie", "Kigurumi", "Cap",
         "Beanie", "Fedora", "Beret", "Sun Hat", "Cowboy Hat", "Mittens", "Bandana", "Suspenders", "Cummerbund", "Cravat"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain"
     },
     ["Karakter Anime"] = {
         "Naruto Uzumaki", "Monkey D. Luffy", "Son Goku", "Sasuke Uchiha", "Eren Yeager", "Light Yagami", "Gojo Satoru", "Tanjiro Kamado", "Levi Ackerman", "Itadori Yuji",
@@ -1359,6 +1552,8 @@ local WordBank = {
         "Ash Ketchum", "Pikachu", "Yugi Muto", "Seto Kaiba", "Astro Boy", "Doraemon", "Sailor Moon", "Usagi Tsukino", "Inuyasha", "Kagome Higurashi",
         "Sesshomaru", "Kenshin Himura", "Vash the Stampede", "Alucard", "Light", "Misa Amane", "Near", "Mello", "Erwin Smith", "Hange Zoe",
         "Reiner Braun", "Zeke Yeager", "Annie Leonhart", "Historia Reiss", "Sasha Blouse", "Connie Springer", "Jean Kirstein", "Meliodas", "Ban", "Escanor"
+    
+        "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat"
     },
     ["Karakter Kartun"] = {
         "SpongeBob SquarePants", "Patrick Star", "Squidward Tentacles", "Sandy Cheeks", "Mr. Krabs", "Plankton", "Doraemon", "Nobita", "Shizuka", "Giant",
@@ -1382,27 +1577,37 @@ local WordBank = {
         "Lapis Lazuli", "Star Butterfly", "Marco Diaz", "Luz Noceda", "Eda Clawthorne", "Amity Blight", "Anne Boonchuy", "Sprig Plantar", "Bluey", "Bingo",
         "Bandit", "Chilli", "Peppa Pig", "George Pig", "Dora", "Boots", "Swiper", "Chase", "Marshall", "Skye"
     },
-    ["Karakter Video Game"] = {
-        "Mario", "Luigi", "Princess Peach", "Bowser", "Link", "Zelda", "Ganondorf", "Sonic", "Tails", "Knuckles",
-        "Pikachu", "Kratos", "Master Chief", "CJ", "Trevor Philips", "Michael De Santa", "Franklin Clinton", "Arthur Morgan", "John Marston", "Cloud Strife",
-        "Sephiroth", "Tifa Lockhart", "Aerith Gainsborough", "Solid Snake", "Lara Croft", "Jill Valentine", "Leon S. Kennedy", "Chris Redfield", "Sub-Zero", "Scorpion",
-        "Ryu", "Ken", "Chun-Li", "Mega Man", "Pac-Man", "Kirby", "Yoshi", "Samus Aran", "Steve", "Creeper",
-        "Herobrine", "Geralt of Rivia", "Ezio Auditore", "Altair", "Nathan Drake", "Joel Miller", "Ellie", "Aloy", "Jin Sakai", "Niko Bellic",
-        "Tommy Vercetti", "Carl Johnson", "Big Smoke", "Ryder", "Toad", "Wario", "Waluigi", "Donkey Kong", "Diddy Kong", "Fox McCloud",
-        "Captain Falcon", "Ness", "Marth", "Sora", "Riku", "Dante", "Vergil", "Albert Wesker", "Nemesis", "Ciri",
-        "Yennefer", "Crash Bandicoot", "Spyro", "Rayman", "Guile", "Akuma", "Liu Kang", "Raiden", "Johnny Cage", "Doom Slayer",
-        "Gordon Freeman", "Chell", "GLaDOS", "Tracer", "Mercy", "Genji", "Reaper", "Sans", "Papyrus", "Cuphead",
-        "Mugman", "The Devil", "King Dice", "Frisk", "Chara", "Toriel", "Undyne", "Flowey", "Asriel Dreemurr", "Hollow Knight",
-        "Hornet", "Shovel Knight", "Madeline", "Zagreus", "Hades", "Isaac", "Super Meat Boy", "Alex", "Enderman", "Ender Dragon",
-        "Wither", "Villager", "Noob", "Guest 666", "Builderman", "Robloxian", "Peely", "Jonesy", "Fishstick", "Midas",
-        "Drift", "Raven", "Omega", "Brite Bomber", "Cuddle Team Leader", "Ghost", "Captain Price", "Soap MacTavish", "Gaz", "Alex Mason",
-        "Frank Woods", "Viktor Reznov", "Sgt. Johnson", "Arbiter", "Cortana", "Marcus Fenix", "Dom Santiago", "Commander Shepard", "Garrus Vakarian", "Tali'Zorah",
-        "Liara T'Soni", "Dragonborn", "Alduin", "Paarthurnax", "Vault Boy", "Nick Valentine", "Dogmeat", "Big Daddy", "Little Sister", "Booker DeWitt",
-        "Elizabeth", "Jack", "Andrew Ryan", "Max Payne", "Alan Wake", "Jesse Faden", "Agent 47", "Sam Fisher", "Duke Nukem", "BJ Blazkowicz",
-        "Heavy", "Scout", "Soldier", "Pyro", "Demoman", "Engineer", "Medic", "Sniper", "Spy", "D.Va",
-        "Widowmaker", "Hanzo", "Soldier 76", "Reinhardt", "Winston", "Lucio", "Ana", "Jinx", "Vi", "Yasuo",
-        "Ahri", "Lee Sin", "Lux", "Zed", "Thresh", "Teemo", "Pudge", "Invoker", "Juggernaut", "Bayonetta",
-        "2B", "9S", "A2", "Joker", "Morgana", "Noctis", "Lightning", "Squall", "Tidus", "Cloud"
+        ["Karakter Video Game"] = {
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Link", "Zelda", "Ganondorf", "Sonic", 
+        "Tails", "Knuckles", "Pikachu", "Kratos", "Master Chief", "CJ", "Trevor Philips", 
+        "Michael De Santa", "Franklin Clinton", "Arthur Morgan", "John Marston", "Cloud Strife", 
+        "Sephiroth", "Tifa Lockhart", "Aerith Gainsborough", "Solid Snake", "Lara Croft", 
+        "Jill Valentine", "Leon S. Kennedy", "Chris Redfield", "Sub-Zero", "Scorpion", "Ryu", 
+        "Ken", "Chun-Li", "Mega Man", "Pac-Man", "Kirby", "Yoshi", "Samus Aran", "Steve", 
+        "Creeper", "Herobrine", "Geralt of Rivia", "Ezio Auditore", "Altair", "Nathan Drake", 
+        "Joel Miller", "Ellie", "Aloy", "Jin Sakai", "Niko Bellic", "Tommy Vercetti", 
+        "Carl Johnson", "Big Smoke", "Ryder", "Toad", "Wario", "Waluigi", "Donkey Kong", 
+        "Diddy Kong", "Fox McCloud", "Captain Falcon", "Ness", "Marth", "Sora", "Riku", "Dante", 
+        "Vergil", "Albert Wesker", "Nemesis", "Ciri", "Yennefer", "Crash Bandicoot", "Spyro", 
+        "Rayman", "Guile", "Akuma", "Liu Kang", "Raiden", "Johnny Cage", "Doom Slayer", 
+        "Gordon Freeman", "Chell", "GLaDOS", "Tracer", "Mercy", "Genji", "Reaper", "Sans", 
+        "Papyrus", "Cuphead", "Mugman", "The Devil", "King Dice", "Frisk", "Chara", "Toriel", 
+        "Undyne", "Flowey", "Asriel Dreemurr", "Hollow Knight", "Hornet", "Shovel Knight", 
+        "Madeline", "Zagreus", "Hades", "Isaac", "Super Meat Boy", "Alex", "Enderman", 
+        "Ender Dragon", "Wither", "Villager", "Noob", "Guest 666", "Builderman", "Robloxian", 
+        "Peely", "Jonesy", "Fishstick", "Midas", "Drift", "Raven", "Omega", "Brite Bomber", 
+        "Cuddle Team Leader", "Ghost", "Captain Price", "Soap MacTavish", "Gaz", "Alex Mason", 
+        "Frank Woods", "Viktor Reznov", "Sgt. Johnson", "Arbiter", "Cortana", "Marcus Fenix", 
+        "Dom Santiago", "Commander Shepard", "Garrus Vakarian", "Tali'Zorah", "Liara T'Soni", 
+        "Dragonborn", "Alduin", "Paarthurnax", "Vault Boy", "Nick Valentine", "Dogmeat", 
+        "Big Daddy", "Little Sister", "Booker DeWitt", "Elizabeth", "Jack", "Andrew Ryan", 
+        "Max Payne", "Alan Wake", "Jesse Faden", "Agent 47", "Sam Fisher", "Duke Nukem", 
+        "BJ Blazkowicz", "Heavy", "Scout", "Soldier", "Pyro", "Demoman", "Engineer", "Medic", 
+        "Sniper", "Spy", "D.Va", "Widowmaker", "Hanzo", "Soldier 76", "Reinhardt", "Winston", 
+        "Lucio", "Ana", "Jinx", "Vi", "Yasuo", "Ahri", "Lee Sin", "Lux", "Zed", "Thresh", "Teemo", 
+        "Pudge", "Invoker", "Juggernaut", "Bayonetta", "2B", "9S", "A2", "Joker", "Morgana", 
+        "Noctis", "Lightning", "Squall", "Tidus", "Cloud", "Samus", "Aerith", "Geralt", "Ezio", 
+        "Joel", "Trevor", "Michael", "Franklin", "V", "Nero"
     },
     ["Kartun dan Acara TV"] = {
         "SpongeBob SquarePants", "Doraemon", "Tom and Jerry", "Upin & Ipin", "BoBoiBoy", "Naruto", "Dragon Ball Z", "One Piece", "Avatar: The Last Airbender", "Adventure Time",
@@ -1421,6 +1626,8 @@ local WordBank = {
         "The Witcher", "Bridgerton", "The Crown", "Squid Game", "Money Heist", "Dark", "Lupin", "Alice in Borderland", "All of Us Are Dead", "Wednesday",
         "Cobra Kai", "The Umbrella Academy", "Lucifer", "Supernatural", "The X-Files", "Twin Peaks", "Buffy the Vampire Slayer", "Charmed", "Smallville", "Arrow",
         "The Flash", "Daredevil", "The Punisher", "Loki", "WandaVision", "Moon Knight", "Andor", "The Clone Wars", "Rebels", "SpongeBob"
+    
+        "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut", "Canva", "Roblox", "Twitch", "Reddit", "Twitter", "X", "Waze", "Lazada", "Traveloka", "OVO", "GoPay", "Dana", "Microsoft Teams", "Notion", "Trello", "Slack"
     },
     ["Kegiatan di Dalam Ruangan"] = {
         "Reading a Book", "Watching a Movie", "Playing Video Games", "Cooking", "Studying", "Writing", "Painting", "Sleeping", "Watching TV", "Drawing",
@@ -1437,6 +1644,8 @@ local WordBank = {
         "Playing with a Dog", "Playing the Violin", "Playing the Drums", "Playing the Flute", "Singing in the Shower", "Beatboxing", "Practicing Magic Tricks", "Juggling", "Shadow Puppetry", "Arm Wrestling",
         "Planking", "Squats", "Lunges", "Jumping Jacks", "Burpees", "Indoor Cycling", "Rowing Machine", "Rock Climbing Gym", "Ice Skating Rink", "Indoor Swimming",
         "Visiting a Museum", "Visiting an Art Gallery", "Visiting a Library", "Shopping at the Mall", "Watching a Play", "Going to a Concert", "Dining at a Restaurant", "Drinking at a Cafe", "Working Out at the Gym", "Boxing Training"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter"
     },
     ["Kegiatan di Luar Ruangan"] = {
         "Cycling", "Running", "Picnicking", "Camping", "Fishing", "Playing Ball", "Swimming", "Gardening", "Walking", "Jogging",
@@ -1454,6 +1663,8 @@ local WordBank = {
         "Bocce Ball", "Croquet", "Horseshoes", "Cornhole", "Disc Golf", "Ultimate Frisbee", "Flag Football", "Touch Football", "Street Hockey", "Field Hockey",
         "Lacrosse", "Softball", "Kickball", "Dodgeball", "Capture the Flag", "Tag", "Hopscotch", "Jump Rope", "Chalk Drawing", "Bubble Blowing",
         "Water Balloon Fight", "Squirt Gun Fight", "Dog Walking", "Outdoor Painting", "Plein Air Painting", "Outdoor Dining", "Street Fair", "Farmers Market", "Amusement Park", "Sightseeing"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Diving", "Floating"
     },
     ["Kendaraan"] = {
         "Car", "Motorcycle", "Bicycle", "Bus", "Truck", "Train", "Airplane", "Helicopter", "Ship", "Boat",
@@ -1474,6 +1685,8 @@ local WordBank = {
         "Pirate Ship", "Rowboat", "Dinghy", "Lifeboat", "Paddleboat", "Pedalo", "Water Taxi", "Unicycle", "Tandem Bicycle", "BMX Bike",
         "Cruiser Motorcycle", "Sport Bike", "Dirt Bike", "Chopper", "Moped", "Sidecar", "Snowmobile", "Snowcat", "Zamboni", "Golf Cart",
         "Dune Buggy", "Sandrail", "Wheelbarrow", "Wheelchair", "Stroller", "Baby Carriage", "Shopping Cart", "Sleigh", "Toboggan", "Dog Sled"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back"
     },
     ["Makanan Penutup"] = {
         "Ice Cream", "Pudding", "Chocolate Cake", "Donut", "Waffle", "Pancake", "Sponge Cake", "Shaved Ice", "Cream Puff", "Tart",
@@ -1492,6 +1705,8 @@ local WordBank = {
         "Root Beer Float", "Ice Cream Sandwich", "Choco Taco", "Cake Pop", "Blondie", "Lemon Bar", "S'mores", "Candy Apple", "Caramel Apple", "Chocolate Covered Strawberries",
         "Fondue", "Chocolate Fondue", "Ganache", "Praline", "Toffee", "Brittle", "Halva", "Turkish Delight", "Loukoumades", "Gulab Jamun",
         "Jalebi", "Kheer", "Rasmalai", "Alfajores", "Dulce de Leche", "Brigadeiro", "Chocoflan", "Pastel de Nata", "Kouign-Amann", "Galette"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple"
     },
     ["Makhluk Laut"] = {
         "Whale", "Dolphin", "Shark", "Stingray", "Octopus", "Jellyfish", "Crab", "Lobster", "Shrimp", "Sea Turtle",
@@ -1512,6 +1727,8 @@ local WordBank = {
         "Staghorn Coral", "Sea Fan", "Sea Pen", "Anglerfish", "Viperfish", "Gulper Eel", "Fangtooth", "Lanternfish", "Hatchetfish", "Oarfish",
         "Sunfish", "Mola Mola", "Flying Fish", "Halibut", "Sea Bass", "Parrotfish", "Surgeonfish", "Blue Tang", "Damselfish", "Wrasse",
         "Triggerfish", "Boxfish", "Stonefish", "Scorpionfish", "Leafy Seadragon", "Pipefish", "Hagfish", "Lamprey", "Tube Worm", "Tardigrade"
+    
+        "Polar Bear", "Emperor Penguin", "King Penguin", "Adelie Penguin", "Arctic Fox", "Arctic Hare", "Arctic Wolf", "Snowy Owl", "Harp Seal", "Ringed Seal", "Bearded Seal", "Killer Whale", "Reindeer", "Caribou", "Moose", "Musk Ox", "Snow Leopard", "Siberian Tiger", "Siberian Husky", "Alaskan Malamute"
     },
     ["Mamalia"] = {
         "Cat", "Dog", "Cow", "Horse", "Elephant", "Lion", "Tiger", "Whale", "Monkey", "Bear",
@@ -1534,6 +1751,8 @@ local WordBank = {
         "River Otter", "Skunk", "Coati", "Kinkajou", "Ringtail", "Mongoose", "Meerkat", "Fossa", "Sperm Whale", "Fin Whale",
         "Minke Whale", "Gray Whale", "Porpoise", "Vaquita", "Elephant Seal", "Leopard Seal", "Moose", "Elk", "Caribou", "Impala",
         "Wildebeest", "Kudu", "Oryx", "Ibex", "Chamois", "Mountain Goat", "Bighorn Sheep", "Musk Ox", "Yak"
+    
+        "Penguin"
     },
     ["Merek"] = {
         "Nike", "Adidas", "Apple", "Samsung", "Sony", "Toyota", "Honda", "Coca-Cola", "McDonald's", "Google",
@@ -1574,6 +1793,8 @@ local WordBank = {
         "FAW", "SAIC", "Dongfeng", "GAC", "JAC", "Foton", "Lifan", "Zotye", "Baojun", "Ora",
         "Tank", "Wey", "Datsun", "Mitsuoka", "Maruti Suzuki", "Force Motors", "Hindustan Motors", "Bajaj", "UAZ", "GAZ",
         "Kamaz", "ZAZ", "Tatra", "Zastava", "Yugo", "FSO", "Trabant", "Wartburg", "Borgward", "Saleen"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine"
     },
     ["Minuman"] = {
         "Water", "Tea", "Coffee", "Milk", "Orange Juice", "Mango Juice", "Soda", "Sweet Iced Tea", "Milk Coffee", "Green Tea",
@@ -1591,6 +1812,8 @@ local WordBank = {
         "7UP", "Dr Pepper", "Cream Soda", "Orange Soda", "Grape Soda", "Ginger Beer", "Energy Drink", "Red Bull", "Monster Energy", "Sports Drink",
         "Gatorade", "Powerade", "Electrolyte Water", "Coconut Milk", "Rice Milk", "Cashew Milk", "Hemp Milk", "Buttermilk", "Chocolate Shake", "Vanilla Shake",
         "Strawberry Shake", "Oreo Milkshake", "Malted Milk", "Horchata", "Agua Fresca", "Kvass", "Barley Water", "Slushie", "Icee", "Virgin Mojito"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry"
     },
     ["Nama Anak Laki-laki"] = {
         "Muhammad", "Ahmad", "Rizky", "Farhan", "Daffa", "Rafi", "Bagas", "Ilham", "Hafiz", "Naufal",
@@ -1656,6 +1879,8 @@ local WordBank = {
         "Samoa", "Solomon Islands", "Tonga", "Tuvalu", "Vanuatu", "Bahrain", "Uzbekistan", "Benin", "Burkina Faso", "Burundi",
         "Cape Verde", "Central African Republic", "Chad", "Comoros", "Djibouti", "Equatorial Guinea", "Eritrea", "Eswatini", "Gabon", "Gambia",
         "Guinea", "Guinea-Bissau", "Lesotho", "Malawi", "Mauritania", "Mauritius", "Sao Tome and Principe", "Seychelles", "Sierra Leone", "South Sudan"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth"
     },
     ["Olahraga"] = {
         "Soccer", "Basketball", "Volleyball", "Badminton", "Tennis", "Swimming", "Running", "Boxing", "Chess", "Golf",
@@ -1673,6 +1898,8 @@ local WordBank = {
         "Krav Maga", "Sambo", "Greco-Roman Wrestling", "Freestyle Wrestling", "NASCAR", "IndyCar", "Karting", "Drifting", "Drag Racing", "Superbike Racing",
         "Track Cycling", "Road Cycling", "Cyclocross", "Triple Jump", "Racewalking", "Steeplechase", "Heptathlon", "Pentathlon", "Modern Pentathlon", "Darts",
         "Croquet", "Bocce", "Lawn Bowls", "Arm Wrestling", "Tug of War", "Cheerleading", "DanceSport", "Breakdancing", "Bouldering"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Walking", "Jogging", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Floating", "Flying"
     },
     ["Pahlawan Super dan Penjahat"] = {
         "Spider-Man", "Batman", "Superman", "Iron Man", "Thor", "Captain America", "Wonder Woman", "Hulk", "Black Widow", "Doctor Strange",
@@ -1717,6 +1944,8 @@ local WordBank = {
         "President", "Prime Minister", "Paralegal", "Notary", "Detective", "Private Investigator", "Forensic Scientist", "Criminologist", "Corrections Officer", "Border Patrol Agent",
         "Customs Officer", "Lifeguard", "Park Ranger", "Zookeeper", "Marine Biologist", "Zoologist", "Botanist", "Meteorologist", "Seismologist", "Oceanographer",
         "Ecologist", "Conservationist", "Florist", "Event Planner", "Travel Agent", "Tour Guide", "Real Estate Agent", "Insurance Agent", "Bank Teller"
+    
+        "Head"
     },
     ["Peralatan Olahraga"] = {
         "Soccer Ball", "Basketball", "Volleyball", "Boxing Gloves", "Badminton Racket", "Shuttlecock", "Tennis Racket", "Tennis Ball", "Golf Club", "Golf Ball",
@@ -1734,6 +1963,8 @@ local WordBank = {
         "Medicine Ball", "Exercise Ball", "Stability Ball", "Foam Roller", "Resistance Band", "Pull-Up Bar", "Push-Up Bars", "Weight Plate", "Squat Rack", "Bench Press",
         "Rowing Machine", "Stationary Bike", "Elliptical", "Stair Climber", "Ab Wheel", "Agility Ladder", "Training Cones", "Hurdles", "Starting Block", "Baton",
         "Vaulting Pole", "Hammer", "Fencing Foil", "Epee", "Saber", "Fencing Mask", "Karate Belt", "Sparring Gear", "Headgear", "Speed Bag"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando"
     },
     ["Perlengkapan Sekolah"] = {
         "Pencil", "Pen", "Eraser", "Ruler", "Pencil Sharpener", "Marker", "Notebook", "Notepad", "Backpack", "Printer Paper",
@@ -1750,6 +1981,8 @@ local WordBank = {
         "Acrylic Paint", "Tempera Paint", "Oil Pastels", "Chalk Pastels", "Charcoal Pencils", "Palette", "Easel", "Canvas", "Modeling Clay", "Play-Doh",
         "Yarn", "Pipe Cleaners", "Popsicle Sticks", "Googly Eyes", "Glitter", "Sequins", "Gym Bag", "Gym Uniform", "Sneakers", "Padlock",
         "Combination Lock", "Locker Mirror", "Locker Shelf", "Hand Sanitizer", "Tissues", "Wet Wipes", "Band-Aids", "Umbrella", "Raincoat", "USB Flash Drive"
+    
+        "Rice", "Cooking Oil", "Sugar", "Salt", "Flour", "Eggs", "Milk", "Bread", "Butter", "Cheese", "Yogurt", "Cereal", "Oatmeal", "Pasta", "Noodles", "Instant Noodles", "Canned Tuna", "Canned Soup", "Canned Beans", "Tomato Sauce", "Ketchup", "Mayonnaise", "Mustard", "Soy Sauce", "Vinegar", "Olive Oil", "Coffee", "Tea", "Juice", "Soda", "Bottled Water", "Chips", "Cookies", "Crackers", "Chocolate", "Candy", "Ice Cream", "Frozen Pizza", "Frozen Vegetables", "Chicken", "Beef", "Pork", "Fish", "Shrimp", "Sausage", "Bacon", "Ham", "Tofu", "Tempeh", "Apples", "Bananas", "Oranges", "Grapes", "Strawberries", "Watermelon", "Tomatoes", "Potatoes", "Onions", "Garlic", "Carrots"
     },
     ["Permata, Batu, dan Logam"] = {
         "Diamond", "Gold", "Silver", "Copper", "Iron", "Platinum", "Sapphire", "Ruby", "Emerald", "Jade",
@@ -1768,6 +2001,8 @@ local WordBank = {
         "Pewter", "Sterling Silver", "Rose Gold", "Electrum", "Damascus Steel", "Carbon Steel", "Galvanized Steel", "Wrought Iron", "Pig Iron", "Beryllium",
         "Boron", "Strontium", "Barium", "Radium", "Thorium", "Neodymium", "Cerium", "Lanthanum", "Gallium", "Indium",
         "Bismuth", "Antimony", "Tellurium", "Selenium", "Arsenic", "Germanium", "Cadmium", "Vanadium", "Molybdenum", "Zirconium"
+    
+        "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag", "Dior Bag", "Prada Bag", "Gucci Bag", "Patek Philippe Watch"
     },
     ["Restoran Cepat Saji"] = {
         "McDonald's", "KFC", "Burger King", "Pizza Hut", "Domino's Pizza", "Subway", "A&W", "Wendy's", "Popeyes", "Jollibee",
@@ -1784,6 +2019,8 @@ local WordBank = {
         "Golden Corral", "Sweetgreen", "Cava", "Noodles & Company", "Boston Market", "Fazoli's", "Schlotzsky's", "McAlister's Deli", "Jason's Deli", "Einstein Bros. Bagels",
         "Bruegger's Bagels", "Jamba Juice", "Smoothie King", "Tropical Smoothie Cafe", "Orange Julius", "Cold Stone", "Marble Slab Creamery", "Carvel", "Rita's Italian Ice", "Menchie's",
         "Pinkberry", "Sweet Frog", "TCBY", "Yogurtland", "Boba Guys", "Kung Fu Tea", "CoCo Fresh Tea", "Sharetea", "The Alley", "Bonchon"
+    
+        "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station", "Airport", "Harbor", "Church", "Mosque", "Temple", "Museum", "Library", "Hotel", "Restaurant", "Office", "Factory", "Warehouse", "Prison", "Palace", "Fortress", "Tower", "Bridge", "Tunnel", "Stadium", "Movie Theater", "Park", "Zoo", "University", "Laboratory", "Pharmacy", "Bank", "Police Station", "Fire Station", "City Hall", "Embassy", "Military Base", "Bus Terminal", "Traditional Market", "Supermarket", "Convenience Store", "Diner", "Cafe", "Salon", "Spa", "Gym", "Swimming Pool", "Sports Field", "Playground", "Botanical Garden", "City Forest", "Cemetery", "Eiffel Tower", "Leaning Tower of Pisa", "Great Wall of China", "Taj Mahal", "Pyramid", "Borobudur"
     },
     ["Rutinitas Pagi"] = {
         "Waking Up", "Washing Face", "Brushing Teeth", "Taking a Shower", "Eating Breakfast", "Drinking Coffee", "Drinking Tea", "Drinking Water", "Making the Bed", "Getting Dressed",
@@ -1798,6 +2035,8 @@ local WordBank = {
         "Making Toast", "Flipping Pancakes", "Making a Smoothie", "Packing Lunch", "Cleaning the Kitchen", "Wiping the Counter", "Checking the Calendar", "Making a To-Do List", "Listening to Music", "Listening to a Podcast",
         "Watching Morning TV", "Reading a Book", "Journaling", "Walking the Dog", "Cleaning the Litter Box", "Checking Traffic", "Starting the Engine", "Driving to Work", "Riding a Bike", "Commuting",
         "Greeting Coworkers", "Greeting Classmates", "Clocking In", "Opening Laptop", "Starting the Day", "Taking Deep Breaths", "Sun Salutation", "Drinking Warm Lemon Water", "Taking Probiotics", "Rinsing Mouth"
+    
+        "Taking a Bath", "Putting on Pajamas", "Turning Off Lights", "Setting an Alarm", "Charging Phone", "Drinking Warm Milk", "Drinking Herbal Tea", "Locking Doors", "Closing Curtains", "Closing Windows", "Turning on the Fan", "Turning on the Air Conditioner", "Fluffing Pillows", "Getting Under the Covers", "Listening to White Noise", "Writing a Diary", "Checking Tomorrow's Schedule", "Packing Bag for Tomorrow", "Choosing Clothes for Tomorrow", "Taking off Makeup", "Moisturizing", "Applying Lip Balm", "Applying Hand Cream", "Braiding Hair", "Putting on a Hair Bonnet", "Taking off Glasses", "Taking out Contact Lenses", "Taking off Jewelry", "Taking off Watch", "Flossing", "Using Mouthwash", "Washing Feet", "Using the Restroom", "Checking Social Media", "Watching YouTube", "Watching TV", "Watching a Movie", "Chatting with Family", "Saying Goodnight", "Kissing Goodnight", "Hugging a Pillow", "Cuddling a Stuffed Animal", "Cuddling Pets", "Letting the Dog Out", "Turning on Nightlight", "Lighting a Scented Candle", "Turning on Diffuser", "Spraying Lavender Mist", "Putting on Eye Mask", "Putting in Earplugs", "Turning on Humidifier", "Closing the Bedroom Door", "Checking the Thermostat", "Turning off the TV", "Turning off the Computer", "Dimming the Lights", "Deep Breathing", "Progressive Muscle Relaxation", "Counting Sheep", "Daydreaming", "Reflecting on the Day", "Practicing Gratitude", "Closing Eyes", "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis"
     },
     ["Senjata"] = {
         "Sword", "Spear", "Bow and Arrow", "Dagger", "Pistol", "Rifle", "Axe", "Arrow", "Machete", "Katana",
@@ -1813,6 +2052,8 @@ local WordBank = {
         "Carbine", "Marksman Rifle", "Anti-Materiel Rifle", "Gatling Gun", "Minigun", "Flamethrower", "Grenade Launcher", "Railgun", "Coilgun", "Plasma Rifle",
         "Phaser", "Blaster", "Ray Gun", "EMP", "Flashbang", "Tear Gas", "Molotov Cocktail", "Pipe Bomb", "Time Bomb", "Cluster Bomb",
         "Atomic Bomb", "Hydrogen Bomb", "ICBM", "Cruise Missile", "Guided Missile", "Depth Charge", "Sea Mine", "Anti-Aircraft Gun", "Howitzer", "Tank Gun"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain", "Bone Marrow", "Nerve", "Heart", "Lung", "Liver", "Gallbladder", "Pancreas", "Spleen", "Kidney", "Bladder", "Large Intestine", "Small Intestine", "Appendix", "Esophagus", "Thyroid", "Tonsil", "Throat", "Tendon", "Ligament", "Eyelid"
     },
     ["Serangga"] = {
         "Butterfly", "Bee", "Ant", "Mosquito", "Fly", "Cockroach", "Grasshopper", "Dragonfly", "Beetle", "Caterpillar",
@@ -1829,6 +2070,8 @@ local WordBank = {
         "Whitefly", "Mealybug", "Scale Insect", "Thrips", "Springtail", "Bristletail", "Booklice", "Barklice", "Botfly", "Tsetse Fly",
         "Black Fly", "Sandfly", "Crane Fly", "Hoverfly", "Robber Fly", "Blowfly", "Green Bottle Fly", "Blue Bottle Fly", "Gnat", "Midge",
         "No-See-Um", "Chigger", "Chrysalis", "Pupa", "Larva", "Nymph", "Grub", "Mealworm", "Waxworm", "Superworm"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Penguin", "Ostrich", "Spider", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Scorpion", "Human", "Elephant", "Giraffe", "Lion", "Tiger", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Zebra", "Rhinoceros", "Hippopotamus", "Crocodile", "Tortoise", "Sea Turtle", "Lizard", "Komodo Dragon", "Frog", "Bird", "Eagle", "Pigeon", "Flamingo", "Stork", "Dining Table", "Study Desk", "Stool"
     },
     ["Tempat di Alam"] = {
         "Forest", "Mountain", "Beach", "River", "Lake", "Desert", "Valley", "Cave", "Island", "Swamp",
@@ -1845,6 +2088,8 @@ local WordBank = {
         "Chasm", "Sinkhole", "Cavern", "Grotto", "Cenote", "Lava Tube", "Caldera", "Fumarole", "Mud Pot", "Thermal Pool",
         "Sea Stack", "Sea Arch", "Headland", "Promontory", "Isthmus", "Sandspit", "Barrier Island", "Volcanic Island", "Key", "Cay",
         "Moraine", "Cirque", "Crevasse", "Ice Cave", "Snowbank", "Drift", "Clearing", "Glade", "Grove", "Woodland"
+    
+        "Roller Coaster", "Ferris Wheel", "Merry-Go-Round", "Bumper Car", "Wahana Air", "Rumah Hantu", "Terowongan Cinta", "Drop Tower", "Viking", "Kora-Kora", "Flying Fox", "Trampolin", "Balon Udara", "Kereta Mini", "Peta Taman", "Antrian Panjang", "Tiket Masuk", "Penjual Balon", "Cotton Candy", "Popcorn", "Hot Dog", "Suvenir", "Foto Booth", "Karakter Maskot", "Pertunjukan Air Mancur", "Atraksi Sirkus", "Parade", "Kembang Api", "Lampu Warna-Warni", "Musik Keras", "Anak Kecil Menangis", "Grup Keluarga", "Topi Lucu", "Kaca Mata Hitam", "Sepatu Nyaman", "Loker Penitipan", "Peta Lokasi", "Toilet Umum", "Tempat Makan", "Toko Suvenir", "Polar Bear", "Penguin", "Emperor Penguin", "King Penguin", "Adelie Penguin", "Arctic Fox", "Arctic Hare", "Arctic Wolf", "Snowy Owl", "Walrus", "Seal", "Harp Seal", "Weddell Seal", "Leopard Seal", "Elephant Seal", "Ringed Seal", "Bearded Seal", "Sea Lion", "Narwhal", "Beluga Whale"
     },
     ["Benda di Alam"] = {
         "Rock", "Soil", "Sand", "Water", "Mud", "Gravel", "Coral", "Moss", "Dry Leaf", "Twig",
@@ -1861,27 +2106,10 @@ local WordBank = {
         "Amber", "Nectar", "Honeycomb", "Spiderweb", "Cocoon", "Chrysalis", "Eggshell", "Bone", "Antler", "Horn",
         "Tusk", "Shark Tooth", "Snake Skin", "Porcupine Quill", "Turtle Shell", "Crab Shell", "Starfish", "Sand Dollar", "Sea Glass", "Icicle",
         "Snowflake", "Hailstone", "Raindrop", "Puddle", "Stream", "Spring Water", "Salt", "Sea Salt", "Geode", "Gold Nugget"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket"
     },
-    ["Video Game"] = {
-        "Minecraft", "Roblox", "Fortnite", "PUBG", "Free Fire", "Mobile Legends", "Valorant", "Among Us", "Genshin Impact", "Honkai: Star Rail",
-        "Grand Theft Auto V", "Red Dead Redemption 2", "God of War", "The Last of Us", "Elden Ring", "Cyberpunk 2077", "The Witcher 3", "Apex Legends", "Overwatch 2", "Counter-Strike 2",
-        "Clash Royale", "Clash of Clans", "Call of Duty", "EA Sports FC", "Super Mario Bros.", "The Legend of Zelda", "Pokemon", "Stardew Valley", "Terraria", "Hollow Knight",
-        "Celeste", "Undertale", "Cuphead", "Hades", "Dead Cells", "Sekiro: Shadows Die Twice", "Dark Souls", "Resident Evil", "Devil May Cry", "Street Fighter",
-        "Mortal Kombat", "Tekken", "FIFA", "NBA 2K", "Subway Surfers", "Temple Run", "Candy Crush Saga", "Angry Birds", "Dota 2", "League of Legends",
-        "Rocket League", "Fall Guys", "It Takes Two", "The Sims 4", "Animal Crossing", "Kirby", "Donkey Kong", "Metroid", "Halo", "Doom",
-        "Half-Life", "Portal", "Left 4 Dead", "Team Fortress 2", "Borderlands", "Fallout", "Skyrim", "Mass Effect", "Dragon Age", "Persona 5",
-        "Final Fantasy", "Kingdom Hearts", "Baldur's Gate 3", "Starfield", "Hogwarts Legacy", "Tetris", "Bloodborne", "Uncharted", "Ghost of Tsushima", "Battlefield",
-        "Rainbow Six Siege", "Destiny 2", "Warframe", "Diablo", "World of Warcraft", "StarCraft", "Age of Empires", "Mario Kart", "Super Smash Bros.", "Splatoon",
-        "Sonic the Hedgehog", "Gran Turismo", "Forza Horizon", "Need for Speed", "Assassin's Creed", "Far Cry", "Watch Dogs", "Silent Hill", "Subnautica", "Palworld",
-        "Lethal Company", "Phasmophobia", "Dead by Daylight", "Rust", "ARK: Survival Evolved", "Valheim", "The Forest", "Sons of the Forest", "DayZ", "Escape from Tarkov",
-        "Sea of Thieves", "No Man's Sky", "Star Citizen", "Elite Dangerous", "Kerbal Space Program", "Cities: Skylines", "Planet Zoo", "Planet Coaster", "RollerCoaster Tycoon", "Civilization VI",
-        "Total War", "Crusader Kings III", "Europa Universalis IV", "Hearts of Iron IV", "Stellaris", "XCOM 2", "Divinity: Original Sin 2", "Dragon's Dogma 2", "Monster Hunter: World", "Monster Hunter Rise",
-        "Nier: Automata", "Bayonetta", "Metal Gear Solid", "Death Stranding", "Control", "Alan Wake", "Max Payne", "Bioshock", "Dishonored", "Prey",
-        "Doom Eternal", "Wolfenstein", "Quake", "Unreal Tournament", "Halo Infinite", "Gears of War", "Titanfall 2", "Destiny", "Payday 2", "Deep Rock Galactic",
-        "Helldivers 2", "War Thunder", "World of Tanks", "osu!", "Geometry Dash", "Brawl Stars", "Clash Mini", "Hay Day", "Boom Beach", "Plants vs. Zombies",
-        "Bloons TD 6", "Fruit Ninja", "Jetpack Joyride", "Crossy Road", "Cut the Rope", "Where's My Water?", "Monument Valley", "Alto's Adventure", "Plague Inc.", "Pac-Man"
-    },
-    ["Warna"] = {
+        ["Warna"] = {
         "Red", "Blue", "Yellow", "Green", "Black", "White", "Orange", "Purple", "Brown", "Gray",
         "Gold", "Silver", "Pink", "Light Blue", "Dark Blue", "Light Green", "Dark Green", "Dark Red", "Bright Yellow", "Dark Gray",
         "Off-White", "Teal", "Sky Blue", "Turquoise", "Magenta", "Cyan", "Violet", "Indigo", "Maroon", "Cream",
@@ -1896,6 +2124,8 @@ local WordBank = {
         "Amethyst", "Eggplant", "Aubergine", "Mulberry", "Chocolate", "Coffee", "Mocha", "Caramel", "Tan", "Taupe",
         "Mahogany", "Chestnut", "Umber", "Sienna", "Sepia", "Charcoal", "Slate", "Ash", "Pewter", "Platinum",
         "Pearl", "Champagne", "Alabaster", "Eggshell", "Ecru", "Onyx", "Obsidian", "Ebony", "Sable", "Raven"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain", "Bone Marrow", "Nerve", "Heart", "Lung", "Liver", "Gallbladder", "Pancreas", "Spleen", "Kidney", "Bladder"
     },
     ["Bangunan dan Tempat"] = {
         "House", "Apartment", "Building", "School", "Hospital", "Shopping Mall", "Market", "Train Station", "Airport", "Harbor",
@@ -1914,6 +2144,8 @@ local WordBank = {
         "Cathedral", "Chapel", "Synagogue", "Pagoda", "Pantheon", "Mausoleum", "Tomb", "Bunker", "Silo", "Barn",
         "Greenhouse", "Mill", "Windmill", "Watermill", "Power Plant", "Refinery", "Foundry", "Sawmill", "Brewery", "Winery",
         "Distillery", "Slaughterhouse", "Hangar", "Depot", "Subway Station", "Tollbooth", "Border Checkpoint", "Rest Stop", "Parking Garage", "Car Wash"
+    
+        "Rice", "Cooking Oil", "Sugar", "Salt", "Flour", "Eggs", "Milk", "Bread", "Butter", "Cheese", "Yogurt", "Cereal", "Oatmeal", "Pasta", "Noodles", "Instant Noodles", "Canned Tuna", "Canned Soup", "Canned Beans", "Tomato Sauce", "Ketchup", "Mayonnaise", "Mustard", "Soy Sauce", "Vinegar", "Olive Oil", "Coffee", "Tea", "Juice", "Soda", "Bottled Water", "Chips", "Cookies", "Crackers", "Chocolate", "Candy", "Ice Cream", "Frozen Pizza", "Frozen Vegetables", "Chicken"
     },
     ["Barang di Dalam Koper"] = {
         "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush",
@@ -1931,6 +2163,8 @@ local WordBank = {
         "Vitamins", "Painkillers", "First Aid Kit", "Insect Repellent", "Aloe Vera", "Earplugs", "Headphones", "Tablet", "E-Reader", "Smartwatch",
         "Camera Lens", "Tripod", "SD Card", "Extension Cord", "Universal Adapter", "Laundry Bag", "Packing Cubes", "Ziploc Bags", "Reusable Water Bottle", "Snacks",
         "Travel Guide", "Map", "Itinerary", "Boarding Pass", "Visa", "Driver's License", "Credit Card", "Foreign Currency", "Notebook", "Pen"
+    
+        "Stove", "Pot", "Frying Pan", "Spatula", "Spoon", "Fork", "Kitchen Knife", "Cutting Board", "Bowl", "Plate", "Glass", "Refrigerator", "Blender", "Mixer", "Oven", "Microwave", "Rice Cooker", "Can Opener", "Measuring Cup", "Ladle", "Turner", "Sieve", "Strainer", "Grater", "Baking Pan", "Steamer", "Kettle", "Teapot", "Cup", "Chopsticks", "Tray", "Oil Bottle", "Jar", "Mortar", "Pestle", "Pressure Cooker", "Air Fryer", "Juicer", "Toaster", "Baking Mold", "Whisk", "Steamer Pot", "Basin", "Mug", "Kitchen Scale", "Ice Cube Tray", "Aluminum Foil", "Sauce Bottle", "Spice Rack", "Kitchen Sink"
     },
     ["Benda berwarna hitam"] = {
         "Charcoal", "Ink", "Tire", "Asphalt", "Coal", "Coffee", "Dark Chocolate", "Panther", "Crow", "Bat",
@@ -1948,6 +2182,8 @@ local WordBank = {
         "Mascara", "Nail Polish", "Tuxedo", "Graduation Gown", "Judge's Robe", "Ninja Suit", "Darth Vader's Armor", "Batman's Suit", "Venom", "Spider-Man's Black Suit",
         "PlayStation 2", "Xbox", "GameCube", "VHS Tape", "Cassette Tape", "Vinyl Record", "Camera", "Tripod", "Microphone", "Guitar Case",
         "Steering Wheel", "Dashboard", "Wiper Blade", "Umbrella", "Briefcase", "Backpack", "Trash Bag", "Electrical Tape", "Binoculars", "Telescope"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Ruby", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag", "Dior Bag", "Prada Bag", "Gucci Bag", "Patek Philippe Watch", "Richard Mille Watch", "Supercar", "Hypercar", "Gold", "Platinum"
     },
     ["Benda berwarna kuning"] = {
         "Sun", "Banana", "Lemon", "Lime", "Corn", "Butter", "Omelet", "Cheese", "Pineapple", "Mango",
@@ -1966,6 +2202,8 @@ local WordBank = {
         "Pyrite", "Gold Bar", "Gold Coin", "Gold Medal", "Trophy", "Crown", "Pac-Man", "Wolverine's Suit", "The Flash's Boots", "Bart Simpson",
         "Homer Simpson", "Big Bird", "Winnie the Pooh", "Tweety Bird", "Pluto", "Woodstock", "Charmander", "Jolteon", "Zapdos", "Psyduck",
         "Raincoat", "Rubber Gloves", "Sponge", "Post-it Note", "Yellow Pages", "Hazard Tape", "Caution Cone", "Bulldozer", "Excavator", "Crane"
+    
+        "Diamond", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Ruby", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag"
     },
     ["Benda dari kayu"] = {
         "Table", "Chair", "Wardrobe", "Door", "Window", "Wooden Floor", "Stairs", "Bed Frame", "Bookshelf", "Chalkboard",
@@ -1987,6 +2225,8 @@ local WordBank = {
         "Banjo", "Mandolin", "Lute", "Harp", "Piano", "Harpsichord", "Clarinet", "Oboe", "Bassoon", "Recorder",
         "Drumstick", "Mallet", "Claves", "Castanets", "Guiro", "Maracas", "Woodblock", "Skateboard Deck", "Hockey Stick", "Lacrosse Stick",
         "Golf Club Head", "Pool Cue", "Ping Pong Paddle", "Croquet Mallet", "Bowling Lane", "Bowling Pin", "Fence Post", "Telephone Pole", "Railroad Tie", "Wheelbarrow"
+    
+        "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Sasando", "Accordion", "Double Bass", "Tambourine", "Keyboard"
     },
     ["Benda dari Logam"] = {
         "Nail", "Bolt", "Nut", "Screw", "Hammer", "Screwdriver", "Pliers", "Wrench", "Scissors", "Knife",
@@ -2008,6 +2248,8 @@ local WordBank = {
         "Earring", "Watch", "Handcuffs", "Cage", "Birdcage", "Manhole Cover", "Fire Hydrant", "Streetlight", "Traffic Sign", "Guardrail",
         "Scaffolding", "Rebar", "Girder", "I-Beam", "Sheet Metal", "Foil", "Aluminum Foil", "Tin Foil", "Barbed Wire", "Chicken Wire",
         "Mesh", "Screen", "Sieve", "Hinge", "Doorknob", "Door Handle", "Deadbolt", "Latch", "Hook"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting"
     },
     ["Benda di Kamar Tidur"] = {
         "Bed", "Pillow", "Bolster", "Blanket", "Bedsheet", "Wardrobe", "Dressing Table", "Mirror", "Nightlight", "Alarm Clock",
@@ -2026,6 +2268,8 @@ local WordBank = {
         "Painting", "Wall Art", "Trophy", "Medal", "Action Figure", "Doll", "Teddy Bear", "Board Game", "Playing Cards", "Guitar",
         "Skateboard", "Yoga Mat", "Dumbbells", "Hairbrush", "Hair Dryer", "Deodorant", "Lip Balm", "Hand Cream", "Eye Mask", "Earplugs",
         "Heating Pad", "First Aid Kit", "Flashlight", "Umbrella", "Coat", "Jacket", "Sweater", "Socks", "Underwear", "Slippers"
+    
+        "Shirt", "Pants", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Cosmetics", "USB Cable", "Power Adapter", "Hat", "Scarf", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Face Cream", "Face Mask", "Power Bank", "Camera", "Memory Card", "Hotel Slippers", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves"
     },
     ["Benda di Kebun"] = {
         "Soil", "Flower Pot", "Fertilizer", "Hoe", "Shovel", "Garden Fork", "Pruning Shears", "Water Hose", "Sprinkler", "Bucket",
@@ -2043,6 +2287,8 @@ local WordBank = {
         "Kneeling Pad", "Apron", "Straw Hat", "Sunglasses", "Sunscreen", "Shed", "Tool Shed", "Workbench", "Worms", "Earthworms",
         "Ladybugs", "Bees", "Butterflies", "Snails", "Slugs", "Weeds", "Dandelions", "Clover", "Moss", "Ferns",
         "Shrubs", "Bushes", "Vines", "Ivy", "Roses", "Tulips", "Sunflowers", "Vegetables", "Herbs", "Fruit Trees"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt"
     },
     ["Benda di kota"] = {
         "Skyscraper", "Highway", "Sidewalk", "Crosswalk", "Traffic Light", "Road Sign", "Bridge", "Tunnel", "Bus Stop", "Train Station",
@@ -2060,6 +2306,8 @@ local WordBank = {
         "Convenience Store", "Department Store", "Boutique", "Barbershop", "Hair Salon", "Gym", "Laundromat", "Dry Cleaner", "Gas Station", "Auto Repair Shop",
         "Clock Tower", "Water Tower", "Radio Tower", "Cell Tower", "Satellite Dish", "Neon Sign", "Storefront", "Awning", "Window Display", "Graffiti",
         "Mural", "Pigeon", "Stray Cat", "Dog Walker", "Crowd", "Commuter", "Tourist", "Police Officer", "Street Sweeper", "Recycling Bin"
+    
+        "Rice", "Cooking Oil", "Sugar", "Salt", "Flour", "Eggs", "Milk", "Bread", "Butter", "Cheese", "Yogurt", "Cereal", "Oatmeal", "Pasta", "Noodles", "Instant Noodles", "Canned Tuna", "Canned Soup", "Canned Beans", "Tomato Sauce", "Ketchup", "Mayonnaise", "Mustard", "Soy Sauce", "Vinegar", "Olive Oil", "Coffee", "Tea", "Juice", "Soda", "Bottled Water", "Chips", "Cookies", "Crackers", "Chocolate", "Candy", "Ice Cream", "Frozen Pizza", "Frozen Vegetables", "Chicken", "Beef", "Pork", "Fish", "Shrimp", "Sausage", "Bacon", "Ham", "Tofu", "Tempeh", "Apples"
     },
     ["Benda di Ruang Kelas"] = {
         "Desk", "Chair", "Whiteboard", "Marker", "Whiteboard Eraser", "Textbook", "Notebook", "Pencil", "Pen", "Ruler",
@@ -2077,6 +2325,8 @@ local WordBank = {
         "Skeleton Model", "Microscope", "Beaker", "Test Tube", "Safety Goggles", "Art Supplies", "Paint", "Paintbrush", "Clay", "Abacus",
         "Counting Blocks", "Flashcards", "Puzzle", "Board Game", "Timer", "Stopwatch", "Lunchbox", "Coat Hook", "Cubby", "Blinds",
         "Curtains", "Light Switch", "Power Outlet", "Extension Cord", "WiFi Router", "Tablet", "iPad", "Headphones", "Teacher", "Student"
+    
+        "Rice", "Cooking Oil", "Sugar", "Salt", "Flour", "Eggs", "Milk", "Bread", "Butter", "Cheese", "Yogurt", "Cereal", "Oatmeal", "Pasta", "Noodles", "Instant Noodles", "Canned Tuna", "Canned Soup", "Canned Beans", "Tomato Sauce", "Ketchup", "Mayonnaise", "Mustard", "Soy Sauce", "Vinegar", "Olive Oil", "Coffee", "Tea", "Juice", "Soda", "Bottled Water", "Chips", "Cookies", "Crackers", "Chocolate", "Candy", "Ice Cream", "Frozen Pizza", "Frozen Vegetables", "Chicken", "Beef", "Pork", "Fish", "Shrimp", "Sausage", "Bacon", "Ham", "Tofu", "Tempeh", "Apples"
     },
     ["Benda yang berat"] = {
         "Boulder", "Concrete", "Iron", "Steel", "Truck", "Tank", "Ship", "Airplane", "Locomotive", "Shipping Container",
@@ -2095,24 +2345,10 @@ local WordBank = {
         "Grizzly Bear", "Bison", "Buffalo", "Moose", "Camel", "Horse", "Cow", "Bull", "Ox", "Gorilla",
         "Ostrich", "Crocodile", "Alligator", "Komodo Dragon", "Galapagos Tortoise", "Anaconda", "Dumbbell", "Kettlebell", "Weight Plate", "Wrecking Ball",
         "Shot Put", "Hammer", "Sledgehammer", "Jackhammer", "Manhole Cover", "Fire Hydrant", "Steel Beam", "Girder", "Railroad Track", "Chain"
+    
+        "Guitar", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto"
     },
-    ["Benda yang Bercahaya"] = {
-        "Sun", "Moon", "Star", "Lamp", "Candle", "Flashlight", "Fire", "Lightning", "Aurora", "Lava",
-        "Phosphorus", "Firefly", "Jellyfish", "Bioluminescent Mushroom", "Crystal", "Diamond", "Prism", "TV Screen", "Phone Screen", "Laptop Screen",
-        "LED Light", "Neon Light", "Streetlight", "Red Light", "Traffic Light", "Fireworks", "Flare", "Laser", "Hologram", "Disco Light",
-        "Lantern", "Glowstick", "Torch", "Embers", "Light Bulb", "Car Headlight", "Spotlight", "Monitor", "Tablet Screen", "Smartwatch",
-        "Meteor", "Comet", "Supernova", "Nebula", "Lighthouse", "Christmas Lights", "Nightlight", "Salt Lamp", "Lava Lamp", "Magma",
-        "Sparks", "Match", "Mirror", "Glass", "Gold", "Gemstone", "Desk Lamp", "Garden Light", "Campfire", "Anglerfish",
-        "Glowworm", "Lanternfish", "Vampire Squid", "Sea Sparkle", "Bioluminescent Plankton", "Krill", "Neon Sign", "Exit Sign", "Billboard", "Projector",
-        "Camera Flash", "Strobe Light", "Beacon", "Emergency Light", "Hazard Lights", "Brake Light", "Tail Light", "Turn Signal", "Headlamp", "Floodlight",
-        "Searchlight", "Stage Light", "Ring Light", "Blacklight", "UV Light", "Fluorescent Light", "Halogen Bulb", "Incandescent Bulb", "Chandelier", "Sconce",
-        "Fairy Lights", "String Lights", "Sparkler", "Firecracker", "Bonfire", "Wildfire", "Fireplace", "Gas Flame", "Blowtorch", "Welding Arc",
-        "Electric Spark", "Static Electricity", "Plasma Ball", "Tesla Coil", "Lightning Bug", "Shooting Star", "Constellation", "Galaxy", "Milky Way", "Quasar",
-        "Pulsar", "White Dwarf", "Red Giant", "Blue Giant", "Corona", "Solar Flare", "Eclipse Ring", "Rainbow", "Sunbeam", "Moonbeam",
-        "Reflector", "Cat's Eye", "High-Visibility Vest", "Glow-in-the-Dark Sticker", "Radium Watch", "Tritium", "Uranium", "Plutonium", "X-Ray", "Laser Pointer",
-        "Lightsaber", "Lighter", "Incense Ember", "Glowing Charcoal", "Hot Iron", "Molten Metal", "Toaster Coil", "Stove Burner", "Pilot Light", "Sky Lantern"
-    },
-    ["Benda yang Berisik"] = {
+        ["Benda yang Berisik"] = {
         "Bomb", "Firecracker", "Fireworks", "Thunder", "Jet Engine", "Factory Machine", "Drill", "Chainsaw", "Air Compressor", "Generator",
         "Car Horn", "Siren", "Alarm", "School Bell", "Drums", "Gong", "Trumpet", "Megaphone", "Speaker", "Subwoofer",
         "Helicopter", "Truck", "Train", "Motorcycle", "Lawnmower", "Blender", "Mixer", "Vacuum Cleaner", "Hair Dryer", "Hammer",
@@ -2127,6 +2363,8 @@ local WordBank = {
         "Pressure Washer", "Circular Saw", "Angle Grinder", "Nail Gun", "Staple Gun", "Coffee Grinder", "Food Processor", "Juicer", "Garbage Disposal", "Dishwasher",
         "Washing Machine", "Dryer", "Toilet Flushing", "Smoke Detector", "Car Alarm", "Burglar Alarm", "Tornado Siren", "Air Raid Siren", "Sonic Boom", "Rocket Launch",
         "Space Shuttle", "Volcanic Eruption", "Avalanche", "Landslide", "Tornado", "Hailstorm", "Heavy Rain", "Wind", "Buzzer"
+    
+        "Guitar", "Piano", "Violin", "Flute", "Harmonica", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Oboe", "Bassoon", "Piccolo", "Timpani", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Acoustic Guitar", "Organ", "Viola", "Recorder", "Bell", "Ocarina", "French Horn", "Cornet", "Bugle", "Flugelhorn", "Euphonium", "Sousaphone", "Baritone Horn", "English Horn", "Contrabassoon", "Bass Clarinet", "Soprano Saxophone", "Alto Saxophone", "Tenor Saxophone", "Baritone Saxophone", "Pan Flute"
     },
     ["Benda yang Berpasangan"] = {
         "Shoes", "Sandals", "Socks", "Gloves", "Earrings", "Cufflinks", "Shoelaces", "Chopsticks", "Glasses", "Skis",
@@ -2143,6 +2381,8 @@ local WordBank = {
         "Ovaries", "Testicles", "Fallopian Tubes", "Cerebral Hemispheres", "Antennae", "Pincers", "Mandibles", "Fangs", "Gills", "Fins",
         "Tail Lights", "Turn Signals", "Brake Pads", "Tires", "Speakers", "Earbuds", "Joy-Cons", "Drumsticks", "Cymbals", "Maracas",
         "Castanets", "Dice", "Dominoes", "Playing Cards", "Twins", "Bride and Groom", "Husband and Wife", "Parents", "Grandparents", "Paddles"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Triangle", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola", "Recorder", "Tuba", "Bell", "Ocarina", "French Horn", "Cornet", "Bugle", "Flugelhorn", "Euphonium", "Sousaphone", "Baritone Horn", "English Horn"
     },
     ["Benda yang Berwarna Putih"] = {
         "Snow", "Ice", "Milk", "Rice", "Flour", "Sugar", "Salt", "Cotton", "Clouds", "Paper",
@@ -2161,6 +2401,8 @@ local WordBank = {
         "Mushroom", "Onion", "Turnip", "Parsnip", "Jicama", "Potato Flesh", "White Bread", "Bagel", "Dumpling", "Steamed Bun",
         "Poodle", "Samoyed", "Arctic Fox", "Arctic Hare", "Beluga Whale", "Snowy Owl", "Seagull", "Pelican", "Egret", "Cockatoo",
         "Albatross", "Goose", "White Tiger", "Albino", "Ghost", "Skeleton", "Skull", "Moon", "Stars", "Milky Way"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Sapphire", "Ruby", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag"
     },
     ["Benda yang Bisa Dilempar"] = {
         "Ball", "Rock", "Spear", "Arrow", "Boomerang", "Grenade", "Bomb", "Throwing Knife", "Shuriken", "Frisbee",
@@ -2178,6 +2420,8 @@ local WordBank = {
         "Flashlight", "Remote", "Phone", "Book", "Notebook", "Pen", "Pencil", "Eraser", "Chalk", "Crayon",
         "Marker", "Flip-Flop", "Sock", "Shirt", "Jacket", "Blanket", "Stuffed Animal", "Teddy Bear", "Action Figure", "Toy Car",
         "Lego Brick", "Block", "Aerobie", "Chakram", "Baton", "Pom-Pom", "Life Preserver", "Anchor", "Shuttlecock"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola"
     },
     ["Benda yang Lebih Besar dari Mobil"] = {
         "Truck", "Bus", "Train", "Airplane", "Ship", "Submarine", "Helicopter", "Crane", "Excavator", "Bulldozer",
@@ -2195,6 +2439,8 @@ local WordBank = {
         "Baobab Tree", "Oak Tree", "Pine Tree", "Barn", "Silo", "Greenhouse", "Hangar", "Lighthouse", "Water Tower", "Clock Tower",
         "Skyscraper", "Eiffel Tower", "Statue of Liberty", "Great Wall", "Colosseum", "Library", "Museum", "Theater", "Cinema", "Supermarket",
         "Parking Garage", "Iceberg", "Glacier", "Volcano", "Hill", "Canyon", "Valley", "Lake", "Ocean", "Planet"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Private Jet", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Ruby", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag", "Dior Bag", "Prada Bag", "Gucci Bag", "Patek Philippe Watch", "Richard Mille Watch", "Supercar", "Hypercar", "Gold", "Platinum", "Crown", "Tiara", "Porsche", "Bentley"
     },
     ["Benda yang lebih kecil dari sepatu"] = {
         "Marble", "Coin", "Ring", "Earring", "Safety Pin", "Paper Clip", "Staple", "Battery", "Button", "Needle",
@@ -2213,6 +2459,8 @@ local WordBank = {
         "Crayon", "Chalk", "Highlighter", "Marker", "Glue Stick", "Correction Tape", "USB Drive", "SD Card", "Earbud", "Charging Brick",
         "Keychain", "Padlock", "Lighter", "Lip Balm", "Lipstick", "Mascara", "Eye Drops", "Perfume Sample", "Credit Card", "ID Card",
         "Driver's License", "Ticket", "Receipt", "Banknote", "Postage Stamp", "Bee", "Fly", "Spider", "Acorn"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto"
     },
     ["Benda yang Lembut"] = {
         "Cotton", "Feather", "Sponge", "Pillow", "Bolster", "Blanket", "Stuffed Animal", "Teddy Bear", "Marshmallow", "Jelly",
@@ -2229,6 +2477,8 @@ local WordBank = {
         "Mousse", "Custard", "Mashed Potatoes", "Scrambled Eggs", "Omelet", "Pancake", "Waffle", "Croissant", "Brioche", "Muffin",
         "Cupcake", "Brownie", "Ripe Peach", "Ripe Pear", "Ripe Plum", "Ripe Fig", "Watermelon Flesh", "Papaya", "Kiwi", "Ripe Tomato",
         "Slime", "Putty", "Kinetic Sand", "Memory Foam", "Gel", "Silicone", "Bubble Bath", "Shaving Cream", "Lotion", "Lip Balm"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola", "Recorder", "Tuba", "Bell", "Ocarina", "French Horn", "Cornet", "Bugle", "Flugelhorn", "Euphonium"
     },
     ["Benda yang Manis"] = {
         "Sugar", "Honey", "Chocolate", "Candy", "Marshmallow", "Ice Cream", "Cake", "Sponge Cake", "Donut", "Wafer",
@@ -2246,6 +2496,8 @@ local WordBank = {
         "Banana Split", "S'mores", "Candy Apple", "Caramel Apple", "Peanut Butter", "Marzipan", "Fondant", "Frosting", "Icing", "Whipped Cream",
         "Sweet Potato", "Sweet Corn", "Peas", "Carrots", "Beets", "Peach", "Pear", "Plum", "Cherry", "Blueberry",
         "Raspberry", "Blackberry", "Fig", "Papaya", "Guava", "Passion Fruit", "Dragon Fruit", "Persimmon", "Pomegranate", "Orange"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ"
     },
     ["Benda yang Menggunakan Listrik"] = {
         "Lamp", "TV", "Refrigerator", "Washing Machine", "Air Conditioner", "Fan", "Computer", "Laptop", "Smartphone", "Charger",
@@ -2263,6 +2515,8 @@ local WordBank = {
         "Jigsaw", "Sander", "Lathe", "3D Printer", "Laser Cutter", "Photocopier", "Fax Machine", "Shredder", "Laminator", "Cash Register",
         "ATM", "Vending Machine", "Arcade Machine", "Jukebox", "Neon Sign", "Billboard", "Subway", "Tram", "Trolleybus", "Golf Cart",
         "Electric Scooter", "Hoverboard", "Segway", "Forklift", "Crane", "X-Ray Machine", "MRI Machine", "Ultrasound Machine", "Defibrillator", "Ventilator"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ"
     },
     ["Benda yang punya ekor"] = {
         "Dog", "Cat", "Cow", "Horse", "Pig", "Goat", "Sheep", "Rabbit", "Mouse", "Squirrel",
@@ -2281,6 +2535,8 @@ local WordBank = {
         "Manatee", "Dugong", "Walrus", "Sea Lion", "Orca", "Narwhal", "Beluga", "Alligator", "Caiman", "Gharial",
         "Turtle", "Tortoise", "Tadpole", "Salamander", "Newt", "Axolotl", "Horseshoe Crab", "Springtail", "Whip Scorpion", "Pheasant",
         "Turkey", "Rooster", "Swallow", "Lyrebird", "Bird of Paradise", "Quetzal", "Toucan", "Macaw", "Parrot", "Coat"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Starfish", "Octopus", "Squid", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Human", "Gorilla", "Sea Turtle", "Frog", "Flamingo", "Stork", "Mosquito", "Fly", "Bee", "Butterfly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman"
     },
     ["Benda yang Punya Kaki"] = {
         "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat",
@@ -2301,6 +2557,8 @@ local WordBank = {
         "Chameleon", "Gecko", "Toad", "Salamander", "Newt", "Axolotl", "Owl", "Hawk", "Parrot", "Peacock",
         "Swan", "Pelican", "Seagull", "Crow", "Sparrow", "Woodpecker", "Hummingbird", "Wasp", "Moth", "Termite",
         "Flea", "Tick", "Mite", "Praying Mantis", "Caterpillar", "Hermit Crab", "Horseshoe Crab", "Tarantula", "Robot", "Android"
+    
+        "Monitor Lizard", "House Gecko", "Snake", "Fish", "Dolphin", "Whale", "Shark", "Seal", "Kite", "Comet", "Airplane", "Helicopter", "Civet", "Stingray", "Seahorse", "Eel", "Weasel", "Mink", "Mongoose", "Meerkat"
     },
     ["Benda yang terbuat dari plastik"] = {
         "Water Bottle", "Plastic Bag", "Straw", "Plastic Plate", "Plastic Cup", "Plastic Spoon", "Plastic Fork", "Jar", "Bucket", "Basin",
@@ -2318,6 +2576,8 @@ local WordBank = {
         "Laundry Basket", "Storage Bin", "Crate", "Pallet", "Cooler", "Thermos", "Ice Cube Tray", "Cutting Board", "Colander", "Measuring Cup",
         "Spatula", "Ladle", "Tongs", "Funnel", "Dish Rack", "Sponge", "Pacifier", "Baby Bottle", "Sippy Cup", "High Chair",
         "Stroller", "Car Seat", "Bicycle Helmet", "Kayak", "Surfboard", "Snowboard", "Ski Boots", "Fishing Lure", "Tackle Box", "Tent"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ", "Viola"
     },
     ["Benda yang Wangi"] = {
         "Perfume", "Deodorant", "Soap", "Shampoo", "Conditioner", "Lotion", "Face Cream", "Lip Balm", "Body Scrub", "Essential Oil",
@@ -2335,6 +2595,8 @@ local WordBank = {
         "Thyme", "Oregano", "Sage", "Nutmeg", "Allspice", "Star Anise", "Saffron", "Peach", "Banana", "Watermelon",
         "Grape", "Cherry", "Lime", "Grapefruit", "Tangerine", "Coconut", "Honey", "Maple Syrup", "Caramel", "New Car",
         "New Book", "Crayons", "Play-Doh", "Clean Laundry", "Dryer Sheets", "Toothpaste", "Mouthwash", "Scented Eraser", "Scented Marker", "Bouquet"
+    
+        "Guitar", "Piano", "Violin", "Drums", "Flute", "Trumpet", "Harmonica", "Saxophone", "Kolintang", "Sasando", "Accordion", "Double Bass", "Mandolin", "Xylophone", "Clarinet", "Ukulele", "Tambourine", "Harp", "Keyboard", "Bass Guitar", "Cello", "Gong", "Maracas", "Banjo", "Sitar", "Angklung", "Gamelan", "Trombone", "Oboe", "Bassoon", "Piccolo", "Timpani", "Cymbals", "Triangle", "Castanets", "Kalimba", "Didgeridoo", "Bagpipes", "Tabla", "Erhu", "Koto", "Djembe", "Conga", "Bongo", "Cajon", "Handpan", "Synthesizer", "Electric Guitar", "Acoustic Guitar", "Organ"
     },
     ["Film"] = {
         "Avengers: Endgame", "Avatar", "Titanic", "Star Wars", "The Dark Knight", "Inception", "Interstellar", "The Matrix", "The Lord of the Rings", "Harry Potter",
@@ -2374,6 +2636,8 @@ local WordBank = {
         "Murphy Bed", "Loft Bed", "Trundle Bed", "Waterbed", "Headboard", "Footboard", "Box Spring", "Bedside Table", "Room Divider", "Folding Screen",
         "Coat Hanger", "Magazine Rack", "Newspaper Stand", "Plant Stand", "Telephone Table", "Writing Desk", "Secretary Desk", "Drafting Table", "Standing Desk", "Corner Desk",
         "Reception Desk", "Cubicle", "Locker", "Safe", "Gun Safe", "Storage Cabinet", "Utility Cart", "Rolling Cart", "Shelving Unit", "Wall Shelf"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt"
     },
     ["Hal yang Tumbuh"] = {
         "Tree", "Flower", "Grass", "Moss", "Mushroom", "Rice Plant", "Corn", "Cassava", "Sweet Potato", "Potato",
@@ -2394,6 +2658,8 @@ local WordBank = {
         "Scab", "Callus", "Horn", "Antler", "Hoof", "Claw", "Feather", "Scale", "Shell", "Pearl",
         "Coral", "Salt Crystal", "Sugar Crystal", "Icicle", "Snowflake", "Sand Dune", "Glacier", "Mountain", "Volcano", "City",
         "Population", "Economy", "Business", "Company", "Account", "Savings", "Interest", "Debt", "Knowledge", "Skill"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link"
     },
     ["Hal-hal Musim Panas"] = {
         "Beach", "Sun", "Heat", "Ice Cream", "Swimming Pool", "Swimsuit", "Sunglasses", "Sun Hat", "Beach Umbrella", "Flip-Flops",
@@ -2412,6 +2678,8 @@ local WordBank = {
         "Sandals", "Visor", "Baseball Cap", "Trunks", "Rash Guard", "Goggles", "Snorkel Mask", "Flippers", "Life Jacket", "Cooler",
         "Ice Chest", "Thermos", "Water Bottle", "Lawnmower", "Gardening", "Outdoor Concert", "Drive-In Movie", "Fair", "Amusement Park", "Roller Coaster",
         "Ferris Wheel", "Cotton Candy", "Funnel Cake", "Lemonade Stand", "Car Wash", "Convertible", "Bicycle", "Skateboard", "Rollerblades", "Splash Pad"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas"
     },
     ["Hobi"] = {
         "Reading", "Writing", "Painting", "Drawing", "Photography", "Videography", "Music", "Singing", "Dancing", "Cooking",
@@ -2430,6 +2698,8 @@ local WordBank = {
         "Playing Violin", "Playing Flute", "Playing Saxophone", "Playing Ukulele", "DJing", "Music Production", "Beatboxing", "Podcasting", "Streaming", "Vlogging",
         "Photo Editing", "Grilling", "Barbecuing", "Mixology", "Coffee Brewing", "Tea Tasting", "Wine Tasting", "Homebrewing", "Beekeeping", "Aquascaping",
         "Bonsai", "Flower Arranging", "Interior Design", "Fashion Design", "Thrifting", "Antiquing", "Volunteering", "Genealogy", "Stargazing", "Birding"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang"
     },
     ["Pekerjaan Rumah"] = {
         "Doing Laundry", "Ironing Clothes", "Sweeping", "Mopping", "Washing Dishes", "Cooking", "Grocery Shopping", "Cleaning the Bathroom", "Cleaning the Kitchen", "Taking Out the Trash",
@@ -2442,6 +2712,8 @@ local WordBank = {
         "Budgeting", "Changing Bedsheets", "Washing Pillows", "Fluffing Pillows", "Washing Curtains", "Dusting Blinds", "Sweeping the Porch", "Raking Leaves", "Shoveling Snow", "Salting the Driveway",
         "Trimming Hedges", "Pruning Trees", "Planting Flowers", "Fertilizing the Lawn", "Walking the Dog", "Cleaning the Litter Box", "Bathing the Dog", "Brushing Pets", "Cleaning the Fish Tank", "Cleaning Birdcages",
         "Decluttering", "Donating Old Clothes", "Repairing Faucets", "Unclogging Drains", "Testing Smoke Detectors", "Replacing Air Filters", "Sweeping the Garage", "Organizing Tools", "Polishing Silver", "Washing Windowsills"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain", "Bone Marrow", "Nerve", "Heart", "Lung", "Liver", "Gallbladder", "Pancreas", "Spleen", "Kidney", "Bladder", "Large Intestine", "Small Intestine", "Appendix", "Esophagus", "Thyroid", "Tonsil", "Throat", "Tendon", "Ligament", "Eyelid", "Eyeball", "Jaw", "Gums", "Palate", "Collarbone", "Shin", "Thumb", "Index Finger", "Middle Finger", "Ring Finger", "Pinky Finger", "Knuckle", "Upper Arm", "Forearm", "Bicep", "Tricep", "Femur", "Kneecap", "Blood", "Scalp", "Temple", "Nostril", "Earlobe", "Eardrum", "Pupil", "Iris", "Cornea", "Retina", "Optic Nerve", "Tear Duct"
     },
     ["Rasa Es Krim"] = {
         "Chocolate", "Vanilla", "Strawberry", "Mint Chocolate Chip", "Cookies and Cream", "Butterscotch", "Caramel", "Peanut", "Almond", "Pistachio",
@@ -2458,18 +2730,33 @@ local WordBank = {
         "Blood Orange", "Orange Creamsicle", "Dreamsicle", "Root Beer Float", "Cola", "Blue Raspberry", "Sour Apple", "Tutti Frutti", "Rainbow Sherbet", "Superman",
         "Moon Mist", "Tiger Tail", "Spumoni", "Stracciatella", "Pistachio Almond", "Espresso", "Cappuccino", "Irish Cream", "Kahlua", "Honey",
         "Honey Lavender", "Earl Grey", "Chai", "Thai Tea", "Hojicha", "Black Sesame", "Sweet Corn", "Avocado Chocolate", "Olive Oil", "Dulce de Leche"
+    
+        "Apple", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Snake Fruit", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Starfruit", "Water Apple", "Dragon Fruit", "Mangosteen", "Persimmon", "Plum", "Olive", "Date", "Jicama", "Sweet Potato", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Tangerine"
     },
-    ["Hal yang Menjijikkan"] = {
-        "Poop", "Feces", "Animal Waste", "Cat Poop", "Dog Poop", "Bird Poop", "Vomit", "Mucus", "Snot", "Phlegm",
-        "Spit", "Saliva", "Sweat", "Earwax", "Urine", "Pee", "Pus", "Blood", "Mold", "Rotten Food",
-        "Spoiled Milk", "Rotten Eggs", "Rotten Meat", "Garbage", "Trash", "Sewage", "Raw Sewage", "Clogged Toilet", "Dirty Diaper", "Cockroach",
-        "Maggot", "Fly", "Mosquito", "Rat", "Sewer Rat", "Worm", "Leech", "Slug", "Dung Beetle", "Flea",
-        "Tick", "Head Lice", "Bedbug", "Hairball", "Clogged Drain", "Slime", "Pond Scum", "Dirty Socks", "Smelly Feet", "Bad Breath",
-        "Body Odor", "Fart", "Flatulence", "Burp", "Booger", "Scab", "Blister", "Pimple", "Blackhead", "Dandruff",
-        "Toe Jam", "Dirty Underwear", "Stinky Shoes", "Mildew", "Algae", "Rotten Fish", "Roadkill", "Dead Animal", "Carcass", "Compost",
-        "Manure", "Fertilizer", "Mud", "Swamp Water", "Stagnant Water", "Greasy Sink", "Dirty Dishes", "Moldy Bread", "Sour Milk", "Curdled Milk",
-        "Rotten Fruit", "Rotten Vegetables", "Slimy Lettuce", "Bruised Banana", "Old Grease", "Hair in Food", "Bug in Food", "Spitball", "Chewed Gum", "Used Tissue",
-        "Used Band-Aid", "Dirty Sponge", "Stinky Rag", "Moldy Shower", "Rusty Water", "Port-a-Potty", "Public Restroom", "Landfill", "Dumpster", "Sludge"
+        ["Hal yang Menjijikkan"] = {
+        "Poop", "Feces", "Animal Waste", "Cat Poop", "Dog Poop", "Bird Poop", "Vomit", "Mucus", 
+        "Snot", "Phlegm", "Spit", "Saliva", "Sweat", "Earwax", "Urine", "Pee", "Pus", "Blood", 
+        "Mold", "Rotten Food", "Spoiled Milk", "Rotten Eggs", "Rotten Meat", "Garbage", "Trash", 
+        "Sewage", "Raw Sewage", "Clogged Toilet", "Dirty Diaper", "Cockroach", "Maggot", "Fly", 
+        "Mosquito", "Rat", "Sewer Rat", "Worm", "Leech", "Slug", "Dung Beetle", "Flea", "Tick", 
+        "Head Lice", "Bedbug", "Hairball", "Clogged Drain", "Slime", "Pond Scum", "Dirty Socks", 
+        "Smelly Feet", "Bad Breath", "Body Odor", "Fart", "Flatulence", "Burp", "Booger", "Scab", 
+        "Blister", "Pimple", "Blackhead", "Dandruff", "Toe Jam", "Dirty Underwear", "Stinky Shoes", 
+        "Mildew", "Algae", "Rotten Fish", "Roadkill", "Dead Animal", "Carcass", "Compost", 
+        "Manure", "Fertilizer", "Mud", "Swamp Water", "Stagnant Water", "Greasy Sink", 
+        "Dirty Dishes", "Moldy Bread", "Sour Milk", "Curdled Milk", "Rotten Fruit", 
+        "Rotten Vegetables", "Slimy Lettuce", "Bruised Banana", "Old Grease", "Hair in Food", 
+        "Bug in Food", "Spitball", "Chewed Gum", "Used Tissue", "Used Band-Aid", "Dirty Sponge", 
+        "Stinky Rag", "Moldy Shower", "Rusty Water", "Port-a-Potty", "Public Restroom", "Landfill", 
+        "Dumpster", "Sludge", "Sampah", "Kotoran", "Muntah", "Ingus", "Lendir", "Lumpur", 
+        "Cairan Busuk", "Bau Kaki", "Bau Ketiak", "Telur Busuk", "Daging Busuk", "Susu Basi", 
+        "Jamur pada Makanan", "Kecoa", "Lalat", "Belatung", "Cacing", "Lintah", "Laba-Laba Besar", 
+        "Lipan", "Kutu", "Tungau", "Kotoran Hewan", "Bau Selokan", "Air Kotor", "Toilet Kotor", 
+        "Comberan", "Bangkai", "Nanah", "Darah Beku", "Kotoran Hidung", "Kotoran Telinga", 
+        "Kulit Mengelupas", "Luka Bernanah", "Siput Lendir", "Katak Berbisa", "Ular Berbisa", 
+        "Sampah Organik", "Minyak Jelantah", "Limbah Pabrik"
+    
+        "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut", "Canva", "Roblox", "Twitch", "Reddit", "Twitter", "X", "Waze", "Lazada", "Traveloka", "OVO", "GoPay", "Dana", "Microsoft Teams", "Notion", "Trello", "Slack", "Figma", "Photoshop", "Lightroom", "Shazam", "SoundCloud", "Threads", "Signal", "Viber", "Line", "KakaoTalk", "WeChat", "Skype", "FaceTime", "Vimeo", "Bilibili", "Crunchyroll", "Disney+", "Apple TV", "Prime Video", "Tumblr"
     },
     ["Barang di Supermarket"] = {
         "Rice", "Cooking Oil", "Sugar", "Salt", "Flour", "Eggs", "Milk", "Bread", "Butter", "Cheese",
@@ -2487,6 +2774,8 @@ local WordBank = {
         "Chili Powder", "Curry Powder", "Bouillon Cubes", "Broth", "Stock", "Nuts", "Almonds", "Peanuts", "Raisins", "Popcorn",
         "Pretzels", "Granola Bars", "Energy Drinks", "Sports Drinks", "Sparkling Water", "Ice Cubes", "Frozen Fries", "Chicken Nuggets", "Waffles", "Bagels",
         "Muffins", "Donuts", "Cake", "Pie", "Deli Meat", "Sliced Cheese", "Cream Cheese", "Sour Cream", "Heavy Cream", "Condensed Milk"
+    
+        "Desk", "Chair", "Whiteboard", "Marker", "Whiteboard Eraser", "Textbook", "Notebook", "Pencil", "Pen", "Ruler", "Eraser", "Pencil Sharpener", "Compass", "Protractor", "Calculator", "Globe", "World Map", "Projector", "Projector Screen", "Computer", "Laptop", "Printer", "Bookcase", "Bookshelf", "Backpack", "Pencil Case", "Trash Can", "Wall Clock", "Calendar", "Flag", "Bulletin Board", "Poster", "Attendance Sheet", "Report Card", "Exam Paper", "Stapler", "Scissors", "Tape", "Glue", "Paper", "Envelope", "Fan", "Air Conditioner", "Chalk", "Broom", "Duster", "Window", "Door", "Lamp", "Teacher's Desk"
     },
     ["Benda di Kulkas"] = {
         "Milk", "Eggs", "Butter", "Cheese", "Yogurt", "Juice", "Water Bottle", "Soda", "Leftovers", "Chicken",
@@ -2503,6 +2792,8 @@ local WordBank = {
         "Kombucha", "Probiotics", "Yakult", "Tupperware", "Glass Container", "Plastic Wrap", "Aluminum Foil", "Ziploc Bag", "Egg Carton", "Crisper Drawer",
         "Shelves", "Door Rack", "Light Bulb", "Thermometer", "Water Filter", "Ice Maker", "Ice Tray", "Coleslaw", "Potato Salad", "Macaroni Salad",
         "Soup", "Stew", "Curry", "Rice", "Noodles", "Pizza", "Sandwich", "Wrap", "Burrito", "Sushi"
+    
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket", "Makeup Pouch", "ID Card"
     },
     ["Benda di Mobil"] = {
         "Steering Wheel", "Seatbelt", "Seat", "Dashboard", "Speedometer", "Fuel Gauge", "Gear Shift", "Handbrake", "Gas Pedal", "Brake Pedal",
@@ -2519,6 +2810,8 @@ local WordBank = {
         "Water Bottle", "Snacks", "Hand Sanitizer", "Wet Wipes", "Napkins", "Pen", "Notebook", "Map", "Tire Pressure Gauge", "Emergency Triangle",
         "Fire Extinguisher", "Tow Rope", "Tool Kit", "Screwdriver", "Pliers", "Duct Tape", "Fuses", "Motor Oil", "Coolant", "Windshield Washer Fluid",
         "Aux Cable", "Bluetooth Adapter", "CD", "Pillows", "Shopping Bags", "Luggage", "Backpack", "Gym Bag", "Stroller", "Pet Carrier"
+    
+        "Diamond", "Gold Bar", "Luxury Watch", "Sports Car", "Yacht", "Private Jet", "Helicopter", "Private Island", "Penthouse", "Luxury Villa", "Rare Painting", "Pearl", "Sapphire", "Ruby", "Emerald", "Rolex Watch", "Hermes Bag", "Louis Vuitton Bag", "Designer Shoes", "Gold Jewelry", "Diamond Necklace", "Diamond Ring", "Diamond Bracelet", "Lamborghini", "Ferrari", "Bugatti", "Rolls-Royce", "Cruise Ship", "Palace", "Mansion", "Art Collection", "Vintage Wine", "Caviar", "Truffle", "Persian Rug", "Grand Piano", "Crystal", "Fine China", "Meteorite", "Luxury Perfume", "Chanel Bag", "Dior Bag", "Prada Bag", "Gucci Bag", "Patek Philippe Watch", "Richard Mille Watch", "Supercar", "Hypercar", "Gold", "Platinum", "Crown", "Tiara", "Castle", "Limousine", "Porsche", "Bentley", "Aston Martin", "McLaren", "Antique Statue", "Antiques"
     },
     ["Pujian"] = {
         "Smart", "Beautiful", "Handsome", "Kind", "Friendly", "Generous", "Honest", "Brave", "Strong", "Funny",
@@ -2535,6 +2828,8 @@ local WordBank = {
         "Mature", "Fair", "Just", "Open-Minded", "Tolerant", "Accepting", "Encouraging", "Uplifting", "Refreshing", "Innovative",
         "Imaginative", "Artistic", "Musical", "Athletic", "Agile", "Quick-Witted", "Sharp", "Observant", "Perceptive", "Intuitive",
         "Resourceful", "Versatile", "Adaptable", "Flexible", "Cooperative", "Team Player", "Leader", "Role Model", "Hero", "Legend"
+    
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain", "Bone Marrow", "Nerve", "Heart", "Lung", "Liver", "Gallbladder", "Pancreas", "Spleen", "Kidney", "Bladder"
     },
     ["Rutinitas Sebelum Tidur"] = {
         "Brushing Teeth", "Washing Face", "Taking a Shower", "Taking a Bath", "Skincare", "Putting on Pajamas", "Turning Off Lights", "Setting an Alarm", "Charging Phone", "Reading a Book",
@@ -2545,6 +2840,8 @@ local WordBank = {
         "Watching TV", "Watching a Movie", "Chatting with Family", "Saying Goodnight", "Kissing Goodnight", "Hugging a Pillow", "Cuddling a Stuffed Animal", "Cuddling Pets", "Feeding Pets", "Letting the Dog Out",
         "Turning on Nightlight", "Lighting a Scented Candle", "Turning on Diffuser", "Spraying Lavender Mist", "Putting on Eye Mask", "Putting in Earplugs", "Turning on Humidifier", "Closing the Bedroom Door", "Checking the Thermostat", "Turning off the TV",
         "Turning off the Computer", "Dimming the Lights", "Deep Breathing", "Progressive Muscle Relaxation", "Counting Sheep", "Daydreaming", "Reflecting on the Day", "Practicing Gratitude", "Yawning", "Closing Eyes"
+    
+        "Waking Up", "Eating Breakfast", "Drinking Coffee", "Drinking Tea", "Making the Bed", "Getting Dressed", "Putting on Shoes", "Warming Up", "Morning Exercise", "Jogging", "Checking Phone", "Reading the News", "Checking the Weather", "Packing a Bag", "Going to Work", "Going to School", "Preparing Breakfast", "Putting on Uniform", "Opening the Window", "Saying Goodbye", "Turning on Lights", "Cooking", "Washing Dishes", "Sweeping", "Mopping", "Watering Plants", "Reading the Newspaper", "Warming Up the Car", "Refueling", "Taking the Bus", "Taking the Train", "Jump Rope", "Push-Ups", "Sit-Ups", "Yoga", "Turning Off the Alarm", "Opening the Curtains", "Applying Deodorant", "Putting on Perfume", "Tying Shoelaces", "Putting on a Watch", "Grabbing Keys", "Grabbing Wallet", "Checking Messages", "Checking Emails", "Brewing Coffee", "Making Tea", "Eating Bread", "Frying Eggs", "Eating Fruit", "Taking Out the Trash", "Locking the Door", "Fastening Seatbelt", "Walking to School", "Filling Water Bottle", "Putting on a Jacket", "Grabbing an Umbrella", "Smiling", "Snoozing Alarm", "Sitting Up", "Putting on Slippers", "Going to the Bathroom", "Flushing the Toilet", "Washing Hands", "Shaving", "Applying Moisturizer", "Applying Sunscreen", "Doing Makeup", "Blow-Drying Hair", "Styling Hair", "Ironing Clothes", "Choosing an Outfit", "Putting on Socks", "Putting on Glasses", "Putting in Contact Lenses", "Drinking Orange Juice", "Eating Cereal", "Making Toast", "Flipping Pancakes", "Making a Smoothie", "Packing Lunch", "Cleaning the Kitchen", "Wiping the Counter", "Checking the Calendar", "Making a To-Do List", "Watching Morning TV", "Walking the Dog", "Cleaning the Litter Box", "Checking Traffic", "Starting the Engine", "Driving to Work", "Riding a Bike", "Commuting", "Greeting Coworkers", "Greeting Classmates", "Clocking In", "Opening Laptop", "Starting the Day", "Taking Deep Breaths", "Sun Salutation", "Drinking Warm Lemon Water", "Taking Probiotics", "Rinsing Mouth", "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis"
     },
     ["Makanan yang Dimakan Pakai Tangan"] = {
         "Burger", "Pizza", "French Fries", "Fried Chicken", "Chicken Wings", "Chicken Nuggets", "Sandwich", "Hot Dog", "Taco", "Burrito",
@@ -2560,20 +2857,36 @@ local WordBank = {
         "Dorayaki", "Taiyaki", "Takoyaki", "Bun", "Steamed Bun", "Bao", "Banh Mi", "Panini", "Sub", "Wrap",
         "Sliders", "Garlic Bread", "Breadsticks", "Bruschetta", "Croquette", "Fritter", "Fried Banana", "Tofu", "Tempeh", "Boiled Egg",
         "Deviled Eggs", "Cheese Cubes", "String Cheese", "Jerky", "Beef Jerky", "Bacon", "Sausage", "Shrimp", "Crab Legs", "Lobster Tail"
+    
+        "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea"
     },
-    ["Makanan Asin"] = {
-        "Potato Chips", "French Fries", "Pretzels", "Salted Peanuts", "Popcorn", "Bacon", "Ham", "Sausage", "Pepperoni", "Salami",
-        "Beef Jerky", "Anchovies", "Salted Fish", "Caviar", "Smoked Salmon", "Tuna", "Sardines", "Pickles", "Olives", "Capers",
-        "Cheese", "Feta Cheese", "Parmesan", "Cheddar", "Blue Cheese", "Halloumi", "Salted Butter", "Soy Sauce", "Fish Sauce", "Oyster Sauce",
-        "Teriyaki Sauce", "Worcestershire Sauce", "Miso Soup", "Ramen", "Instant Noodles", "Chicken Broth", "Beef Broth", "Bouillon", "Crackers", "Saltines",
-        "Tortilla Chips", "Corn Chips", "Cheese Puffs", "Nachos", "Salted Almonds", "Salted Cashews", "Pistachios", "Sunflower Seeds", "Pumpkin Seeds", "Salted Caramel",
-        "Salted Egg", "Gravy", "Ketchup", "Mustard", "Mayonnaise", "Barbecue Sauce", "Hot Sauce", "Salsa", "Hummus", "Kimchi",
-        "Sauerkraut", "Seaweed", "Nori", "Kelp", "Spam", "Corned Beef", "Hot Dog", "Burger", "Pizza", "Fried Chicken",
-        "Chicken Nuggets", "Chicken Wings", "Fish and Chips", "Tater Tots", "Hash Browns", "Onion Rings", "Mozzarella Sticks", "Garlic Bread", "Focaccia", "Bagel",
-        "Croissant", "Biscuit", "Grits", "Mashed Potatoes", "Baked Potato", "Macaroni and Cheese", "Lasagna", "Spaghetti", "Pad Thai", "Fried Rice",
-        "Dim Sum", "Dumplings", "Gyoza", "Wonton", "Spring Roll", "Tempura", "Edamame", "Tofu", "Tempeh", "Steak",
-        "Roast Beef", "Pork Belly", "Ribs", "Meatballs", "Meatloaf", "Chili", "Stew", "Curry", "Canned Soup", "Canned Beans",
-        "Canned Vegetables", "Tomato Juice", "V8 Juice", "Sports Drink", "Gatorade", "Salted Crackers", "Ritz Crackers", "Cheez-Its", "Goldfish Crackers", "Trail Mix"
+        ["Makanan Asin"] = {
+        "Potato Chips", "French Fries", "Pretzels", "Salted Peanuts", "Popcorn", "Bacon", "Ham", 
+        "Sausage", "Pepperoni", "Salami", "Beef Jerky", "Anchovies", "Salted Fish", "Caviar", 
+        "Smoked Salmon", "Tuna", "Sardines", "Pickles", "Olives", "Capers", "Cheese", 
+        "Feta Cheese", "Parmesan", "Cheddar", "Blue Cheese", "Halloumi", "Salted Butter", 
+        "Soy Sauce", "Fish Sauce", "Oyster Sauce", "Teriyaki Sauce", "Worcestershire Sauce", 
+        "Miso Soup", "Ramen", "Instant Noodles", "Chicken Broth", "Beef Broth", "Bouillon", 
+        "Crackers", "Saltines", "Tortilla Chips", "Corn Chips", "Cheese Puffs", "Nachos", 
+        "Salted Almonds", "Salted Cashews", "Pistachios", "Sunflower Seeds", "Pumpkin Seeds", 
+        "Salted Caramel", "Salted Egg", "Gravy", "Ketchup", "Mustard", "Mayonnaise", 
+        "Barbecue Sauce", "Hot Sauce", "Salsa", "Hummus", "Kimchi", "Sauerkraut", "Seaweed", 
+        "Nori", "Kelp", "Spam", "Corned Beef", "Hot Dog", "Burger", "Pizza", "Fried Chicken", 
+        "Chicken Nuggets", "Chicken Wings", "Fish and Chips", "Tater Tots", "Hash Browns", 
+        "Onion Rings", "Mozzarella Sticks", "Garlic Bread", "Focaccia", "Bagel", "Croissant", 
+        "Biscuit", "Grits", "Mashed Potatoes", "Baked Potato", "Macaroni and Cheese", "Lasagna", 
+        "Spaghetti", "Pad Thai", "Fried Rice", "Dim Sum", "Dumplings", "Gyoza", "Wonton", 
+        "Spring Roll", "Tempura", "Edamame", "Tofu", "Tempeh", "Steak", "Roast Beef", "Pork Belly", 
+        "Ribs", "Meatballs", "Meatloaf", "Chili", "Stew", "Curry", "Canned Soup", "Canned Beans", 
+        "Canned Vegetables", "Tomato Juice", "V8 Juice", "Sports Drink", "Gatorade", 
+        "Salted Crackers", "Ritz Crackers", "Cheez-Its", "Goldfish Crackers", "Trail Mix", 
+        "Keripik", "Popcorn Asin", "Pretzel", "Kacang Asin", "Kerupuk", "Olive", "Acar", 
+        "Ikan Asin", "Telur Asin", "Tempe Goreng Asin", "Anchovy", "Keju Asin", "Mie Instan", 
+        "Sosis", "Dendeng", "Pindang", "Ikan Teri", "Udang Kering", "Ebi", "Terasi", "Petis", 
+        "Kecap Asin", "Saus Tiram", "Kripik Singkong Asin", "Kripik Tempe Asin", "Rempeyek", 
+        "Emping", "Saltine", "Peanut Butter Asin", "Miso"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry"
     },
     ["Olahraga dan Latihan"] = {
         "Running", "Jogging", "Sprinting", "Walking", "Swimming", "Cycling", "Weightlifting", "Push-Ups", "Sit-Ups", "Pull-Ups",
@@ -2590,6 +2903,8 @@ local WordBank = {
         "Leg Press", "Calf Raises", "Crunches", "Russian Twists", "Leg Raises", "Mountain Climbers", "High Knees", "Butt Kicks", "Box Jumps", "Kettlebell Swings",
         "Battle Ropes", "Medicine Ball Slams", "Farmer's Walk", "Sled Push", "Tire Flips", "Shadow Boxing", "Heavy Bag Training", "Speed Bag", "Tai Chi", "Qigong",
         "Barre", "Step Aerobics", "Kickball", "Dodgeball", "Ultimate Frisbee", "Disc Golf", "Pickleball", "Padel", "Squash", "Racquetball"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Floating", "Flying", "Gliding", "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Rolling", "Twirling", "Marching", "Stomping", "Tiptoeing"
     },
     ["Kebiasaan Buruk"] = {
         "Procrastination", "Nail Biting", "Smoking", "Vaping", "Oversleeping", "Staying Up Late", "Skipping Breakfast", "Eating Junk Food", "Overeating", "Binge Watching",
@@ -2602,6 +2917,8 @@ local WordBank = {
         "Being Sarcastic", "Being Judgmental", "Being Selfish", "Being Arrogant", "Boasting", "Bragging", "People Pleasing", "Not Saying No", "Avoiding Conflict", "Ghosting",
         "Ignoring Messages", "Flaking on Plans", "Breaking Promises", "Making Excuses", "Blaming Others", "Not Listening", "Checking Phone During Conversations", "Drinking Too Much Coffee", "Drinking Too Much Soda", "Eating Too Much Sugar",
         "Snacking at Night", "Not Drinking Enough Water", "Not Exercising", "Sitting Too Long", "Not Wearing Sunscreen", "Sleeping with Makeup On", "Not Flossing", "Skipping Brushing Teeth", "Biting Lips", "Rubbing Eyes"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Swimming", "Diving", "Floating", "Flying", "Gliding", "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Skiing", "Snowboarding", "Surfing", "Rolling", "Tumbling", "Spinning", "Twirling", "Dancing", "Marching", "Stomping", "Tiptoeing", "Sneaking", "Stalking", "Strutting", "Swaggering", "Strolling", "Sauntering", "Wandering", "Hiking", "Trekking", "Pacing", "Limping", "Hobbling", "Staggering", "Stumbling", "Tripping", "Falling", "Dropping", "Sinking", "Rising", "Ascending", "Descending", "Swinging", "Swaying", "Rocking", "Bouncing", "Springing", "Vaulting", "Hurdling"
     },
     ["Makanan Cepat Saji dan Jajanan"] = {
         "Burger", "Cheeseburger", "Hamburger", "French Fries", "Pizza", "Hot Dog", "Fried Chicken", "Chicken Nuggets", "Chicken Wings", "Chicken Tenders",
@@ -2616,6 +2933,8 @@ local WordBank = {
         "Currywurst", "Bratwurst", "Meat Pie", "Sausage Roll", "Pastie", "Fish Tacos", "Pulled Pork Sandwich", "Sloppy Joe", "Philly Cheesesteak", "Club Sandwich",
         "Macaroni and Cheese", "Mashed Potatoes", "Coleslaw", "Biscuit", "Garlic Knots", "Breadsticks", "Pizza Rolls", "Bagel Bites", "Hot Pocket", "Instant Noodles",
         "Ramen", "Satay", "Fried Banana", "Fritters", "Tofu", "Meatballs", "Skewer", "Grilled Sausage", "Beef Jerky", "Trail Mix"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate"
     },
     ["Makanan Renyah"] = {
         "Potato Chips", "Tortilla Chips", "Corn Chips", "Crackers", "Pretzels", "Popcorn", "French Fries", "Fried Chicken", "Chicken Nuggets", "Onion Rings",
@@ -2629,6 +2948,8 @@ local WordBank = {
         "KitKat", "Butterfinger", "Heath Bar", "Crunch Bar", "Ferrero Rocher", "Brittle", "Peanut Brittle", "Toffee", "Hard Candy", "Candy Cane",
         "Rock Candy", "Ice", "Crushed Ice", "Phyllo Pastry", "Baklava", "Cannoli Shell", "Strudel", "Puff Pastry", "Churros", "Funnel Cake",
         "Fried Fish", "Fish Sticks", "Calamari", "Fried Shrimp", "Soft-Shell Crab", "Crispy Tofu", "Fried Shallots", "Fried Garlic", "Crispy Duck", "Roast Pork Skin"
+    
+        "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Spinach", "Tomato", "Broccoli", "Eggplant", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Asparagus", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Grapefruit", "Tangerine", "Mandarin", "Clementine", "Nectarine", "Fig", "Cranberry", "Gooseberry", "Currant", "Boysenberry", "Mulberry", "Elderberry", "Acai Berry", "Goji Berry"
     },
     ["Makanan yang Dimakan Pakai Sendok"] = {
         "Soup", "Chicken Soup", "Tomato Soup", "Vegetable Soup", "Miso Soup", "Clam Chowder", "Stew", "Beef Stew", "Chili", "Curry",
@@ -2642,6 +2963,8 @@ local WordBank = {
         "Hot and Sour Soup", "Lentil Soup", "Split Pea Soup", "Black Bean Soup", "French Onion Soup", "Potato Soup", "Broccoli Cheddar Soup", "Butternut Squash Soup", "Pumpkin Soup", "Corn Chowder",
         "Goulash", "Stroganoff", "Ratatouille", "Shakshuka", "Dahl", "Korma", "Tikka Masala", "Vindaloo", "Congee", "Soft-Boiled Egg",
         "Scrambled Eggs", "Cottage Cheese", "Ricotta", "Sour Cream", "Whipped Cream", "Peanut Butter", "Nutella", "Honey", "Jam", "Baby Food"
+    
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Grapefruit", "Tangerine", "Mandarin", "Clementine"
     },
     ["Hewan Berbulu"] = {
         "Cat", "Dog", "Rabbit", "Bear", "Lion", "Tiger", "Wolf", "Fox", "Squirrel", "Hamster",
@@ -2657,6 +2980,8 @@ local WordBank = {
         "Cockatoo", "Peacock", "Flamingo", "Swan", "Pigeon", "Dove", "Sparrow", "Crow", "Raven", "Magpie",
         "Hummingbird", "Woodpecker", "Kingfisher", "Toucan", "Pelican", "Seagull", "Albatross", "Ostrich", "Emu", "Kiwi",
         "Canary", "Lovebird", "Budgerigar", "Cockatiel", "Macaw", "Bumblebee", "Tarantula", "Woolly Bear Caterpillar", "Moth", "Poodle"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human", "Elephant", "Pig", "Rhinoceros", "Hippopotamus", "Crocodile", "Tortoise", "Sea Turtle", "Lizard", "Komodo Dragon", "Frog", "Bird", "Stork", "Mosquito", "Fly", "Bee", "Butterfly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair", "Recliner", "Rocking Chair", "Folding Chair", "High Chair", "Wheelchair", "Nightstand", "Coffee Table", "End Table", "Dresser", "Desk", "Easel", "Music Stand", "Microphone Stand", "Camera Tripod", "Telescope Tripod", "Step Ladder", "Sawhorse", "Workbench", "Grill", "Barbecue", "Bathtub"
     },
     ["Hewan Pemakan Daging"] = {
         "Lion", "Tiger", "Leopard", "Jaguar", "Cheetah", "Panther", "Snow Leopard", "Cougar", "Puma", "Lynx",
@@ -2672,6 +2997,8 @@ local WordBank = {
         "Ferret", "Weasel", "Stoat", "Mink", "Marten", "Wolverine", "Badger", "Honey Badger", "Mongoose", "Meerkat",
         "Tasmanian Devil", "Quoll", "Platypus", "Bat", "Vampire Bat", "Anteater", "Aardvark", "Mole", "Shrew", "Tyrannosaurus Rex",
         "Velociraptor", "Spinosaurus", "Allosaurus", "Pterodactyl", "Mosasaurus", "Megalodon", "Saber-Toothed Tiger", "Dire Wolf", "Goliath Birdeater", "Venus Flytrap"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Ostrich", "Ant", "Cockroach", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Cricket", "Grasshopper", "Beetle", "Human", "Elephant", "Giraffe", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Zebra", "Rhinoceros", "Hippopotamus", "Tortoise", "Sea Turtle", "Lizard", "Bird", "Pigeon", "Flamingo", "Mosquito", "Fly", "Bee", "Butterfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair", "Recliner", "Rocking Chair", "Folding Chair", "High Chair", "Wheelchair", "Nightstand", "Coffee Table", "End Table", "Dresser", "Desk", "Easel", "Music Stand"
     },
     ["Hewan Pemakan Tumbuhan"] = {
         "Cow", "Sheep", "Goat", "Horse", "Donkey", "Mule", "Zebra", "Giraffe", "Elephant", "Rhinoceros",
@@ -2686,6 +3013,8 @@ local WordBank = {
         "Pleco", "Grass Carp", "Milkfish", "Okapi", "Tapir", "Bongo", "Kudu", "Oryx", "Ibex", "Mountain Goat",
         "Bighorn Sheep", "Musk Ox", "Vicuna", "Guanaco", "Proboscis Monkey", "Gelada", "Indri", "Sifaka", "Flying Fox", "Fruit Bat",
         "Triceratops", "Stegosaurus", "Brachiosaurus", "Diplodocus", "Brontosaurus", "Ankylosaurus", "Parasaurolophus", "Iguanodon", "Woolly Mammoth", "Mastodon"
+    
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Chicken", "Duck", "Turkey", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Ladybug", "Beetle", "Scorpion", "Human", "Lion", "Tiger", "Bear", "Monkey", "Mouse", "Pig", "Crocodile", "Sea Turtle", "Lizard", "Komodo Dragon", "Frog", "Bird", "Eagle", "Pigeon", "Flamingo", "Stork", "Mosquito", "Fly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair", "Recliner", "Rocking Chair", "Folding Chair", "High Chair", "Wheelchair", "Nightstand", "Coffee Table", "End Table", "Dresser", "Desk", "Easel", "Music Stand", "Microphone Stand", "Camera Tripod", "Telescope Tripod", "Step Ladder", "Sawhorse", "Workbench", "Grill", "Barbecue", "Bathtub", "Piano", "Grand Piano", "Wolf"
     },
     ["Hewan yang Hidup di Tempat Dingin"] = {
         "Polar Bear", "Penguin", "Emperor Penguin", "King Penguin", "Adelie Penguin", "Arctic Fox", "Arctic Hare", "Arctic Wolf", "Snowy Owl", "Walrus",
@@ -2699,6 +3028,8 @@ local WordBank = {
         "Icefish", "Antarctic Krill", "Sea Otter", "Beaver", "Mink", "Otter", "River Otter", "Porcupine", "Snowshoe Hare", "Red Fox",
         "Gray Wolf", "Elk", "Bison", "Wood Bison", "Chinchilla", "Andean Condor", "Llama", "Alpaca", "Vicuna", "Guanaco",
         "Snow Monkey", "Japanese Macaque", "Red-Crowned Crane", "Steller's Sea Eagle", "Woolly Mammoth", "Woolly Rhinoceros", "Tardigrade", "Ice Worm", "Springtail", "Bumblebee"
+    
+        "Roller Coaster", "Ferris Wheel", "Merry-Go-Round", "Bumper Car", "Wahana Air", "Rumah Hantu", "Terowongan Cinta", "Drop Tower", "Viking", "Kora-Kora", "Flying Fox", "Trampolin", "Balon Udara", "Kereta Mini", "Peta Taman", "Antrian Panjang", "Tiket Masuk", "Penjual Balon", "Cotton Candy", "Popcorn", "Hot Dog", "Suvenir", "Foto Booth", "Karakter Maskot", "Pertunjukan Air Mancur", "Atraksi Sirkus", "Parade", "Kembang Api", "Lampu Warna-Warni", "Musik Keras", "Anak Kecil Menangis", "Grup Keluarga", "Topi Lucu", "Kaca Mata Hitam", "Sepatu Nyaman", "Loker Penitipan", "Peta Lokasi", "Toilet Umum", "Tempat Makan", "Toko Suvenir", "Whale", "Dolphin", "Shark", "Stingray", "Octopus", "Jellyfish", "Crab", "Lobster", "Shrimp", "Sea Turtle", "Squid", "Clam", "Cuttlefish", "Starfish", "Seahorse", "Sea Anemone", "Clownfish", "Grouper", "Tuna", "Salmon", "Moray Eel", "Sea Snail", "Sea Cucumber", "Sea Urchin", "Dugong", "Great White Shark", "Whale Shark", "Manta Ray", "Pufferfish", "Lionfish", "Barracuda", "Swordfish", "Marlin", "Oyster", "Mussel", "Conch", "Plankton", "Krill", "Sperm Whale", "Giant Squid", "Blue-Ringed Octopus", "Coelacanth", "Manatee", "Leatherback Turtle", "Green Sea Turtle", "Hawksbill Turtle", "Brittle Star", "Coral", "Sea Sponge", "Hermit Crab"
     },
     ["Cara Bergerak"] = {
         "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping",
@@ -2713,24 +3044,10 @@ local WordBank = {
         "Cycling", "Pedaling", "Rowing", "Paddling", "Sailing", "Drifting", "Cruising", "Coasting", "Freefalling", "Parachuting",
         "Rappelling", "Zip-Lining", "Bungee Jumping", "Paragliding", "Hang Gliding", "Teleporting", "Levitating", "Moonwalking", "Shuffling", "Waddling",
         "Scuttling", "Scurrying", "Scampering", "Writhing", "Wiggling", "Squirming", "Inchworming", "Burrowing", "Digging"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Gaun Pengantin", "Jas Pengantin", "Cincin Kawin", "Buket Bunga", "Kue Pengantin", "Dekorasi Bunga", "Undangan", "Meja Resepsi", "Kursi Tamu", "DJ atau Band", "Foto Booth", "Fotografer", "Videografer", "Bridesmaid", "Groomsmen", "Orang Tua Pengantin", "Lampu Fairy", "Balon", "Pita", "Meja Makanan", "Catering", "MC", "Pemberkatan", "Akad Nikah", "Mas Kawin", "Seserahan", "Hiasan Meja", "Tamu Undangan", "Amplop", "Souvenir Tamu", "Angpao", "Musik Romantis", "Tari Pembuka", "Pidato", "Toast", "Lempar Buket", "Mobil Pengantin", "Dansa", "Lampu Sorot", "Pesta Bujang", "Calling"
     },
-    ["Game Roblox"] = {
-        "Blox Fruits", "Brookhaven", "Adopt Me", "Tower of Hell", "Jailbreak", "Doors", "Arsenal", "Piggy", "Royale High", "MeepCity",
-        "Murder Mystery 2", "Bee Swarm Simulator", "Natural Disaster Survival", "Build A Boat For Treasure", "Pet Simulator 99", "Anime Defenders", "Dress to Impress", "Work at a Pizza Place", "Survive the Killer", "BedWars",
-        "Evade", "Fisch", "Rivals", "Blade Ball", "King Legacy", "Mic Up", "Obby Creator", "Escape Room", "Tycoon", "Simulator",
-        "Deepwoken", "Arcane Odyssey", "Fruit Battlegrounds", "Sols RNG", "Funky Friday", "Islands", "Lumber Tycoon 2", "Mining Simulator", "Ninja Legends", "Ghost Simulator",
-        "Shindo Life", "Demonfall", "Ro-Ghoul", "All Star Tower Defense", "Tower Defense Simulator", "The Mimic", "Apeirophobia", "3008", "Breaking Point", "Da Hood",
-        "Criminality", "Phantom Forces", "Zombie Attack", "Tower Battles", "Entry Point", "The Strongest Battlegrounds", "Flood Escape 2", "Catalog Avatar Creator", "Welcome to Bloxburg", "Pet Simulator X",
-        "Toilet Tower Defense", "Dandy's World", "Jujutsu Shenanigans", "Counter Blox", "Theme Park Tycoon 2", "Restaurant Tycoon 2", "Vehicle Simulator", "Driving Empire", "Greenville", "Car Dealership Tycoon",
-        "Mad City", "Prison Life", "Flee the Facility", "Rainbow Friends", "Anime Adventures", "Anime Vanguards", "Grand Piece Online", "Your Bizarre Adventure", "Slap Battles", "Combat Warriors",
-        "Livetopia", "Berry Avenue", "Epic Minigames", "Speed Run 4", "Loomian Legacy", "Creatures of Sonaria", "Dragon Adventures", "Hide and Seek Extreme", "KAT", "Dusty Trip",
-        "A Dusty Trip", "Regretevator", "Pressure", "Guts & Blackpowder", "Decaying Winter", "Pilgrammed", "Vesteria", "World Zero", "Dungeon Quest", "Treasure Quest",
-        "Bad Business", "Frontlines", "Rolling Thunder", "Energy Assault", "Aimblox", "Big Paintball", "Strucid", "Island Royale", "Apocalypse Rising 2", "State of Anarchy",
-        "Blackhawk Rescue Mission 5", "Deadline", "Zeppelin Wars", "Naval Warfare", "Airship Assault", "Centaura", "Entrenched", "Blood & Iron", "Rise of Nations", "Emergency Response Liberty County",
-        "Southwest Florida", "Pacifico 2", "Ultimate Driving", "Midnight Racing Tokyo", "Car Crushers 2", "Destruction Simulator", "Super Bomb Survival", "Survive the Disasters 2", "Horrific Housing", "Plates of Fate",
-        "Lab Experiment", "Outlaster", "Total Roblox Drama", "Eviction Notice", "Flicker", "In Plain Sight 2", "Spy", "Assassin", "Knife Ability Test", "Super Striker League"
-    },
-    ["Hal yang Bikin Nangis"] = {
+        ["Hal yang Bikin Nangis"] = {
         "Chopping Onions", "Sad Movie", "Heartbreak", "Breakup", "Loss of a Loved One", "Funeral", "Goodbye", "Moving Away", "Loneliness", "Homesickness",
         "Failure", "Failing an Exam", "Losing a Job", "Betrayal", "Getting Lied To", "Bullying", "Rejection", "Disappointment", "Regret", "Guilt",
         "Physical Pain", "Stubbing Your Toe", "Stepping on a Lego", "Paper Cut", "Toothache", "Headache", "Broken Bone", "Getting an Injection", "Bee Sting", "Spicy Food",
@@ -2740,6 +3057,8 @@ local WordBank = {
         "Depression", "Grief", "Mourning", "Trauma", "Nightmare", "Fear", "Panic", "Helplessness", "Poverty", "Hunger",
         "War", "Natural Disaster", "Injustice", "Animal Cruelty", "Abandoned Puppy", "Sad Ending", "Titanic Ending", "Mufasa's Death", "Toy Story 3 Ending", "Up Opening Scene",
         "Coco Ending", "Hachiko", "Marley & Me", "The Lion King", "Grave of the Fireflies", "Losing Money", "Broken Phone", "Car Accident", "Getting Lost", "Being Scolded"
+    
+        "Mario", "Luigi", "Princess Peach", "Bowser", "Toad", "Yoshi", "Wario", "Waluigi", "Daisy", "Rosalina", "Birdo", "Kamek", "Bowser Jr", "Koopa Troopa", "Goomba", "Boo", "Chain Chomp", "Lakitu", "Bullet Bill", "Thwomp", "Link", "Zelda", "Ganondorf", "Impa", "Midna", "Navi", "Epona", "Revali", "Daruk", "Mipha", "Urbosa", "Sidon", "Riju", "Yunobo", "Tulin", "Samus Aran", "Ridley", "Metroid", "Kraid", "Mother Brain", "Pikachu", "Charizard", "Mewtwo", "Eevee", "Gengar", "Snorlax", "Bulbasaur", "Squirtle", "Charmander", "Lucario", "Greninja", "Rayquaza", "Lugia", "Ho-Oh", "Arceus", "Dialga", "Palkia", "Giratina", "Mew", "Celebi", "Kirby", "King Dedede", "Meta Knight", "Bandana Dee", "Marx", "Magolor", "Galacta Knight", "Taranza", "Susie", "Hyness", "Donkey Kong", "Diddy Kong", "Dixie Kong", "Funky Kong", "Cranky Kong", "King K. Rool", "Lanky Kong", "Tiny Kong", "Chunky Kong", "Rambi", "Fox McCloud", "Falco Lombardi", "Wolf O'Donnell", "Slippy Toad", "Peppy Hare", "Krystal", "Pigma Dengar", "Andrew Oikonny", "Leon Powalski", "Panther Caroso", "Ness", "Lucas", "Paula", "Jeff", "Poo", "Kumatora", "Duster", "Flint", "Claus", "Giygas", "Porky Minch", "Masked Man", "Ninten", "Ana", "Loid", "Teddy", "Earthbound", "Mother 3", "Fire Emblem", "Marth"
     },
     ["Hal yang Bisa Dilakukan di HP"] = {
         "Calling", "Texting", "Chatting", "Video Calling", "Taking Photos", "Recording Videos", "Scrolling Social Media", "Watching YouTube", "Watching TikTok", "Watching Movies",
@@ -2750,6 +3069,8 @@ local WordBank = {
         "Meditating", "Playing Chess", "Solving Puzzles", "Recording Voice Memos", "Shazaming Songs", "Setting a Timer", "Using a Stopwatch", "Checking the Time", "Customizing Wallpapers", "Downloading Apps",
         "Updating Software", "Backing Up Photos", "Sharing Files", "AirDropping", "Hotspotting", "Connecting to Bluetooth", "Controlling Smart Home Devices", "Casting to TV", "Booking Flights", "Booking Hotels",
         "Checking Bus Schedules", "Ordering Groceries", "Tracking Packages", "Reading Reviews", "Writing Reviews", "Posting Stories", "Going Live", "Streaming", "Vlogging", "Podcasting"
+    
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut", "Canva", "Roblox", "Twitch", "Reddit", "Twitter", "X", "Waze", "Lazada", "Traveloka", "OVO", "GoPay", "Dana", "Microsoft Teams", "Notion", "Trello", "Slack", "Figma", "Photoshop", "Lightroom", "Shazam", "SoundCloud", "Threads", "Signal", "Viber", "Line", "KakaoTalk", "WeChat", "Skype", "FaceTime", "Vimeo", "Bilibili", "Crunchyroll", "Disney+", "Apple TV", "Prime Video", "Tumblr", "Apple Music", "Audible", "Kindle", "Kahoot", "Google Classroom", "Google Docs", "Google Sheets", "Google Drive", "Uber", "Amazon", "PayPal", "Safari", "Firefox", "Microsoft Edge", "Opera", "Microsoft Word", "Microsoft Excel", "PowerPoint", "Blogger", "Wattpad"
     },
     ["Hal yang Lucu"] = {
         "Joke", "Meme", "Comedy", "Stand-Up Comedy", "Sitcom", "Parody", "Satire", "Pun", "Dad Joke", "Knock-Knock Joke",
@@ -2761,25 +3082,49 @@ local WordBank = {
         "Squirrel Falling", "Panda Rolling", "Penguin Waddling", "Monkey Stealing", "Parrot Talking", "Goat Screaming", "Mr. Bean", "Tom and Jerry", "SpongeBob SquarePants", "Minions",
         "The Simpsons", "The Office", "Friends", "Brooklyn Nine-Nine", "Looney Tunes", "Charlie Chaplin", "Jim Carrey", "Kevin Hart", "Dave Chappelle", "Rowan Atkinson",
         "Funny Face Filter", "Face Swap", "Stickers", "GIFs", "Emojis", "Satirical News", "Comedy Movie", "Comedy Club", "Improv Show", "Sketch Comedy"
+    
+        "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut", "Canva", "Roblox", "Twitch", "Reddit", "Twitter", "X", "Waze", "Lazada", "Traveloka", "OVO", "GoPay", "Dana", "Microsoft Teams", "Notion", "Trello", "Slack", "Figma", "Photoshop", "Lightroom", "Shazam", "SoundCloud", "Threads", "Signal", "Viber", "Line", "KakaoTalk", "WeChat", "Skype", "FaceTime", "Vimeo", "Bilibili", "Crunchyroll", "Disney+", "Apple TV", "Prime Video", "Tumblr", "Apple Music", "Audible", "Kindle", "Kahoot", "Google Classroom", "Google Docs", "Google Sheets", "Google Drive", "Uber", "Amazon", "PayPal", "Safari", "Firefox", "Microsoft Edge", "Opera", "Microsoft Word", "Microsoft Excel", "PowerPoint", "Blogger", "Wattpad", "Webtoon", "Brave", "DuckDuckGo", "Tor Browser", "Outlook", "Yahoo Mail", "ProtonMail", "Dropbox", "OneDrive", "iCloud", "Box", "Mega", "Evernote", "OneNote", "Todoist", "Asana", "Monday", "Jira", "ClickUp", "Airtable", "Miro", "Illustrator", "Premiere Pro", "After Effects", "InDesign", "Audacity", "OBS Studio", "Streamlabs", "VLC", "WinRAR"
     },
 
-    ["Hewan yang Lebih Besar dari Kamu"] = {"Gajah", "Jerapah", "Badak", "Hipopotamus", "Gorila", "Paus", "Hiu Paus", "Buaya", "Anaconda", "Unta", "Bison", "Rusa Besar", "Beruang Grizzly", "Beruang Kutub", "Singa", "Harimau", "Kuda Nil", "Walrus", "Gajah Laut", "Manta Ray", "Pari", "Hiu Putih Besar", "Paus Biru", "Paus Sperma", "Lumba-lumba Hidung Botol", "Kuda", "Sapi", "Kerbau", "Rusa Kutub", "Beruang Hitam", "Jaguar", "Macan Tutul", "Cheetah", "Zebra", "Wildebeest", "Yak", "Lembu Jantan", "Babi Hutan", "Tapir", "Babirusa", "Okapi", "Naga Komodo", "Penyu Raksasa", "Albatros", "Elang Botak", "Merak", "Bangau", "Flamingo", "Pelikan"},
-    ["Hewan Belang atau Bertotol"] = {"Zebra", "Harimau", "Cheetah", "Macan Tutul", "Jaguar", "Sapi Holstein", "Jerapah", "Kuda Laut Bintik", "Ular Bintik", "Katak Beracun", "Kupu-Kupu Belang", "Ladybug", "Bintang Laut", "Gurita Bintik Biru", "Salamander Belang", "Rubah Bintik", "Anjing Belang", "Kucing Belang", "Harimau Siberia", "Harimau Bengal", "Capung Belang", "Kumbang Totol", "Laba-Laba Bintik", "Ikan Badut", "Ikan Zebra", "Ikan Belang", "Ular Coral", "Biawak Belang", "Kuda Belang", "Rusa Bintik", "Tupai Belang", "Panda Raksasa", "Skunk", "Tapir", "Badger", "Kucing Ocelot", "Serval", "Cheetah Raja", "Harimau Putih", "Kucing Macan Tutul"},
-    ["Alasan Datang Terlambat"] = {"Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang"},
-    ["Makanan Kaleng"] = {"Sarden", "Tuna Kaleng", "Kornet Sapi", "Kacang Merah", "Jagung Manis", "Tomat Kaleng", "Sup Kaleng", "Ayam Kaleng", "Udang Kaleng", "Kepiting Kaleng", "Tiram Kaleng", "Salmon Kaleng", "Makarel", "Buncis Kaleng", "Kacang Polong", "Jamur Kaleng", "Buah Persik Kaleng", "Nanas Kaleng", "Leci Kaleng", "Mangga Kaleng", "Susu Kaleng", "Susu Kental Manis", "Santan Kaleng", "Kari Kaleng", "Chili Kaleng", "Baked Beans", "Pasta Tomat", "Saus Tomat Kaleng", "Bayam Kaleng", "Asparagus Kaleng", "Artichoke Kaleng", "Rebung Kaleng", "Hati Ayam Kaleng", "Daging Olahan Kaleng", "Lentil Kaleng", "Chickpea Kaleng", "Cumi Kaleng", "Belut Kaleng", "Anchovy Kaleng", "Foie Gras Kaleng"},
-    ["Makanan yang Bisa Digoreng"] = {"Ayam Goreng", "Tempe Goreng", "Tahu Goreng", "Pisang Goreng", "Ubi Goreng", "Singkong Goreng", "Kentang Goreng", "Telur Goreng", "Ikan Goreng", "Udang Goreng", "Bakwan", "Risoles", "Lumpia", "Martabak", "Donat", "Churros", "Mozzarella Sticks", "Onion Ring", "Calamari", "Spring Roll", "Samosa", "Falafel", "Corn Dog", "Fish and Chips", "Schnitzel", "Katsu", "Gyoza Goreng", "Wonton Goreng", "Kroket", "Pastel", "Cireng", "Cilor", "Batagor", "Siomay Goreng", "Nugget", "Sosis Goreng", "Perkedel", "Tahu Isi", "Bakpao Goreng", "Onde-Onde"},
-    ["Bahasa Gaul dan Singkatan Internet"] = {"LOL", "OMG", "BRB", "AFK", "GG", "WTF", "IDK", "IMO", "IMHO", "FYI", "TBH", "LMAO", "ROFL", "SMH", "NGL", "IRL", "DM", "PM", "TBT", "FOMO", "YOLO", "GOAT", "Slay", "Vibe", "Lowkey", "Highkey", "No Cap", "Cap", "Bet", "Sus", "Simp", "Karen", "Boomer", "Flex", "Clout", "Mood", "Salty", "Stan", "Ship", "OTP", "Cringe", "Based", "Ratio", "W", "L", "Hit Different", "Bussin", "Fire", "Lit", "Woke", "Ghost", "Situationship", "Rizz", "NPC", "Main Character", "Red Flag", "Green Flag", "Touch Grass", "Skill Issue"},
-    ["Makanan Asin"] = {"Keripik", "Popcorn Asin", "Pretzel", "Kacang Asin", "Kerupuk", "Olive", "Acar", "Ikan Asin", "Telur Asin", "Tempe Goreng Asin", "Anchovy", "Keju Asin", "Mie Instan", "Sosis", "Bacon", "Ham", "Salami", "Pepperoni", "Beef Jerky", "Dendeng", "Pindang", "Ikan Teri", "Udang Kering", "Ebi", "Terasi", "Petis", "Kecap Asin", "Saus Tiram", "Kripik Singkong Asin", "Kripik Tempe Asin", "Rempeyek", "Emping", "Crackers", "Saltine", "Ritz Crackers", "Peanut Butter Asin", "Miso", "Kimchi", "Sauerkraut", "Capers"},
-    ["Saus dan Bumbu Pelengkap"] = {"Saus Tomat", "Mayones", "Mustard", "Saus Cabai", "Kecap Manis", "Kecap Asin", "Sambal", "Saus BBQ", "Ranch", "Thousand Island", "Caesar", "Vinaigrette", "Saus Teriyaki", "Saus Tiram", "Saus Ikan", "Saus Hoisin", "Sriracha", "Tabasco", "Wasabi", "Soy Sauce", "Worcestershire", "Hollandaise", "Bechamel", "Pesto", "Hummus", "Guacamole", "Salsa", "Tzatziki", "Aioli", "Tartar Sauce", "Cocktail Sauce", "Saus Asam Manis", "Saus Padang", "Bumbu Kacang", "Saus Rendang", "Saus Gulai", "Saus Kari", "Buffalo Sauce", "Honey Mustard", "Blue Cheese"},
-    ["Hal di Taman Hiburan"] = {"Roller Coaster", "Ferris Wheel", "Merry-Go-Round", "Bumper Car", "Wahana Air", "Rumah Hantu", "Terowongan Cinta", "Drop Tower", "Viking", "Kora-Kora", "Flying Fox", "Trampolin", "Balon Udara", "Kereta Mini", "Peta Taman", "Antrian Panjang", "Tiket Masuk", "Penjual Balon", "Cotton Candy", "Popcorn", "Hot Dog", "Suvenir", "Foto Booth", "Karakter Maskot", "Pertunjukan Air Mancur", "Atraksi Sirkus", "Parade", "Kembang Api", "Lampu Warna-Warni", "Musik Keras", "Anak Kecil Menangis", "Grup Keluarga", "Topi Lucu", "Kaca Mata Hitam", "Sepatu Nyaman", "Loker Penitipan", "Peta Lokasi", "Toilet Umum", "Tempat Makan", "Toko Suvenir"},
-    ["Hal di Pesta Pernikahan"] = {"Gaun Pengantin", "Jas Pengantin", "Cincin Kawin", "Buket Bunga", "Kue Pengantin", "Dekorasi Bunga", "Undangan", "Meja Resepsi", "Kursi Tamu", "DJ atau Band", "Foto Booth", "Fotografer", "Videografer", "Bridesmaid", "Groomsmen", "Orang Tua Pengantin", "Lampu Fairy", "Balon", "Pita", "Meja Makanan", "Catering", "MC", "Pemberkatan", "Akad Nikah", "Mas Kawin", "Seserahan", "Hiasan Meja", "Tamu Undangan", "Amplop", "Souvenir Tamu", "Angpao", "Musik Romantis", "Tari Pembuka", "Pidato", "Toast", "Lempar Buket", "Mobil Pengantin", "Dansa", "Lampu Sorot", "Pesta Bujang"},
-    ["Hal yang Lucu dan Bikin Ketawa"] = {"Meme", "Stand-Up Comedy", "Kartun Lucu", "Video Kucing", "Fail Compilation", "Prank", "Dad Joke", "Pun", "Parodi", "Tiktoker Lucu", "Reels Lucu", "Orang Terpeleset", "Bayi Tertawa", "Hewan Bertingkah Lucu", "Sulap Gagal", "Autocorrect Error", "Typo Lucu", "Ekspresi Wajah Lucu", "Kostum Konyol", "Tarian Konyol", "Suara Aneh", "Lagu Parodi", "Film Komedi", "Serial Komedi", "Rowan Atkinson", "Charlie Chaplin", "Kevin Hart", "Mr. Bean", "Monty Python", "SpongeBob", "Tom and Jerry", "Momen Canggung", "Orang Tersandung", "Ketawa Menular", "Joke Receh", "Bapak Bapak Jokes", "Teman yang Konyol", "Situasi Absurd", "Reaksi Lebay", "Ekspresi Kaget"},
-    ["Hal yang Menjijikkan"] = {"Sampah", "Kotoran", "Muntah", "Ingus", "Lendir", "Lumpur", "Cairan Busuk", "Bau Kaki", "Bau Ketiak", "Telur Busuk", "Daging Busuk", "Susu Basi", "Jamur pada Makanan", "Kecoa", "Lalat", "Belatung", "Cacing", "Lintah", "Laba-Laba Besar", "Lipan", "Kutu", "Tungau", "Kotoran Hewan", "Bau Selokan", "Air Kotor", "Toilet Kotor", "Comberan", "Bangkai", "Nanah", "Darah Beku", "Kotoran Hidung", "Kotoran Telinga", "Kulit Mengelupas", "Luka Bernanah", "Siput Lendir", "Katak Berbisa", "Ular Berbisa", "Sampah Organik", "Minyak Jelantah", "Limbah Pabrik"},
-    ["Hal yang Menggigit atau Menyengat"] = {"Nyamuk", "Lebah", "Tawon", "Semut Api", "Laba-Laba", "Kalajengking", "Kelabang", "Lipan", "Kutu", "Tungau", "Kutu Busuk", "Kutu Rambut", "Kepiting", "Udang", "Lobster", "Ular", "Buaya", "Piranha", "Belut Listrik", "Ubur-Ubur", "Bulu Babi", "Lionfish", "Hiu", "Anjing", "Kucing", "Harimau", "Singa", "Serigala", "Rubah", "Monyet", "Hamster", "Kelinci", "Tupai", "Semut Hitam", "Kumbang Tanduk", "Capung", "Belalang", "Jangkrik", "Kecoa", "Rayap"},
-    ["Hal yang Bisa Dipanggang"] = {"Roti", "Pizza", "Kue", "Cookies", "Brownies", "Muffin", "Croissant", "Bagel", "Pretzel", "Lasagna", "Macaroni Cheese", "Chicken Pie", "Apple Pie", "Cheesecake", "Banana Bread", "Carrot Cake", "Cinnamon Roll", "Puff Pastry", "Quiche", "Frittata", "Roast Chicken", "Daging Panggang", "Salmon Panggang", "Kentang Panggang", "Ubi Panggang", "Jagung Panggang", "Paprika Panggang", "Zucchini Panggang", "Terong Panggang", "Jamur Panggang", "Bawang Panggang", "Tiramisu Panggang", "Soufflé", "Pavlova", "Tart", "Galette", "Focaccia", "Calzone", "Stromboli", "Empanada"},
-    ["Karakter Video Game"] = {"Mario", "Luigi", "Link", "Zelda", "Samus", "Pikachu", "Master Chief", "Kratos", "Nathan Drake", "Lara Croft", "Sonic", "Tails", "Knuckles", "Cloud Strife", "Sephiroth", "Tifa Lockhart", "Aerith", "Solid Snake", "Geralt", "Ezio", "Altair", "Joel", "Ellie", "Aloy", "Jin Sakai", "Arthur Morgan", "CJ", "Trevor", "Michael", "Franklin", "Niko Bellic", "Agent 47", "Doom Slayer", "V", "2B", "9S", "Bayonetta", "Dante", "Nero", "Vergil", "Sub-Zero", "Scorpion", "Liu Kang", "Raiden", "Ryu", "Ken", "Chun-Li", "Mega Man", "Pac-Man", "Kirby"},
-    ["Video Game"] = {"Minecraft", "Roblox", "Fortnite", "PUBG", "Free Fire", "Mobile Legends", "Valorant", "Among Us", "Genshin Impact", "Honkai Star Rail", "GTA V", "Red Dead Redemption 2", "God of War", "The Last of Us", "Elden Ring", "Cyberpunk 2077", "The Witcher 3", "Apex Legends", "Overwatch 2", "Counter-Strike 2", "Clash Royale", "Clash of Clans", "Call of Duty", "EA FC", "Super Mario Bros", "Zelda", "Pokemon", "Stardew Valley", "Terraria", "Hollow Knight", "Celeste", "Undertale", "Cuphead", "Hades", "Dead Cells", "Sekiro", "Dark Souls", "Resident Evil", "Devil May Cry", "Street Fighter", "Mortal Kombat", "Tekken", "FIFA", "NBA 2K", "Dota 2", "League of Legends", "Rocket League", "Fall Guys", "Animal Crossing", "Persona 5"},
-    ["Hal tentang Musim Dingin"] = {"Salju", "Mantel Tebal", "Syal", "Sarung Tangan", "Topi Kupluk", "Sepatu Bot Salju", "Ski", "Snowboard", "Seluncuran Salju", "Perosotan Es", "Boneka Salju", "Perang Bola Salju", "Perapian", "Cokelat Panas", "Sup Hangat", "Jaket Tebal", "Selimut", "Kaus Kaki Tebal", "Embun Beku", "Es Batu di Jalan", "Pohon Natal", "Lampu Natal", "Kado Natal", "Rusa Kutub", "Santa Claus", "Salju Turun", "Kabut Dingin", "Hari Pendek", "Malam Panjang", "Bintang Salju", "Kartu Tahun Baru", "Kembang Api Malam Tahun Baru", "Sup Jagung", "Wedang Jahe", "Kolak", "Jaket Bulu", "Heater", "Selimut Elektrik", "Tahun Baru", "Liburan Sekolah"},
+    ["Hewan yang Lebih Besar dari Kamu"] = {"Gajah", "Jerapah", "Badak", "Hipopotamus", "Gorila", "Paus", "Hiu Paus", "Buaya", "Anaconda", "Unta", "Bison", "Rusa Besar", "Beruang Grizzly", "Beruang Kutub", "Singa", "Harimau", "Kuda Nil", "Walrus", "Gajah Laut", "Manta Ray", "Pari", "Hiu Putih Besar", "Paus Biru", "Paus Sperma", "Lumba-lumba Hidung Botol", "Kuda", "Sapi", "Kerbau", "Rusa Kutub", "Beruang Hitam", "Jaguar", "Macan Tutul", "Cheetah", "Zebra", "Wildebeest", "Yak", "Lembu Jantan", "Babi Hutan", "Tapir", "Babirusa", "Okapi", "Naga Komodo", "Penyu Raksasa", "Albatros", "Elang Botak", "Merak", "Bangau", "Flamingo", "Pelikan"
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human", "Elephant", "Giraffe", "Lion", "Tiger", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Rhinoceros", "Hippopotamus", "Crocodile", "Tortoise", "Sea Turtle", "Lizard", "Komodo Dragon", "Frog", "Bird", "Eagle", "Pigeon", "Stork", "Mosquito", "Fly", "Bee", "Butterfly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair", "Recliner", "Rocking Chair", "Folding Chair", "High Chair", "Wheelchair", "Nightstand", "Coffee Table", "End Table", "Dresser", "Desk", "Easel", "Music Stand", "Microphone Stand", "Camera Tripod", "Telescope Tripod", "Step Ladder", "Sawhorse", "Workbench", "Grill", "Barbecue", "Bathtub", "Piano", "Grand Piano", "Wolf", "Fox", "Coyote", "Hyena", "Leopard", "Panther", "Cougar", "Lynx", "Bobcat", "Panda", "Red Panda", "Koala", "Wombat", "Wolverine", "Badger", "Otter", "Beaver", "Raccoon", "Skunk", "Squirrel", "Chipmunk", "Hamster", "Guinea Pig", "Rat", "Ferret", "Hedgehog", "Porcupine", "Armadillo", "Pangolin", "Anteater", "Sloth", "Chimpanzee", "Orangutan", "Baboon", "Lemur", "Camel", "Llama", "Alpaca", "Donkey", "Mule", "Buffalo", "Bull", "Moose", "Elk", "Reindeer", "Antelope", "Gazelle", "Alligator", "Iguana", "Chameleon", "Gecko", "Toad", "Salamander", "Newt", "Axolotl"
+    },
+    ["Hewan Belang atau Bertotol"] = {"Zebra", "Harimau", "Cheetah", "Macan Tutul", "Jaguar", "Sapi Holstein", "Jerapah", "Kuda Laut Bintik", "Ular Bintik", "Katak Beracun", "Kupu-Kupu Belang", "Ladybug", "Bintang Laut", "Gurita Bintik Biru", "Salamander Belang", "Rubah Bintik", "Anjing Belang", "Kucing Belang", "Harimau Siberia", "Harimau Bengal", "Capung Belang", "Kumbang Totol", "Laba-Laba Bintik", "Ikan Badut", "Ikan Zebra", "Ikan Belang", "Ular Coral", "Biawak Belang", "Kuda Belang", "Rusa Bintik", "Tupai Belang", "Panda Raksasa", "Skunk", "Tapir", "Badger", "Kucing Ocelot", "Serval", "Cheetah Raja", "Harimau Putih", "Kucing Macan Tutul"
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Lobster", "Starfish", "Octopus", "Squid", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human", "Elephant", "Giraffe", "Lion", "Tiger", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Rhinoceros", "Hippopotamus", "Crocodile", "Tortoise", "Sea Turtle", "Lizard", "Komodo Dragon", "Frog", "Bird", "Eagle", "Pigeon", "Flamingo", "Stork", "Mosquito", "Fly", "Bee", "Butterfly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair", "Recliner", "Rocking Chair", "Folding Chair", "High Chair", "Wheelchair", "Nightstand", "Coffee Table", "End Table", "Dresser", "Desk", "Easel", "Music Stand", "Microphone Stand", "Camera Tripod", "Telescope Tripod", "Step Ladder", "Sawhorse", "Workbench", "Grill", "Barbecue", "Bathtub", "Piano", "Grand Piano", "Wolf", "Fox", "Coyote", "Hyena", "Leopard", "Panther", "Cougar", "Lynx", "Bobcat", "Panda", "Red Panda", "Koala", "Wombat", "Wolverine", "Otter", "Beaver", "Raccoon", "Squirrel", "Chipmunk", "Hamster", "Guinea Pig", "Rat", "Ferret", "Hedgehog", "Porcupine", "Armadillo", "Pangolin", "Anteater", "Sloth", "Chimpanzee", "Orangutan", "Baboon", "Lemur", "Camel", "Llama", "Alpaca", "Donkey", "Mule", "Buffalo", "Bison", "Bull", "Moose", "Elk", "Reindeer", "Antelope", "Gazelle", "Alligator", "Iguana", "Chameleon", "Gecko", "Toad", "Salamander", "Newt", "Axolotl", "Owl", "Hawk", "Parrot", "Peacock", "Swan", "Pelican", "Seagull", "Crow", "Sparrow", "Woodpecker"
+    },
+    ["Alasan Datang Terlambat"] = {"Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang"
+        "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Swimming", "Diving", "Floating", "Flying", "Gliding", "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Skiing", "Snowboarding", "Surfing", "Rolling", "Tumbling", "Spinning", "Twirling", "Dancing", "Marching", "Stomping", "Tiptoeing", "Sneaking", "Stalking", "Strutting", "Swaggering", "Strolling", "Sauntering", "Wandering", "Hiking", "Trekking", "Pacing", "Limping", "Hobbling", "Staggering", "Stumbling", "Tripping", "Falling", "Dropping", "Sinking", "Rising", "Ascending", "Descending", "Swinging", "Swaying", "Rocking", "Bouncing", "Springing", "Vaulting", "Hurdling", "Cartwheeling", "Somersaulting", "Flipping", "Backflipping", "Frontflipping", "Handstanding", "Galloping", "Trotting", "Cantering", "Prowling", "Pouncing", "Lunging", "Charging", "Dashing", "Rushing", "Hurrying", "Speeding", "Zooming", "Darting", "Bolting", "Fleeing", "Escaping", "Chasing", "Pursuing", "Following", "Leading", "Guiding", "Steering", "Driving", "Riding", "Cycling", "Pedaling", "Rowing", "Paddling", "Sailing", "Drifting", "Cruising", "Coasting", "Freefalling", "Parachuting", "Rappelling", "Zip-Lining", "Bungee Jumping", "Paragliding", "Hang Gliding", "Teleporting", "Levitating", "Moonwalking", "Shuffling", "Waddling", "Scuttling", "Scurrying", "Scampering", "Writhing", "Wiggling", "Squirming", "Inchworming", "Burrowing", "Digging", "Gaun Pengantin", "Jas Pengantin", "Cincin Kawin", "Buket Bunga", "Kue Pengantin", "Dekorasi Bunga", "Undangan", "Meja Resepsi", "Kursi Tamu", "DJ atau Band", "Foto Booth", "Fotografer", "Videografer", "Bridesmaid", "Groomsmen", "Orang Tua Pengantin", "Lampu Fairy", "Balon", "Pita", "Meja Makanan", "Catering", "MC", "Pemberkatan", "Akad Nikah", "Mas Kawin", "Seserahan", "Hiasan Meja", "Tamu Undangan", "Amplop", "Souvenir Tamu", "Angpao", "Musik Romantis", "Tari Pembuka", "Pidato", "Toast", "Lempar Buket", "Mobil Pengantin", "Dansa", "Lampu Sorot", "Pesta Bujang", "Calling"
+    },
+    ["Makanan Kaleng"] = {"Sarden", "Tuna Kaleng", "Kornet Sapi", "Kacang Merah", "Jagung Manis", "Tomat Kaleng", "Sup Kaleng", "Ayam Kaleng", "Udang Kaleng", "Kepiting Kaleng", "Tiram Kaleng", "Salmon Kaleng", "Makarel", "Buncis Kaleng", "Kacang Polong", "Jamur Kaleng", "Buah Persik Kaleng", "Nanas Kaleng", "Leci Kaleng", "Mangga Kaleng", "Susu Kaleng", "Susu Kental Manis", "Santan Kaleng", "Kari Kaleng", "Chili Kaleng", "Baked Beans", "Pasta Tomat", "Saus Tomat Kaleng", "Bayam Kaleng", "Asparagus Kaleng", "Artichoke Kaleng", "Rebung Kaleng", "Hati Ayam Kaleng", "Daging Olahan Kaleng", "Lentil Kaleng", "Chickpea Kaleng", "Cumi Kaleng", "Belut Kaleng", "Anchovy Kaleng", "Foie Gras Kaleng"
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Grapefruit", "Tangerine", "Mandarin", "Clementine", "Nectarine", "Fig", "Cranberry", "Gooseberry", "Currant", "Boysenberry", "Mulberry", "Elderberry", "Acai Berry", "Goji Berry", "Cantaloupe", "Honeydew", "Honeycrisp Apple", "Granny Smith Apple", "Plantain", "Kumquat", "Yuzu", "Pomelo", "Blood Orange", "Key Lime", "Quince", "Loquat", "Medlar", "Feijoa", "Tamarind", "Amla", "Salak", "Duku", "Langsat", "Kale", "Arugula", "Bok Choy", "Napa Cabbage", "Brussels Sprouts", "Artichoke", "Leek", "Onion", "Red Onion", "White Onion", "Sweet Onion", "Chives", "Fennel", "Turnip", "Parsnip", "Rutabaga", "Yam", "Acorn Squash", "Spaghetti Squash", "Yellow Squash", "Jalapeno", "Habanero", "Cayenne Pepper", "Serrano Pepper", "Poblano Pepper", "Ghost Pepper", "Carolina Reaper", "Snap Pea", "Snow Pea", "Lima Bean", "Rhubarb", "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts", "Fritters", "Fried Banana"
+    },
+    ["Makanan yang Bisa Digoreng"] = {"Ayam Goreng", "Tempe Goreng", "Tahu Goreng", "Pisang Goreng", "Ubi Goreng", "Singkong Goreng", "Kentang Goreng", "Telur Goreng", "Ikan Goreng", "Udang Goreng", "Bakwan", "Risoles", "Lumpia", "Martabak", "Donat", "Churros", "Mozzarella Sticks", "Onion Ring", "Calamari", "Spring Roll", "Samosa", "Falafel", "Corn Dog", "Fish and Chips", "Schnitzel", "Katsu", "Gyoza Goreng", "Wonton Goreng", "Kroket", "Pastel", "Cireng", "Cilor", "Batagor", "Siomay Goreng", "Nugget", "Sosis Goreng", "Perkedel", "Tahu Isi", "Bakpao Goreng", "Onde-Onde"
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Grapefruit", "Tangerine", "Mandarin", "Clementine", "Nectarine", "Fig", "Cranberry", "Gooseberry", "Currant", "Boysenberry", "Mulberry", "Elderberry", "Acai Berry", "Goji Berry", "Cantaloupe", "Honeydew", "Honeycrisp Apple", "Granny Smith Apple", "Plantain", "Kumquat", "Yuzu", "Pomelo", "Blood Orange", "Key Lime", "Quince", "Loquat", "Medlar", "Feijoa", "Tamarind", "Amla", "Salak", "Duku", "Langsat", "Kale", "Arugula", "Bok Choy", "Napa Cabbage", "Brussels Sprouts", "Artichoke", "Leek", "Onion", "Red Onion", "White Onion", "Sweet Onion", "Chives", "Fennel", "Turnip", "Parsnip", "Rutabaga", "Yam", "Acorn Squash", "Spaghetti Squash", "Yellow Squash", "Jalapeno", "Habanero", "Cayenne Pepper", "Serrano Pepper", "Poblano Pepper", "Ghost Pepper", "Carolina Reaper", "Snap Pea", "Snow Pea", "Lima Bean", "Rhubarb", "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts", "Fritters", "Fried Banana"
+    },
+    ["Bahasa Gaul dan Singkatan Internet"] = {"LOL", "OMG", "BRB", "AFK", "GG", "WTF", "IDK", "IMO", "IMHO", "FYI", "TBH", "LMAO", "ROFL", "SMH", "NGL", "IRL", "DM", "PM", "TBT", "FOMO", "YOLO", "GOAT", "Slay", "Vibe", "Lowkey", "Highkey", "No Cap", "Cap", "Bet", "Sus", "Simp", "Karen", "Boomer", "Flex", "Clout", "Mood", "Salty", "Stan", "Ship", "OTP", "Cringe", "Based", "Ratio", "W", "L", "Hit Different", "Bussin", "Fire", "Lit", "Woke", "Ghost", "Situationship", "Rizz", "NPC", "Main Character", "Red Flag", "Green Flag", "Touch Grass", "Skill Issue"
+        "Head", "Hair", "Forehead", "Eyebrow", "Eye", "Nose", "Ear", "Cheek", "Lip", "Mouth", "Tooth", "Tongue", "Chin", "Neck", "Shoulder", "Chest", "Stomach", "Waist", "Hip", "Back", "Arm", "Elbow", "Wrist", "Hand", "Palm", "Finger", "Nail", "Thigh", "Knee", "Calf", "Ankle", "Foot", "Sole", "Toe", "Heel", "Eyelash", "Nose Hair", "Adam's Apple", "Rib", "Spine", "Buttocks", "Armpit", "Pulse", "Blood Vessel", "Skin", "Muscle", "Bone", "Joint", "Skull", "Brain", "Bone Marrow", "Nerve", "Heart", "Lung", "Liver", "Gallbladder", "Pancreas", "Spleen", "Kidney", "Bladder", "Large Intestine", "Small Intestine", "Appendix", "Esophagus", "Thyroid", "Tonsil", "Throat", "Tendon", "Ligament", "Eyelid", "Eyeball", "Jaw", "Gums", "Palate", "Collarbone", "Shin", "Thumb", "Index Finger", "Middle Finger", "Ring Finger", "Pinky Finger", "Knuckle", "Upper Arm", "Forearm", "Bicep", "Tricep", "Femur", "Kneecap", "Blood", "Scalp", "Temple", "Nostril", "Earlobe", "Eardrum", "Pupil", "Iris", "Cornea", "Retina", "Optic Nerve", "Tear Duct", "Molar", "Canine", "Incisor", "Wisdom Tooth", "Enamel", "Uvula", "Salivary Gland", "Vocal Cords", "Trachea", "Bronchi", "Alveoli", "Diaphragm", "Aorta", "Artery", "Vein", "Capillary", "Red Blood Cell", "White Blood Cell", "Platelet", "Plasma", "Lymph Node", "Adrenal Gland", "Pituitary Gland", "Hypothalamus", "Cerebellum", "Brainstem", "Spinal Cord", "Vertebra", "Pelvis", "Tailbone", "Humerus", "Radius", "Ulna", "Tibia", "Fibula", "Patella", "Tarsal", "Metatarsal", "Carpal", "Metacarpal", "Phalanges"
+    },
+        ["Saus dan Bumbu Pelengkap"] = {"Saus Tomat", "Mayones", "Mustard", "Saus Cabai", "Kecap Manis", "Kecap Asin", "Sambal", "Saus BBQ", "Ranch", "Thousand Island", "Caesar", "Vinaigrette", "Saus Teriyaki", "Saus Tiram", "Saus Ikan", "Saus Hoisin", "Sriracha", "Tabasco", "Wasabi", "Soy Sauce", "Worcestershire", "Hollandaise", "Bechamel", "Pesto", "Hummus", "Guacamole", "Salsa", "Tzatziki", "Aioli", "Tartar Sauce", "Cocktail Sauce", "Saus Asam Manis", "Saus Padang", "Bumbu Kacang", "Saus Rendang", "Saus Gulai", "Saus Kari", "Buffalo Sauce", "Honey Mustard", "Blue Cheese"
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Grapefruit", "Tangerine", "Mandarin", "Clementine", "Nectarine", "Fig", "Cranberry", "Gooseberry", "Currant", "Boysenberry", "Mulberry", "Elderberry", "Acai Berry", "Goji Berry", "Cantaloupe", "Honeydew", "Honeycrisp Apple", "Granny Smith Apple", "Plantain", "Kumquat", "Yuzu", "Pomelo", "Blood Orange", "Key Lime", "Quince", "Loquat", "Medlar", "Feijoa", "Tamarind", "Amla", "Salak", "Duku", "Langsat", "Kale", "Arugula", "Bok Choy", "Napa Cabbage", "Brussels Sprouts", "Artichoke", "Leek", "Onion", "Red Onion", "White Onion", "Sweet Onion", "Chives", "Fennel", "Turnip", "Parsnip", "Rutabaga", "Yam", "Acorn Squash", "Spaghetti Squash", "Yellow Squash", "Jalapeno", "Habanero", "Cayenne Pepper", "Serrano Pepper", "Poblano Pepper", "Ghost Pepper", "Carolina Reaper", "Snap Pea", "Snow Pea", "Lima Bean", "Rhubarb", "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts", "Fritters", "Fried Banana"
+    },
+    ["Hal di Taman Hiburan"] = {"Roller Coaster", "Ferris Wheel", "Merry-Go-Round", "Bumper Car", "Wahana Air", "Rumah Hantu", "Terowongan Cinta", "Drop Tower", "Viking", "Kora-Kora", "Flying Fox", "Trampolin", "Balon Udara", "Kereta Mini", "Peta Taman", "Antrian Panjang", "Tiket Masuk", "Penjual Balon", "Cotton Candy", "Popcorn", "Hot Dog", "Suvenir", "Foto Booth", "Karakter Maskot", "Pertunjukan Air Mancur", "Atraksi Sirkus", "Parade", "Kembang Api", "Lampu Warna-Warni", "Musik Keras", "Anak Kecil Menangis", "Grup Keluarga", "Topi Lucu", "Kaca Mata Hitam", "Sepatu Nyaman", "Loker Penitipan", "Peta Lokasi", "Toilet Umum", "Tempat Makan", "Toko Suvenir"
+        "Polar Bear", "Penguin", "Emperor Penguin", "King Penguin", "Adelie Penguin", "Arctic Fox", "Arctic Hare", "Arctic Wolf", "Snowy Owl", "Walrus", "Seal", "Harp Seal", "Weddell Seal", "Leopard Seal", "Elephant Seal", "Ringed Seal", "Bearded Seal", "Sea Lion", "Narwhal", "Beluga Whale", "Bowhead Whale", "Orca", "Killer Whale", "Humpback Whale", "Blue Whale", "Reindeer", "Caribou", "Moose", "Musk Ox", "Snow Leopard", "Siberian Tiger", "Siberian Husky", "Alaskan Malamute", "Samoyed", "St. Bernard", "Yak", "Mountain Goat", "Bighorn Sheep", "Dall Sheep", "Ibex", "Chamois", "Pika", "Marmot", "Alpine Marmot", "Lemming", "Vole", "Stoat", "Ermine", "Wolverine", "Lynx", "Canada Lynx", "Eurasian Lynx", "Grizzly Bear", "Kodiak Bear", "Brown Bear", "Bald Eagle", "Gyrfalcon", "Ptarmigan", "Willow Ptarmigan", "Rock Ptarmigan", "Puffin", "Atlantic Puffin", "Albatross", "Wandering Albatross", "Petrel", "Snow Petrel", "Skua", "Tern", "Arctic Tern", "Guillemot", "Auk", "Cormorant", "King Crab", "Red King Crab", "Snow Crab", "Greenland Shark", "Arctic Char", "Cod", "Atlantic Cod", "Halibut", "Icefish", "Antarctic Krill", "Sea Otter", "Beaver", "Mink", "Otter", "River Otter", "Porcupine", "Snowshoe Hare", "Red Fox", "Gray Wolf", "Elk", "Bison", "Wood Bison", "Chinchilla", "Andean Condor", "Llama", "Alpaca", "Vicuna", "Guanaco", "Snow Monkey", "Japanese Macaque", "Red-Crowned Crane", "Steller's Sea Eagle", "Woolly Mammoth", "Woolly Rhinoceros", "Tardigrade", "Ice Worm", "Springtail", "Bumblebee", "Forest", "Mountain", "Beach", "River", "Lake", "Desert", "Valley", "Cave", "Island", "Swamp", "Hill", "Sea", "Ocean", "Cliff", "Canyon", "Estuary", "Bay", "Strait", "Savanna", "Grassland", "Rainforest", "Mangrove Forest", "Waterfall", "Volcanic Crater", "Sand Desert", "Snowfield", "Polar Region", "Tundra", "Taiga", "Steppe", "Fjord", "Delta", "Lagoon", "Atoll", "Coral Reef", "Ocean Trench", "Archipelago", "Peninsula", "Plateau", "Lowland", "Hills", "Mountain Range", "Oasis", "Peat Swamp", "Underwater Cave", "Glacier", "Volcano", "Summit", "Ridge", "Plain"
+    },
+    ["Hal di Pesta Pernikahan"] = {"Gaun Pengantin", "Jas Pengantin", "Cincin Kawin", "Buket Bunga", "Kue Pengantin", "Dekorasi Bunga", "Undangan", "Meja Resepsi", "Kursi Tamu", "DJ atau Band", "Foto Booth", "Fotografer", "Videografer", "Bridesmaid", "Groomsmen", "Orang Tua Pengantin", "Lampu Fairy", "Balon", "Pita", "Meja Makanan", "Catering", "MC", "Pemberkatan", "Akad Nikah", "Mas Kawin", "Seserahan", "Hiasan Meja", "Tamu Undangan", "Amplop", "Souvenir Tamu", "Angpao", "Musik Romantis", "Tari Pembuka", "Pidato", "Toast", "Lempar Buket", "Mobil Pengantin", "Dansa", "Lampu Sorot", "Pesta Bujang"
+        "Macet", "Ban Kempes", "Ketiduran", "Alarm Tidak Berbunyi", "Ketinggalan Bus", "Hujan Deras", "Lupa Barang", "Sakit Perut", "Tidak Bisa Parkir", "Kunci Ketinggalan", "HP Mati", "GPS Salah Arah", "Kecelakaan di Jalan", "Antrian Panjang", "Lift Rusak", "Ketinggalan Kereta", "Bensin Habis", "Mogok di Jalan", "Salah Rute", "Kucing Kabur", "Harus Balik ke Rumah", "Terlambat Bangun", "Baju Belum Kering", "Lupa Ada Acara", "Sinyal Merah Terus", "Hewan Menyebrang Jalan", "Jalan Ditutup", "Demonstrasi", "Banjir", "Kabut Tebal", "Sepatu Putus", "Rambut Basah", "Makanan Tumpah ke Baju", "Bertemu Teman Lama", "Antrian ATM Panjang", "Warung Tutup", "Salah Ambil Jalan", "Terlalu Lama di Toilet", "Handphone Hilang", "Harus Jemput Seseorang", "Walking", "Running", "Jogging", "Sprinting", "Jumping", "Hopping", "Skipping", "Leaping", "Crawling", "Creeping", "Climbing", "Swimming", "Diving", "Floating", "Flying", "Gliding", "Soaring", "Hovering", "Slithering", "Sliding", "Skating", "Skiing", "Snowboarding", "Surfing", "Rolling", "Tumbling", "Spinning", "Twirling", "Dancing", "Marching", "Stomping", "Tiptoeing", "Sneaking", "Stalking", "Strutting", "Swaggering", "Strolling", "Sauntering", "Wandering", "Hiking", "Trekking", "Pacing", "Limping", "Hobbling", "Staggering", "Stumbling", "Tripping", "Falling", "Dropping", "Sinking", "Rising", "Ascending", "Descending", "Swinging", "Swaying", "Rocking", "Bouncing", "Springing", "Vaulting", "Hurdling", "Cartwheeling", "Somersaulting", "Flipping", "Backflipping", "Frontflipping", "Handstanding", "Galloping", "Trotting", "Cantering", "Prowling", "Pouncing", "Lunging", "Charging", "Dashing", "Rushing", "Hurrying", "Speeding", "Zooming", "Darting", "Bolting", "Fleeing", "Escaping", "Chasing", "Pursuing", "Following", "Leading", "Guiding", "Steering", "Driving", "Riding", "Cycling", "Pedaling", "Rowing", "Paddling", "Sailing", "Drifting", "Cruising", "Coasting", "Freefalling", "Parachuting", "Rappelling", "Zip-Lining", "Bungee Jumping", "Paragliding", "Hang Gliding", "Teleporting", "Levitating", "Moonwalking", "Shuffling", "Waddling", "Scuttling", "Scurrying", "Scampering", "Writhing", "Wiggling", "Squirming", "Inchworming", "Burrowing", "Digging", "Calling"
+    },
+    ["Hal yang Lucu dan Bikin Ketawa"] = {"Meme", "Stand-Up Comedy", "Kartun Lucu", "Video Kucing", "Fail Compilation", "Prank", "Dad Joke", "Pun", "Parodi", "Tiktoker Lucu", "Reels Lucu", "Orang Terpeleset", "Bayi Tertawa", "Hewan Bertingkah Lucu", "Sulap Gagal", "Autocorrect Error", "Typo Lucu", "Ekspresi Wajah Lucu", "Kostum Konyol", "Tarian Konyol", "Suara Aneh", "Lagu Parodi", "Film Komedi", "Serial Komedi", "Rowan Atkinson", "Charlie Chaplin", "Kevin Hart", "Mr. Bean", "Monty Python", "SpongeBob", "Tom and Jerry", "Momen Canggung", "Orang Tersandung", "Ketawa Menular", "Joke Receh", "Bapak Bapak Jokes", "Teman yang Konyol", "Situasi Absurd", "Reaksi Lebay", "Ekspresi Kaget"
+        "WhatsApp", "Instagram", "TikTok", "Facebook", "YouTube", "Shopee", "Tokopedia", "Gojek", "Grab", "Google", "Chrome", "Gmail", "Google Maps", "Spotify", "Netflix", "Discord", "Telegram", "Zoom", "Pinterest", "LinkedIn", "Snapchat", "Duolingo", "Messenger", "CapCut", "Canva", "Roblox", "Twitch", "Reddit", "Twitter", "X", "Waze", "Lazada", "Traveloka", "OVO", "GoPay", "Dana", "Microsoft Teams", "Notion", "Trello", "Slack", "Figma", "Photoshop", "Lightroom", "Shazam", "SoundCloud", "Threads", "Signal", "Viber", "Line", "KakaoTalk", "WeChat", "Skype", "FaceTime", "Vimeo", "Bilibili", "Crunchyroll", "Disney+", "Apple TV", "Prime Video", "Tumblr", "Apple Music", "Audible", "Kindle", "Kahoot", "Google Classroom", "Google Docs", "Google Sheets", "Google Drive", "Uber", "Amazon", "PayPal", "Safari", "Firefox", "Microsoft Edge", "Opera", "Microsoft Word", "Microsoft Excel", "PowerPoint", "Blogger", "Wattpad", "Webtoon", "Brave", "DuckDuckGo", "Tor Browser", "Outlook", "Yahoo Mail", "ProtonMail", "Dropbox", "OneDrive", "iCloud", "Box", "Mega", "Evernote", "OneNote", "Todoist", "Asana", "Monday", "Jira", "ClickUp", "Airtable", "Miro", "Illustrator", "Premiere Pro", "After Effects", "InDesign", "Audacity", "OBS Studio", "Streamlabs", "VLC", "WinRAR", "7-Zip", "Steam", "Epic Games", "Origin", "Battle.net", "Ubisoft Connect", "GOG Galaxy", "Xbox App", "PlayStation App", "Nintendo Switch Online", "Airbnb", "Booking.com", "Expedia", "Agoda", "TripAdvisor", "Skyscanner", "Uber Eats", "DoorDash", "Grubhub", "Deliveroo", "Foodpanda", "Zomato", "Yelp", "Venmo", "Cash App", "Zelle", "Stripe", "Wise", "Revolut", "Coinbase", "Binance", "Robinhood", "TradingView", "MetaTrader", "Strava", "MyFitnessPal", "Headspace", "Calm", "Fitbit", "Tinder", "Blox Fruits", "Brookhaven", "Adopt Me", "Tower of Hell", "Jailbreak", "Doors", "Arsenal", "Piggy", "Royale High", "MeepCity"
+    },
+        ["Hal yang Menggigit atau Menyengat"] = {"Nyamuk", "Lebah", "Tawon", "Semut Api", "Laba-Laba", "Kalajengking", "Kelabang", "Lipan", "Kutu", "Tungau", "Kutu Busuk", "Kutu Rambut", "Kepiting", "Udang", "Lobster", "Ular", "Buaya", "Piranha", "Belut Listrik", "Ubur-Ubur", "Bulu Babi", "Lionfish", "Hiu", "Anjing", "Kucing", "Harimau", "Singa", "Serigala", "Rubah", "Monyet", "Hamster", "Kelinci", "Tupai", "Semut Hitam", "Kumbang Tanduk", "Capung", "Belalang", "Jangkrik", "Kecoa", "Rayap"
+        "Table", "Chair", "Wardrobe", "Bed", "Bench", "Sofa", "Tripod", "Ladder", "Dog", "Cat", "Cow", "Horse", "Chicken", "Duck", "Goose", "Turkey", "Penguin", "Ostrich", "Ant", "Spider", "Cockroach", "Centipede", "Millipede", "Crab", "Shrimp", "Starfish", "Octopus", "Squid", "Ladybug", "Cricket", "Grasshopper", "Beetle", "Scorpion", "Human", "Elephant", "Giraffe", "Lion", "Tiger", "Bear", "Monkey", "Gorilla", "Kangaroo", "Rabbit", "Mouse", "Goat", "Sheep", "Pig", "Deer", "Zebra", "Rhinoceros", "Hippopotamus", "Crocodile", "Tortoise", "Sea Turtle", "Lizard", "Komodo Dragon", "Frog", "Bird", "Eagle", "Pigeon", "Flamingo", "Stork", "Mosquito", "Fly", "Bee", "Butterfly", "Dragonfly", "Dining Table", "Study Desk", "Stool", "Bar Stool", "Footstool", "Ottoman", "Armchair", "Recliner", "Rocking Chair", "Folding Chair", "High Chair", "Wheelchair", "Nightstand", "Coffee Table", "End Table", "Dresser", "Desk", "Easel", "Music Stand", "Microphone Stand", "Camera Tripod", "Telescope Tripod", "Step Ladder", "Sawhorse", "Workbench", "Grill", "Barbecue", "Bathtub", "Piano", "Grand Piano", "Wolf", "Fox", "Coyote", "Hyena", "Cheetah", "Leopard", "Jaguar", "Panther", "Cougar", "Lynx", "Bobcat", "Panda", "Red Panda", "Koala", "Wombat", "Wolverine", "Badger", "Otter", "Beaver", "Raccoon", "Skunk", "Squirrel", "Chipmunk", "Guinea Pig", "Rat", "Ferret", "Hedgehog", "Porcupine", "Armadillo", "Pangolin", "Anteater", "Sloth", "Chimpanzee", "Orangutan", "Baboon", "Lemur", "Camel", "Llama", "Alpaca", "Donkey", "Mule", "Buffalo", "Bison", "Bull", "Moose", "Elk", "Reindeer", "Antelope", "Gazelle", "Alligator", "Iguana", "Chameleon", "Gecko", "Toad", "Salamander", "Newt", "Axolotl", "Owl", "Hawk", "Parrot", "Peacock", "Swan", "Pelican"
+    },
+    ["Hal yang Bisa Dipanggang"] = {"Roti", "Pizza", "Kue", "Cookies", "Brownies", "Muffin", "Croissant", "Bagel", "Pretzel", "Lasagna", "Macaroni Cheese", "Chicken Pie", "Apple Pie", "Cheesecake", "Banana Bread", "Carrot Cake", "Cinnamon Roll", "Puff Pastry", "Quiche", "Frittata", "Roast Chicken", "Daging Panggang", "Salmon Panggang", "Kentang Panggang", "Ubi Panggang", "Jagung Panggang", "Paprika Panggang", "Zucchini Panggang", "Terong Panggang", "Jamur Panggang", "Bawang Panggang", "Tiramisu Panggang", "Soufflé", "Pavlova", "Tart", "Galette", "Focaccia", "Calzone", "Stromboli", "Empanada"
+        "Apple", "Banana", "Orange", "Mango", "Watermelon", "Grape", "Strawberry", "Carrot", "Spinach", "Tomato", "Broccoli", "Eggplant", "Cucumber", "Avocado", "Melon", "Rambutan", "Green Beans", "Shallot", "Garlic", "Longan", "Celery", "Cabbage", "Pumpkin", "Pineapple", "Papaya", "Snake Fruit", "Durian", "Coconut", "Water Spinach", "Mustard Greens", "Corn", "Potato", "Chili Pepper", "Pear", "Jackfruit", "Lychee", "Soursop", "Starfruit", "Guava", "Water Apple", "Kiwi", "Lemon", "Lime", "Passion Fruit", "Dragon Fruit", "Mangosteen", "Persimmon", "Cherry", "Blueberry", "Raspberry", "Blackberry", "Peach", "Plum", "Apricot", "Olive", "Date", "Jicama", "Sweet Potato", "Taro", "Chayote", "Butternut Squash", "Bitter Melon", "Bell Pepper", "Asparagus", "Radish", "Bamboo Shoot", "Scallion", "Mushroom", "Oyster Mushroom", "Wood Ear Mushroom", "Cauliflower", "Lettuce", "Zucchini", "Ginger", "Turmeric", "Galangal", "Pea", "Okra", "Edamame", "Pomegranate", "Ambarella", "Sapodilla", "Breadfruit", "Cempedak", "Cassava", "Beet", "Grapefruit", "Tangerine", "Mandarin", "Clementine", "Nectarine", "Fig", "Cranberry", "Gooseberry", "Currant", "Boysenberry", "Mulberry", "Elderberry", "Acai Berry", "Goji Berry", "Cantaloupe", "Honeydew", "Honeycrisp Apple", "Granny Smith Apple", "Plantain", "Kumquat", "Yuzu", "Pomelo", "Blood Orange", "Key Lime", "Quince", "Loquat", "Medlar", "Feijoa", "Tamarind", "Amla", "Salak", "Duku", "Langsat", "Kale", "Arugula", "Bok Choy", "Napa Cabbage", "Brussels Sprouts", "Artichoke", "Leek", "Onion", "Red Onion", "White Onion", "Sweet Onion", "Chives", "Fennel", "Turnip", "Parsnip", "Rutabaga", "Yam", "Acorn Squash", "Spaghetti Squash", "Yellow Squash", "Jalapeno", "Habanero", "Cayenne Pepper", "Serrano Pepper", "Poblano Pepper", "Ghost Pepper", "Carolina Reaper", "Snap Pea", "Snow Pea", "Lima Bean", "Rhubarb", "Potato Chips", "Cassava Chips", "Popcorn", "Chocolate", "Candy", "Biscuit", "Wafer", "Roasted Peanuts", "Fritters", "Fried Banana"
+    },
+            ["Hal tentang Musim Dingin"] = {"Salju", "Mantel Tebal", "Syal", "Sarung Tangan", "Topi Kupluk", "Sepatu Bot Salju", "Ski", "Snowboard", "Seluncuran Salju", "Perosotan Es", "Boneka Salju", "Perang Bola Salju", "Perapian", "Cokelat Panas", "Sup Hangat", "Jaket Tebal", "Selimut", "Kaus Kaki Tebal", "Embun Beku", "Es Batu di Jalan", "Pohon Natal", "Lampu Natal", "Kado Natal", "Rusa Kutub", "Santa Claus", "Salju Turun", "Kabut Dingin", "Hari Pendek", "Malam Panjang", "Bintang Salju", "Kartu Tahun Baru", "Kembang Api Malam Tahun Baru", "Sup Jagung", "Wedang Jahe", "Kolak", "Jaket Bulu", "Heater", "Selimut Elektrik", "Tahun Baru", "Liburan Sekolah"
+        "Shirt", "Pants", "Underwear", "Socks", "Shoes", "Sandals", "Towel", "Soap", "Shampoo", "Toothbrush", "Toothpaste", "Perfume", "Deodorant", "Cosmetics", "Glasses", "Book", "Laptop", "Charger", "USB Cable", "Power Adapter", "Umbrella", "Jacket", "Hat", "Scarf", "Wallet", "Passport", "Ticket", "Medicine", "Band-Aid", "Nail Clippers", "Comb", "Pocket Mirror", "Sanitary Pad", "Sunscreen", "Lotion", "Face Cream", "Face Mask", "Earphones", "Power Bank", "Camera", "Memory Card", "Pajamas", "Hotel Slippers", "Tissues", "Plastic Bag", "Padlock", "Luggage Tag", "Neck Pillow", "Eye Mask", "Dress Shirt", "T-Shirt", "Trousers", "Shorts", "Skirt", "Dress", "Raincoat", "Gloves", "Sneakers", "Flip-Flops", "Blanket", "Makeup Pouch", "ID Card", "Cash", "ATM Card", "Sunglasses", "Swimsuit", "Belt", "Tie", "Wet Wipes", "Sweater", "Hoodie", "Cardigan", "Blazer", "Suit", "Coat", "Jeans", "Leggings", "Tracksuit", "Gym Clothes", "Sports Bra", "Boxers", "Briefs", "Undershirt", "Nightgown", "Bathrobe", "Beanie", "Sun Hat", "Cap", "Dress Shoes", "Boots", "Heels", "Running Shoes", "Water Shoes", "Hairbrush", "Hair Dryer", "Hair Straightener", "Curling Iron", "Hair Gel", "Hair Spray", "Hair Ties", "Bobby Pins", "Razor", "Shaving Cream", "Aftershave", "Tweezers", "Nail File", "Cotton Swabs", "Cotton Pads", "Makeup Remover", "Lipstick", "Mascara", "Foundation", "Concealer", "Blush", "Eyeshadow", "Lip Balm", "Hand Sanitizer", "Contact Lenses", "Contact Lens Solution", "Glasses Case", "Vitamins", "Painkillers", "First Aid Kit", "Insect Repellent", "Aloe Vera", "Earplugs", "Headphones", "Tablet", "E-Reader", "Smartwatch", "Camera Lens", "Tripod", "SD Card", "Extension Cord", "Universal Adapter", "Laundry Bag", "Packing Cubes", "Ziploc Bags", "Reusable Water Bottle", "Snacks", "Travel Guide", "Map", "Itinerary", "Boarding Pass", "Visa", "Driver's License", "Credit Card", "Foreign Currency", "Notebook", "Pen", "Rock", "Soil", "Sand", "Water", "Mud", "Gravel", "Coral", "Moss", "Dry Leaf", "Twig"
+    },
 }
 
 -- ==========================================
@@ -2930,151 +3275,6 @@ local CategoryAlias = {
     ["Weapons"] = "Senjata",
     ["Weather and Disasters"] = "Cuaca dan Bencana",
     ["Winter Things"] = "Hal tentang Musim Dingin",
-
-    -- ==========================================
-    -- MALAYSIA → INDONESIA
-    -- ==========================================
-    ["Haiwan"] = "Hewan",
-    ["Haiwan Lebih Besar Daripada Kamu"] = "Hewan yang Lebih Besar dari Kamu",
-    ["Haiwan Pemakan Daging"] = "Hewan Pemakan Daging",
-    ["Haiwan Pemakan Tumbuhan"] = "Hewan Pemakan Tumbuhan",
-    ["Haiwan yang Hidup di Tempat Sejuk"] = "Hewan yang Hidup di Tempat Dingin",
-    ["Haiwan Berbulu"] = "Hewan Berbulu",
-    ["Haiwan Berbelang atau Bertotol"] = "Hewan Belang atau Bertotol",
-    ["Watak Anime"] = "Karakter Anime",
-    ["Aplikasi"] = "Aplikasi",
-    ["Tabiat Buruk"] = "Kebiasaan Buruk",
-    ["Rutin Sebelum Tidur"] = "Rutinitas Sebelum Tidur",
-    ["Burung"] = "Burung",
-    ["Bahagian Badan"] = "Bagian Tubuh",
-    ["Nama Budak Lelaki"] = "Nama Anak Laki-laki",
-    ["Jenama"] = "Merek",
-    ["Bangunan dan Tempat"] = "Bangunan dan Tempat",
-    ["Ibu Kota Negara"] = "Ibu Kota Negara",
-    ["Jenama Kereta"] = "Merek Mobil",
-    ["Watak Kartun"] = "Karakter Kartun",
-    ["Kartun dan Rancangan TV"] = "Kartun dan Acara TV",
-    ["Kerja Rumah"] = "Pekerjaan Rumah",
-    ["Jenis Pakaian"] = "Jenis Pakaian",
-    ["Warna"] = "Warna",
-    ["Pujian"] = "Pujian",
-    ["Negara"] = "Negara",
-    ["Makanan Rangup"] = "Makanan Renyah",
-    ["Pencuci Mulut"] = "Makanan Penutup",
-    ["Minuman"] = "Minuman",
-    ["Elektronik"] = "Barang Elektronik",
-    ["Emosi"] = "Emosi",
-    ["Alasan Lambat"] = "Alasan Datang Terlambat",
-    ["Senaman"] = "Olahraga dan Latihan",
-    ["Barang Mahal"] = "Barang Mahal",
-    ["Restoran Makanan Segera"] = "Restoran Cepat Saji",
-    ["Makhluk Fiksyen"] = "Makhluk Fiksi",
-    ["Bunga dan Tumbuhan"] = "Bunga dan Tanaman",
-    ["Makanan"] = "Makanan",
-    ["Makanan dalam Tin"] = "Makanan Kaleng",
-    ["Makanan yang Boleh Digoreng"] = "Makanan yang Bisa Digoreng",
-    ["Makanan yang Dimakan dengan Sudu"] = "Makanan yang Dimakan Pakai Sendok",
-    ["Makanan yang Dimakan dengan Tangan"] = "Makanan yang Dimakan Pakai Tangan",
-    ["Buah dan Sayur"] = "Buah dan Sayuran",
-    ["Perabot"] = "Furnitur",
-    ["Permata, Batu dan Logam"] = "Permata, Batu, dan Logam",
-    ["Nama Budak Perempuan"] = "Nama Anak Perempuan",
-    ["Gaya Rambut"] = "Gaya Rambut",
-    ["Hobi"] = "Hobi",
-    ["Perayaan dan Sambutan"] = "Hari Raya dan Perayaan",
-    ["Perisa Aiskrim"] = "Rasa Es Krim",
-    ["Aktiviti Dalam Rumah"] = "Kegiatan di Dalam Ruangan",
-    ["Serangga"] = "Serangga",
-    ["Slanga Internet"] = "Bahasa Gaul dan Singkatan Internet",
-    ["Pekerjaan"] = "Pekerjaan",
-    ["Makanan Sampah"] = "Makanan Cepat Saji dan Jajanan",
-    ["Bahasa"] = "Bahasa",
-    ["Mamalia"] = "Mamalia",
-    ["Item Minecraft"] = "Item Minecraft",
-    ["Filem"] = "Film",
-    ["Alat Muzik"] = "Alat Musik",
-    ["Aktiviti Luar Rumah"] = "Kegiatan di Luar Ruangan",
-    ["Reptilia"] = "Reptil",
-    ["Permainan Roblox"] = "Game Roblox",
-    ["Makanan Masin"] = "Makanan Asin",
-    ["Sos dan Perencah"] = "Saus dan Bumbu Pelengkap",
-    ["Peralatan Sekolah"] = "Perlengkapan Sekolah",
-    ["Hidupan Laut"] = "Makhluk Laut",
-    ["Snek"] = "Camilan",
-    ["Sukan"] = "Olahraga",
-    ["Peralatan Sukan"] = "Peralatan Olahraga",
-    ["Rutin Pagi"] = "Rutinitas Pagi",
-    ["Benda Musim Panas"] = "Hal-hal Musim Panas",
-    ["Wira Super dan Penjahat"] = "Pahlawan Super dan Penjahat",
-    ["Kuasa Super"] = "Kekuatan Super",
-    ["Benda di Pantai"] = "Hal-hal di Pantai",
-    ["Barang di Pasar Raya"] = "Barang di Supermarket",
-    ["Benda di Parti"] = "Hal-hal di Pesta",
-    ["Benda di Restoran"] = "Hal-hal di Restoran",
-    ["Benda di Taman Tema"] = "Hal di Taman Hiburan",
-    ["Benda di Majlis Perkahwinan"] = "Hal di Pesta Pernikahan",
-    ["Benda di Lapangan Terbang"] = "Hal-hal di Bandara",
-    ["Benda di Pusat Membeli-belah"] = "Hal-hal di Mal",
-    ["Benda Lebih Besar dari Kereta"] = "Benda yang Lebih Besar dari Mobil",
-    ["Isi Beg Sekolah"] = "Isi Tas Ransel",
-    ["Barang di Bilik Air"] = "Barang di Kamar Mandi",
-    ["Benda di Bilik Tidur"] = "Benda di Kamar Tidur",
-    ["Benda di Dalam Kereta"] = "Benda di Mobil",
-    ["Benda di Bandar"] = "Benda di kota",
-    ["Benda di Bilik Darjah"] = "Benda di Ruang Kelas",
-    ["Benda di Peti Sejuk"] = "Benda di Kulkas",
-    ["Benda di Kebun"] = "Benda di Kebun",
-    ["Benda di Hospital"] = "Hal-hal di Rumah Sakit",
-    ["Benda di Rumah"] = "Hal-hal di Rumah",
-    ["Barang di Dapur"] = "Barang di Dapur",
-    ["Barang dalam Beg Pakaian"] = "Barang di Dalam Koper",
-    ["Benda di Alam Semula Jadi"] = "Benda di Alam",
-    ["Benda di Angkasa"] = "Hal-hal di Luar Angkasa",
-    ["Benda di Lautan"] = "Hal-hal di Laut",
-    ["Benda Diperbuat dari Logam"] = "Benda dari Logam",
-    ["Benda Diperbuat dari Plastik"] = "Benda yang terbuat dari plastik",
-    ["Benda Diperbuat dari Kayu"] = "Benda dari kayu",
-    ["Benda di Ladang"] = "Hal-hal di Peternakan",
-    ["Benda Lebih Kecil dari Kasut"] = "Benda yang lebih kecil dari sepatu",
-    ["Benda Berwarna Hitam"] = "Benda berwarna hitam",
-    ["Benda Berwarna Biru"] = "Hal-hal Berwarna Biru",
-    ["Benda yang Sejuk"] = "Hal yang Dingin",
-    ["Benda yang Comel"] = "Hal yang Lucu dan Bikin Ketawa",
-    ["Benda yang Lawak"] = "Hal yang Lucu",
-    ["Benda Berwarna Hijau"] = "Hal-hal Berwarna Hijau",
-    ["Benda yang Menjijikkan"] = "Hal yang Menjijikkan",
-    ["Benda yang Berat"] = "Benda yang berat",
-    ["Benda yang Panas"] = "Hal yang Panas",
-    ["Benda Berwarna Merah"] = "Hal-hal Berwarna Merah",
-    ["Benda yang Bulat"] = "Benda yang Bulat",
-    ["Benda yang Tajam"] = "Benda Tajam",
-    ["Benda yang Lembut"] = "Benda yang Lembut",
-    ["Benda yang Manis"] = "Benda yang Manis",
-    ["Benda Berwarna Putih"] = "Benda yang Berwarna Putih",
-    ["Benda Berwarna Kuning"] = "Benda berwarna kuning",
-    ["Benda yang Menggigit atau Menyengat"] = "Hal yang Menggigit atau Menyengat",
-    ["Benda yang Berpasangan"] = "Benda yang Berpasangan",
-    ["Benda yang Boleh Terbang"] = "Hal yang Bisa Terbang",
-    ["Benda yang Bercahaya"] = "Benda yang Bercahaya",
-    ["Benda yang Tumbuh"] = "Hal yang Tumbuh",
-    ["Benda yang Ada Ekor"] = "Benda yang punya ekor",
-    ["Benda yang Bising"] = "Benda yang Berisik",
-    ["Benda yang Buat Kamu Menangis"] = "Hal yang Bikin Nangis",
-    ["Benda yang Berbau Wangi"] = "Benda yang Wangi",
-    ["Benda yang Berputar"] = "Benda yang Berputar",
-    ["Benda yang Guna Elektrik"] = "Benda yang Menggunakan Listrik",
-    ["Benda yang Ada Kaki"] = "Benda yang Punya Kaki",
-    ["Makanan yang Boleh Dibakar"] = "Hal yang Bisa Dipanggang",
-    ["Benda yang Boleh Dibuat di Telefon"] = "Hal yang Bisa Dilakukan di HP",
-    ["Benda yang Boleh Dilempar"] = "Benda yang Bisa Dilempar",
-    ["Jenis Ikan"] = "Jenis Ikan",
-    ["Kenderaan"] = "Kendaraan",
-    ["Watak Video Game"] = "Karakter Video Game",
-    ["Video Game"] = "Video Game",
-    ["Cara Bergerak"] = "Cara Bergerak",
-    ["Senjata"] = "Senjata",
-    ["Cuaca dan Bencana"] = "Cuaca dan Bencana",
-    ["Benda Musim Sejuk"] = "Hal tentang Musim Dingin",
 }
 
 -- Lowercase lookup untuk case-insensitive alias matching (semua bahasa)
