@@ -2783,8 +2783,132 @@ local WordBank = {
 }
 
 -- ==========================================
--- CATEGORY ALIAS (English → Indonesia)
+-- AUTO TRANSLATE CATEGORY (English → Indonesia)
+-- Guna Google Translate free endpoint + persistent cache
+-- Tiada hardcode alias diperlukan
 -- ==========================================
+
+local CATEGORY_CACHE_FILE = "WatHUB_CategoryCache.json"
+local _category_cache = {}
+
+-- Load cache dari file (persist antara session)
+pcall(function()
+    if type(isfile) == "function" and type(readfile) == "function" then
+        if isfile(CATEGORY_CACHE_FILE) then
+            local content = readfile(CATEGORY_CACHE_FILE)
+            if type(content) == "string" and content ~= "" then
+                local decoded = HttpService:JSONDecode(content)
+                if type(decoded) == "table" then
+                    _category_cache = decoded
+                end
+            end
+        end
+    end
+end)
+
+-- Simpan cache ke file
+local function save_category_cache()
+    pcall(function()
+        if type(writefile) == "function" then
+            writefile(CATEGORY_CACHE_FILE, HttpService:JSONEncode(_category_cache))
+        end
+    end)
+end
+
+-- Detect sama ada text adalah bahasa Indonesia atau bukan
+-- (simple heuristic: check sama ada text match mana-mana WordBank key)
+local function is_indonesian_category(txt)
+    local low = string.lower(txt)
+    for cat, _ in pairs(WordBank) do
+        if string.lower(cat) == low then return true end
+    end
+    return false
+end
+
+-- Translate text ke Indonesia guna Google Translate free endpoint
+-- Return: translated string atau nil kalau gagal
+local function google_translate(text)
+    local req_fn = get_executor_request()
+    if not req_fn then return nil end
+
+    local encoded = string.gsub(text, "([^%w%-%.%_%~ ])", function(c)
+        return string.format("%%%02X", string.byte(c))
+    end)
+    encoded = string.gsub(encoded, " ", "+")
+
+    local url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=id&dt=t&q=" .. encoded
+
+    local ok, resp = pcall(req_fn, {
+        Url = url,
+        Method = "GET",
+        Headers = { ["User-Agent"] = "Mozilla/5.0" },
+    })
+
+    if not ok or type(resp) ~= "table" then return nil end
+    local body = resp.Body or resp.body or ""
+    if type(body) ~= "string" or body == "" then return nil end
+
+    local decoded = nil
+    pcall(function() decoded = HttpService:JSONDecode(body) end)
+    if type(decoded) ~= "table" then return nil end
+
+    -- Format response: [[[translated, original, ...]]]
+    local result = ""
+    if type(decoded[1]) == "table" then
+        for _, segment in ipairs(decoded[1]) do
+            if type(segment) == "table" and type(segment[1]) == "string" then
+                result = result .. segment[1]
+            end
+        end
+    end
+
+    return result ~= "" and result or nil
+end
+
+-- Main function: resolve category text ke nama WordBank Indonesia
+-- 1. Kalau dah Indonesia → return terus
+-- 2. Kalau ada dalam cache → return dari cache (instant)
+-- 3. Kalau Inggeris → translate → simpan cache → return
+local function resolve_category(txt)
+    if not txt or txt == "" then return nil end
+
+    -- Check direct match dengan WordBank (Indonesia)
+    if is_indonesian_category(txt) then return nil end -- nil = biar scan_raw_category handle sendiri
+
+    -- Check cache
+    local cache_key = string.lower(txt)
+    if _category_cache[cache_key] then
+        return _category_cache[cache_key]
+    end
+
+    -- Translate via Google
+    local translated = google_translate(txt)
+    if not translated then return nil end
+
+    -- Verify translated result match WordBank key
+    local translated_low = string.lower(translated)
+    for cat, _ in pairs(WordBank) do
+        if string.lower(cat) == translated_low then
+            _category_cache[cache_key] = cat
+            save_category_cache()
+            return cat
+        end
+    end
+
+    -- Partial match fallback
+    for cat, _ in pairs(WordBank) do
+        local low_cat = string.lower(cat)
+        if string.find(translated_low, low_cat, 1, true) or string.find(low_cat, translated_low, 1, true) then
+            _category_cache[cache_key] = cat
+            save_category_cache()
+            return cat
+        end
+    end
+
+    return nil
+end
+
+-- Legacy stub (kosong, tak dipakai lagi)
 local CategoryAlias = {
     ["Animals"] = "Hewan",
     ["Animals Bigger Than You"] = "Hewan yang Lebih Besar dari Kamu",
@@ -3828,19 +3952,15 @@ local function scan_raw_category()
                 if not string.find(path, "CoreGui") and not string.find(path, "Console") then
                     local txt = clean_text(v.Text)
                     if txt ~= "" and #txt <= 60 then
-                        -- Resolve alias: kalau English, tukar ke Indonesia
-                        local resolved = CategoryAlias[v.Text] or CategoryAliasLower[txt] or nil
-                        local search_txt = txt
+                        -- Resolve category: direct Indonesia match ATAU auto-translate English
+                        local resolved = resolve_category(txt)
 
                         for cat, _ in pairs(WordBank) do
                             local low_cat = string.lower(cat)
-                            -- Match terus (Indonesia) atau via alias (English)
-                            local direct_match = search_txt == low_cat or string.find(search_txt, low_cat, 1, true)
+                            local direct_match = txt == low_cat or string.find(txt, low_cat, 1, true)
                             local alias_match = resolved and string.lower(resolved) == low_cat
                             if direct_match or alias_match then
                                 local target_cat = alias_match and resolved or cat
-                                -- Kalau alias (English), score guna text asal dari screen
-                                -- supaya score_roll_or_banner boleh match cleaned text dengan betul
                                 local score_label = alias_match and txt or target_cat
                                 local s = score_roll_or_banner(v, score_label)
                                 if s > best_score then
