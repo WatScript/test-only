@@ -4282,24 +4282,29 @@ local function vip_submit_answer(word)
 
     vip_submitting = true
 
-    -- FireServer (primary — works on mobile & PC, bypass UI terus ke server)
+    -- KAEDAH UTAMA: taip ke TextBox sebenar & klik butang "masukkan"
+    -- (ini kaedah yang terbukti berfungsi — mensimulasi tindakan manual)
+    local typed_ok = pcall(function()
+        box:CaptureFocus()
+        box.Text = ""
+        box.Text = word
+    end)
+    task.wait(0.02)
+    trigger_masukkan()
+
+    -- TAMBAHAN (bukan gantian): cuba FireServer juga kalau remote wujud,
+    -- sebagai bonus instant-submit; tak menggantikan kaedah textbox di atas
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
-        set_vip_status("Send: " .. word, Theme.Green)
-        task.delay(0.12, function() vip_submitting = false end)
-        return true
     end
 
-    -- Fallback: re-attempt find remote then fire
-    pcall(function()
-        local Remotes = RS:WaitForChild("Remotes", 5)
-        local SubmitWord = Remotes:WaitForChild("SubmitWord", 5)
-        _submit_remote = SubmitWord
-        SubmitWord:FireServer(word)
-    end)
+    if typed_ok then
+        set_vip_status("Kirim: " .. word, Theme.Green)
+    else
+        set_vip_status("Cuba kirim: " .. word .. " (semak textbox)", Theme.Muted)
+    end
 
-    set_vip_status("Kirim (retry): " .. word, Theme.Green)
-    task.delay(0.18, function() vip_submitting = false end)
+    task.delay(0.2, function() vip_submitting = false end)
     return true
 end
 
