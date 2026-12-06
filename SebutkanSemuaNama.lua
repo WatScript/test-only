@@ -13,19 +13,10 @@ local HttpService = game:GetService("HttpService")
 local LocalPlayer = Players.LocalPlayer
 local parent_gui = (type(gethui)=="function" and (function() local ok,r=pcall(gethui) return ok and r or nil end)()) or (LocalPlayer and LocalPlayer:FindFirstChildOfClass("PlayerGui")) or (function() local ok,r=pcall(function() return game:GetService("CoreGui") end) return ok and r or nil end)()
 
--- ==========================================
--- FIRESERVER SYSTEM (Instant Submit)
--- ==========================================
-local RS = game:GetService("ReplicatedStorage")
-local _submit_remote = nil
-
-pcall(function()
-    local Remotes = RS:WaitForChild("Remotes", 10)
-    local SubmitWord = Remotes:WaitForChild("SubmitWord", 10)
-    _submit_remote = SubmitWord
-end)
-
-local old_gui = parent_gui:FindFirstChild("WatHUB_Rebuild_UI")
+if not parent_gui then
+    parent_gui = pcall(function() return game:GetService("CoreGui") end) and game:GetService("CoreGui") or nil
+end
+local old_gui = parent_gui and parent_gui:FindFirstChild("WatHUB_Rebuild_UI") or nil
 if old_gui then old_gui:Destroy() end
 
 -- ==========================================
