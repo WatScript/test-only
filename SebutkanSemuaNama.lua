@@ -2865,46 +2865,66 @@ local function google_translate(text)
     return result ~= "" and result or nil
 end
 
+-- Track keys yang sedang dalam proses translate (elak duplicate request)
+local _translating = {}
+
+-- Background translate: tak block main loop
+-- Lepas translate selesai, result masuk cache automatik
+local function translate_in_background(txt)
+    local cache_key = string.lower(txt)
+    if _translating[cache_key] then return end -- dah dalam queue
+    _translating[cache_key] = true
+
+    task.spawn(function()
+        local translated = google_translate(txt)
+        if translated then
+            local translated_low = string.lower(translated)
+            -- Exact match dulu
+            for cat, _ in pairs(WordBank) do
+                if string.lower(cat) == translated_low then
+                    _category_cache[cache_key] = cat
+                    save_category_cache()
+                    _translating[cache_key] = nil
+                    return
+                end
+            end
+            -- Partial match fallback
+            for cat, _ in pairs(WordBank) do
+                local low_cat = string.lower(cat)
+                if string.find(translated_low, low_cat, 1, true) or string.find(low_cat, translated_low, 1, true) then
+                    _category_cache[cache_key] = cat
+                    save_category_cache()
+                    _translating[cache_key] = nil
+                    return
+                end
+            end
+        end
+        _translating[cache_key] = nil
+    end)
+end
+
 -- Main function: resolve category text ke nama WordBank Indonesia
--- 1. Kalau dah Indonesia → return terus
--- 2. Kalau ada dalam cache → return dari cache (instant)
--- 3. Kalau Inggeris → translate → simpan cache → return
+-- TIDAK blocking — translate berlaku di background
+-- 1. Kalau dah Indonesia → return nil (scan_raw_category handle sendiri)
+-- 2. Kalau ada dalam cache → return instant
+-- 3. Kalau belum dalam cache → trigger background translate, return nil dulu
+--    (next tick selepas translate siap, cache akan hit)
 local function resolve_category(txt)
     if not txt or txt == "" then return nil end
 
     -- Check direct match dengan WordBank (Indonesia)
-    if is_indonesian_category(txt) then return nil end -- nil = biar scan_raw_category handle sendiri
+    if is_indonesian_category(txt) then return nil end
 
-    -- Check cache
     local cache_key = string.lower(txt)
+
+    -- Cache hit → instant return
     if _category_cache[cache_key] then
         return _category_cache[cache_key]
     end
 
-    -- Translate via Google
-    local translated = google_translate(txt)
-    if not translated then return nil end
-
-    -- Verify translated result match WordBank key
-    local translated_low = string.lower(translated)
-    for cat, _ in pairs(WordBank) do
-        if string.lower(cat) == translated_low then
-            _category_cache[cache_key] = cat
-            save_category_cache()
-            return cat
-        end
-    end
-
-    -- Partial match fallback
-    for cat, _ in pairs(WordBank) do
-        local low_cat = string.lower(cat)
-        if string.find(translated_low, low_cat, 1, true) or string.find(low_cat, translated_low, 1, true) then
-            _category_cache[cache_key] = cat
-            save_category_cache()
-            return cat
-        end
-    end
-
+    -- Cache miss → translate di background, return nil sekarang
+    -- Main loop tak akan block, translate siap dalam ~0.5s
+    translate_in_background(txt)
     return nil
 end
 
