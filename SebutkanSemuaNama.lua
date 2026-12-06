@@ -3839,7 +3839,10 @@ local function scan_raw_category()
                             local alias_match = resolved and string.lower(resolved) == low_cat
                             if direct_match or alias_match then
                                 local target_cat = alias_match and resolved or cat
-                                local s = score_roll_or_banner(v, target_cat)
+                                -- Kalau alias (English), score guna text asal dari screen
+                                -- supaya score_roll_or_banner boleh match cleaned text dengan betul
+                                local score_label = alias_match and txt or target_cat
+                                local s = score_roll_or_banner(v, score_label)
                                 if s > best_score then
                                     best_score = s
                                     best_cat = target_cat
