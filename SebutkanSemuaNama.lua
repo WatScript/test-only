@@ -2909,11 +2909,27 @@ end
 -- 2. Kalau ada dalam cache → return instant
 -- 3. Kalau belum dalam cache → trigger background translate, return nil dulu
 --    (next tick selepas translate siap, cache akan hit)
+-- Check sama ada text nampak macam nama category yang valid
+-- Elak translate random text macam nombor, simbol, nama player
+local function looks_like_category(txt)
+    if not txt or #txt < 3 or #txt > 50 then return false end
+    -- Kena ada sekurang-kurangnya 60% huruf (bukan nombor/simbol)
+    local letter_count = select(2, string.gsub(txt, "%a", ""))
+    local ratio = letter_count / #txt
+    if ratio < 0.6 then return false end
+    -- Tak boleh ada karakter pelik
+    if string.find(txt, "[%d%%$@#&*]") then return false end
+    return true
+end
+
 local function resolve_category(txt)
     if not txt or txt == "" then return nil end
 
     -- Check direct match dengan WordBank (Indonesia)
     if is_indonesian_category(txt) then return nil end
+
+    -- Filter: hanya proses kalau nampak macam nama category
+    if not looks_like_category(txt) then return nil end
 
     local cache_key = string.lower(txt)
 
@@ -3152,8 +3168,8 @@ local free_copied_words = {}
 local free_word_index = {}
 local free_copied_count = {}
 
-local SETTLE_TICKS_REQUIRED = 1
-local SWITCH_TICKS_REQUIRED = 1
+local SETTLE_TICKS_REQUIRED = 5
+local SWITCH_TICKS_REQUIRED = 5
 
 local function add_corner(inst, radius)
     local c = Instance.new("UICorner")
@@ -3971,13 +3987,17 @@ local function scan_raw_category()
                 local path = v:GetFullName()
                 if not string.find(path, "CoreGui") and not string.find(path, "Console") then
                     local txt = clean_text(v.Text)
-                    if txt ~= "" and #txt <= 60 then
+                    -- Filter awal: panjang text kena munasabah untuk nama category
+                    -- (terlalu pendek = nombor/icon, terlalu panjang = ayat biasa)
+                    if txt ~= "" and #txt >= 3 and #txt <= 50 then
                         -- Resolve category: direct Indonesia match ATAU auto-translate English
+                        -- resolve_category hanya trigger translate kalau text nampak macam category
                         local resolved = resolve_category(txt)
 
                         for cat, _ in pairs(WordBank) do
                             local low_cat = string.lower(cat)
-                            local direct_match = txt == low_cat or string.find(txt, low_cat, 1, true)
+                            -- Strict exact match sahaja — elak false positive partial match
+                            local direct_match = txt == low_cat
                             local alias_match = resolved and string.lower(resolved) == low_cat
                             if direct_match or alias_match then
                                 local target_cat = alias_match and resolved or cat
