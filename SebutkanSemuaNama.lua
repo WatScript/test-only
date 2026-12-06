@@ -2783,169 +2783,12 @@ local WordBank = {
 }
 
 -- ==========================================
--- AUTO TRANSLATE CATEGORY (English → Indonesia)
--- Guna Google Translate free endpoint + persistent cache
--- Tiada hardcode alias diperlukan
+-- CATEGORY ALIAS (English → Indonesia)
 -- ==========================================
-
-local CATEGORY_CACHE_FILE = "WatHUB_CategoryCache.json"
-local _category_cache = {}
-
--- Load cache dari file (persist antara session)
-pcall(function()
-    if type(isfile) == "function" and type(readfile) == "function" then
-        if isfile(CATEGORY_CACHE_FILE) then
-            local content = readfile(CATEGORY_CACHE_FILE)
-            if type(content) == "string" and content ~= "" then
-                local decoded = HttpService:JSONDecode(content)
-                if type(decoded) == "table" then
-                    _category_cache = decoded
-                end
-            end
-        end
-    end
-end)
-
--- Simpan cache ke file
-local function save_category_cache()
-    pcall(function()
-        if type(writefile) == "function" then
-            writefile(CATEGORY_CACHE_FILE, HttpService:JSONEncode(_category_cache))
-        end
-    end)
-end
-
--- Detect sama ada text adalah bahasa Indonesia atau bukan
--- (simple heuristic: check sama ada text match mana-mana WordBank key)
-local function is_indonesian_category(txt)
-    local low = string.lower(txt)
-    for cat, _ in pairs(WordBank) do
-        if string.lower(cat) == low then return true end
-    end
-    return false
-end
-
--- Translate text ke Indonesia guna Google Translate free endpoint
--- Return: translated string atau nil kalau gagal
-local function google_translate(text)
-    local req_fn = get_executor_request()
-    if not req_fn then return nil end
-
-    local encoded = string.gsub(text, "([^%w%-%.%_%~ ])", function(c)
-        return string.format("%%%02X", string.byte(c))
-    end)
-    encoded = string.gsub(encoded, " ", "+")
-
-    local url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=id&dt=t&q=" .. encoded
-
-    local ok, resp = pcall(req_fn, {
-        Url = url,
-        Method = "GET",
-        Headers = { ["User-Agent"] = "Mozilla/5.0" },
-    })
-
-    if not ok or type(resp) ~= "table" then return nil end
-    local body = resp.Body or resp.body or ""
-    if type(body) ~= "string" or body == "" then return nil end
-
-    local decoded = nil
-    pcall(function() decoded = HttpService:JSONDecode(body) end)
-    if type(decoded) ~= "table" then return nil end
-
-    -- Format response: [[[translated, original, ...]]]
-    local result = ""
-    if type(decoded[1]) == "table" then
-        for _, segment in ipairs(decoded[1]) do
-            if type(segment) == "table" and type(segment[1]) == "string" then
-                result = result .. segment[1]
-            end
-        end
-    end
-
-    return result ~= "" and result or nil
-end
-
--- Track keys yang sedang dalam proses translate (elak duplicate request)
-local _translating = {}
-
--- Background translate: tak block main loop
--- Lepas translate selesai, result masuk cache automatik
-local function translate_in_background(txt)
-    local cache_key = string.lower(txt)
-    if _translating[cache_key] then return end -- dah dalam queue
-    _translating[cache_key] = true
-
-    task.spawn(function()
-        local translated = google_translate(txt)
-        if translated then
-            local translated_low = string.lower(translated)
-            -- Exact match dulu
-            for cat, _ in pairs(WordBank) do
-                if string.lower(cat) == translated_low then
-                    _category_cache[cache_key] = cat
-                    save_category_cache()
-                    _translating[cache_key] = nil
-                    return
-                end
-            end
-            -- Partial match fallback
-            for cat, _ in pairs(WordBank) do
-                local low_cat = string.lower(cat)
-                if string.find(translated_low, low_cat, 1, true) or string.find(low_cat, translated_low, 1, true) then
-                    _category_cache[cache_key] = cat
-                    save_category_cache()
-                    _translating[cache_key] = nil
-                    return
-                end
-            end
-        end
-        _translating[cache_key] = nil
-    end)
-end
-
--- Main function: resolve category text ke nama WordBank Indonesia
--- TIDAK blocking — translate berlaku di background
--- 1. Kalau dah Indonesia → return nil (scan_raw_category handle sendiri)
--- 2. Kalau ada dalam cache → return instant
--- 3. Kalau belum dalam cache → trigger background translate, return nil dulu
---    (next tick selepas translate siap, cache akan hit)
--- Check sama ada text nampak macam nama category yang valid
--- Elak translate random text macam nombor, simbol, nama player
-local function looks_like_category(txt)
-    if not txt or #txt < 3 or #txt > 50 then return false end
-    -- Kena ada sekurang-kurangnya 60% huruf (bukan nombor/simbol)
-    local letter_count = select(2, string.gsub(txt, "%a", ""))
-    local ratio = letter_count / #txt
-    if ratio < 0.6 then return false end
-    -- Tak boleh ada karakter pelik
-    if string.find(txt, "[%d%%$@#&*]") then return false end
-    return true
-end
-
-local function resolve_category(txt)
-    if not txt or txt == "" then return nil end
-
-    -- Check direct match dengan WordBank (Indonesia)
-    if is_indonesian_category(txt) then return nil end
-
-    -- Filter: hanya proses kalau nampak macam nama category
-    if not looks_like_category(txt) then return nil end
-
-    local cache_key = string.lower(txt)
-
-    -- Cache hit → instant return
-    if _category_cache[cache_key] then
-        return _category_cache[cache_key]
-    end
-
-    -- Cache miss → translate di background, return nil sekarang
-    -- Main loop tak akan block, translate siap dalam ~0.5s
-    translate_in_background(txt)
-    return nil
-end
-
--- Legacy stub (kosong, tak dipakai lagi)
 local CategoryAlias = {
+    -- ==========================================
+    -- ENGLISH → INDONESIA
+    -- ==========================================
     ["Animals"] = "Hewan",
     ["Animals Bigger Than You"] = "Hewan yang Lebih Besar dari Kamu",
     ["Animals That Eat Meat"] = "Hewan Pemakan Daging",
@@ -3087,9 +2930,154 @@ local CategoryAlias = {
     ["Weapons"] = "Senjata",
     ["Weather and Disasters"] = "Cuaca dan Bencana",
     ["Winter Things"] = "Hal tentang Musim Dingin",
+
+    -- ==========================================
+    -- MALAYSIA → INDONESIA
+    -- ==========================================
+    ["Haiwan"] = "Hewan",
+    ["Haiwan Lebih Besar Daripada Kamu"] = "Hewan yang Lebih Besar dari Kamu",
+    ["Haiwan Pemakan Daging"] = "Hewan Pemakan Daging",
+    ["Haiwan Pemakan Tumbuhan"] = "Hewan Pemakan Tumbuhan",
+    ["Haiwan yang Hidup di Tempat Sejuk"] = "Hewan yang Hidup di Tempat Dingin",
+    ["Haiwan Berbulu"] = "Hewan Berbulu",
+    ["Haiwan Berbelang atau Bertotol"] = "Hewan Belang atau Bertotol",
+    ["Watak Anime"] = "Karakter Anime",
+    ["Aplikasi"] = "Aplikasi",
+    ["Tabiat Buruk"] = "Kebiasaan Buruk",
+    ["Rutin Sebelum Tidur"] = "Rutinitas Sebelum Tidur",
+    ["Burung"] = "Burung",
+    ["Bahagian Badan"] = "Bagian Tubuh",
+    ["Nama Budak Lelaki"] = "Nama Anak Laki-laki",
+    ["Jenama"] = "Merek",
+    ["Bangunan dan Tempat"] = "Bangunan dan Tempat",
+    ["Ibu Kota Negara"] = "Ibu Kota Negara",
+    ["Jenama Kereta"] = "Merek Mobil",
+    ["Watak Kartun"] = "Karakter Kartun",
+    ["Kartun dan Rancangan TV"] = "Kartun dan Acara TV",
+    ["Kerja Rumah"] = "Pekerjaan Rumah",
+    ["Jenis Pakaian"] = "Jenis Pakaian",
+    ["Warna"] = "Warna",
+    ["Pujian"] = "Pujian",
+    ["Negara"] = "Negara",
+    ["Makanan Rangup"] = "Makanan Renyah",
+    ["Pencuci Mulut"] = "Makanan Penutup",
+    ["Minuman"] = "Minuman",
+    ["Elektronik"] = "Barang Elektronik",
+    ["Emosi"] = "Emosi",
+    ["Alasan Lambat"] = "Alasan Datang Terlambat",
+    ["Senaman"] = "Olahraga dan Latihan",
+    ["Barang Mahal"] = "Barang Mahal",
+    ["Restoran Makanan Segera"] = "Restoran Cepat Saji",
+    ["Makhluk Fiksyen"] = "Makhluk Fiksi",
+    ["Bunga dan Tumbuhan"] = "Bunga dan Tanaman",
+    ["Makanan"] = "Makanan",
+    ["Makanan dalam Tin"] = "Makanan Kaleng",
+    ["Makanan yang Boleh Digoreng"] = "Makanan yang Bisa Digoreng",
+    ["Makanan yang Dimakan dengan Sudu"] = "Makanan yang Dimakan Pakai Sendok",
+    ["Makanan yang Dimakan dengan Tangan"] = "Makanan yang Dimakan Pakai Tangan",
+    ["Buah dan Sayur"] = "Buah dan Sayuran",
+    ["Perabot"] = "Furnitur",
+    ["Permata, Batu dan Logam"] = "Permata, Batu, dan Logam",
+    ["Nama Budak Perempuan"] = "Nama Anak Perempuan",
+    ["Gaya Rambut"] = "Gaya Rambut",
+    ["Hobi"] = "Hobi",
+    ["Perayaan dan Sambutan"] = "Hari Raya dan Perayaan",
+    ["Perisa Aiskrim"] = "Rasa Es Krim",
+    ["Aktiviti Dalam Rumah"] = "Kegiatan di Dalam Ruangan",
+    ["Serangga"] = "Serangga",
+    ["Slanga Internet"] = "Bahasa Gaul dan Singkatan Internet",
+    ["Pekerjaan"] = "Pekerjaan",
+    ["Makanan Sampah"] = "Makanan Cepat Saji dan Jajanan",
+    ["Bahasa"] = "Bahasa",
+    ["Mamalia"] = "Mamalia",
+    ["Item Minecraft"] = "Item Minecraft",
+    ["Filem"] = "Film",
+    ["Alat Muzik"] = "Alat Musik",
+    ["Aktiviti Luar Rumah"] = "Kegiatan di Luar Ruangan",
+    ["Reptilia"] = "Reptil",
+    ["Permainan Roblox"] = "Game Roblox",
+    ["Makanan Masin"] = "Makanan Asin",
+    ["Sos dan Perencah"] = "Saus dan Bumbu Pelengkap",
+    ["Peralatan Sekolah"] = "Perlengkapan Sekolah",
+    ["Hidupan Laut"] = "Makhluk Laut",
+    ["Snek"] = "Camilan",
+    ["Sukan"] = "Olahraga",
+    ["Peralatan Sukan"] = "Peralatan Olahraga",
+    ["Rutin Pagi"] = "Rutinitas Pagi",
+    ["Benda Musim Panas"] = "Hal-hal Musim Panas",
+    ["Wira Super dan Penjahat"] = "Pahlawan Super dan Penjahat",
+    ["Kuasa Super"] = "Kekuatan Super",
+    ["Benda di Pantai"] = "Hal-hal di Pantai",
+    ["Barang di Pasar Raya"] = "Barang di Supermarket",
+    ["Benda di Parti"] = "Hal-hal di Pesta",
+    ["Benda di Restoran"] = "Hal-hal di Restoran",
+    ["Benda di Taman Tema"] = "Hal di Taman Hiburan",
+    ["Benda di Majlis Perkahwinan"] = "Hal di Pesta Pernikahan",
+    ["Benda di Lapangan Terbang"] = "Hal-hal di Bandara",
+    ["Benda di Pusat Membeli-belah"] = "Hal-hal di Mal",
+    ["Benda Lebih Besar dari Kereta"] = "Benda yang Lebih Besar dari Mobil",
+    ["Isi Beg Sekolah"] = "Isi Tas Ransel",
+    ["Barang di Bilik Air"] = "Barang di Kamar Mandi",
+    ["Benda di Bilik Tidur"] = "Benda di Kamar Tidur",
+    ["Benda di Dalam Kereta"] = "Benda di Mobil",
+    ["Benda di Bandar"] = "Benda di kota",
+    ["Benda di Bilik Darjah"] = "Benda di Ruang Kelas",
+    ["Benda di Peti Sejuk"] = "Benda di Kulkas",
+    ["Benda di Kebun"] = "Benda di Kebun",
+    ["Benda di Hospital"] = "Hal-hal di Rumah Sakit",
+    ["Benda di Rumah"] = "Hal-hal di Rumah",
+    ["Barang di Dapur"] = "Barang di Dapur",
+    ["Barang dalam Beg Pakaian"] = "Barang di Dalam Koper",
+    ["Benda di Alam Semula Jadi"] = "Benda di Alam",
+    ["Benda di Angkasa"] = "Hal-hal di Luar Angkasa",
+    ["Benda di Lautan"] = "Hal-hal di Laut",
+    ["Benda Diperbuat dari Logam"] = "Benda dari Logam",
+    ["Benda Diperbuat dari Plastik"] = "Benda yang terbuat dari plastik",
+    ["Benda Diperbuat dari Kayu"] = "Benda dari kayu",
+    ["Benda di Ladang"] = "Hal-hal di Peternakan",
+    ["Benda Lebih Kecil dari Kasut"] = "Benda yang lebih kecil dari sepatu",
+    ["Benda Berwarna Hitam"] = "Benda berwarna hitam",
+    ["Benda Berwarna Biru"] = "Hal-hal Berwarna Biru",
+    ["Benda yang Sejuk"] = "Hal yang Dingin",
+    ["Benda yang Comel"] = "Hal yang Lucu dan Bikin Ketawa",
+    ["Benda yang Lawak"] = "Hal yang Lucu",
+    ["Benda Berwarna Hijau"] = "Hal-hal Berwarna Hijau",
+    ["Benda yang Menjijikkan"] = "Hal yang Menjijikkan",
+    ["Benda yang Berat"] = "Benda yang berat",
+    ["Benda yang Panas"] = "Hal yang Panas",
+    ["Benda Berwarna Merah"] = "Hal-hal Berwarna Merah",
+    ["Benda yang Bulat"] = "Benda yang Bulat",
+    ["Benda yang Tajam"] = "Benda Tajam",
+    ["Benda yang Lembut"] = "Benda yang Lembut",
+    ["Benda yang Manis"] = "Benda yang Manis",
+    ["Benda Berwarna Putih"] = "Benda yang Berwarna Putih",
+    ["Benda Berwarna Kuning"] = "Benda berwarna kuning",
+    ["Benda yang Menggigit atau Menyengat"] = "Hal yang Menggigit atau Menyengat",
+    ["Benda yang Berpasangan"] = "Benda yang Berpasangan",
+    ["Benda yang Boleh Terbang"] = "Hal yang Bisa Terbang",
+    ["Benda yang Bercahaya"] = "Benda yang Bercahaya",
+    ["Benda yang Tumbuh"] = "Hal yang Tumbuh",
+    ["Benda yang Ada Ekor"] = "Benda yang punya ekor",
+    ["Benda yang Bising"] = "Benda yang Berisik",
+    ["Benda yang Buat Kamu Menangis"] = "Hal yang Bikin Nangis",
+    ["Benda yang Berbau Wangi"] = "Benda yang Wangi",
+    ["Benda yang Berputar"] = "Benda yang Berputar",
+    ["Benda yang Guna Elektrik"] = "Benda yang Menggunakan Listrik",
+    ["Benda yang Ada Kaki"] = "Benda yang Punya Kaki",
+    ["Makanan yang Boleh Dibakar"] = "Hal yang Bisa Dipanggang",
+    ["Benda yang Boleh Dibuat di Telefon"] = "Hal yang Bisa Dilakukan di HP",
+    ["Benda yang Boleh Dilempar"] = "Benda yang Bisa Dilempar",
+    ["Jenis Ikan"] = "Jenis Ikan",
+    ["Kenderaan"] = "Kendaraan",
+    ["Watak Video Game"] = "Karakter Video Game",
+    ["Video Game"] = "Video Game",
+    ["Cara Bergerak"] = "Cara Bergerak",
+    ["Senjata"] = "Senjata",
+    ["Cuaca dan Bencana"] = "Cuaca dan Bencana",
+    ["Benda Musim Sejuk"] = "Hal tentang Musim Dingin",
 }
 
--- Lowercase lookup untuk case-insensitive alias matching
+-- Lowercase lookup untuk case-insensitive alias matching (semua bahasa)
 local CategoryAliasLower = {}
 for k, v in pairs(CategoryAlias) do
     CategoryAliasLower[string.lower(k)] = v
@@ -3168,8 +3156,8 @@ local free_copied_words = {}
 local free_word_index = {}
 local free_copied_count = {}
 
-local SETTLE_TICKS_REQUIRED = 5
-local SWITCH_TICKS_REQUIRED = 5
+local SETTLE_TICKS_REQUIRED = 1
+local SWITCH_TICKS_REQUIRED = 1
 
 local function add_corner(inst, radius)
     local c = Instance.new("UICorner")
@@ -3987,20 +3975,20 @@ local function scan_raw_category()
                 local path = v:GetFullName()
                 if not string.find(path, "CoreGui") and not string.find(path, "Console") then
                     local txt = clean_text(v.Text)
-                    -- Filter awal: panjang text kena munasabah untuk nama category
-                    -- (terlalu pendek = nombor/icon, terlalu panjang = ayat biasa)
-                    if txt ~= "" and #txt >= 3 and #txt <= 50 then
-                        -- Resolve category: direct Indonesia match ATAU auto-translate English
-                        -- resolve_category hanya trigger translate kalau text nampak macam category
-                        local resolved = resolve_category(txt)
+                    if txt ~= "" and #txt <= 60 then
+                        -- Resolve alias: kalau English, tukar ke Indonesia
+                        local resolved = CategoryAlias[v.Text] or CategoryAliasLower[txt] or nil
+                        local search_txt = txt
 
                         for cat, _ in pairs(WordBank) do
                             local low_cat = string.lower(cat)
-                            -- Strict exact match sahaja — elak false positive partial match
-                            local direct_match = txt == low_cat
+                            -- Match terus (Indonesia) atau via alias (English)
+                            local direct_match = search_txt == low_cat or string.find(search_txt, low_cat, 1, true)
                             local alias_match = resolved and string.lower(resolved) == low_cat
                             if direct_match or alias_match then
                                 local target_cat = alias_match and resolved or cat
+                                -- Kalau alias (English), score guna text asal dari screen
+                                -- supaya score_roll_or_banner boleh match cleaned text dengan betul
                                 local score_label = alias_match and txt or target_cat
                                 local s = score_roll_or_banner(v, score_label)
                                 if s > best_score then
@@ -4226,7 +4214,7 @@ local function vip_submit_answer(word)
     if _submit_remote then
         pcall(function() _submit_remote:FireServer(word) end)
         set_vip_status("Send: " .. word, Theme.Green)
-        task.delay(0.05, function() vip_submitting = false end)
+        task.delay(0.12, function() vip_submitting = false end)
         return true
     end
 
@@ -4239,7 +4227,7 @@ local function vip_submit_answer(word)
     end)
 
     set_vip_status("Kirim (retry): " .. word, Theme.Green)
-    task.delay(0.1, function() vip_submitting = false end)
+    task.delay(0.18, function() vip_submitting = false end)
     return true
 end
 
@@ -4509,7 +4497,7 @@ end)
 
 task.spawn(function()
     while is_running do
-        task.wait(0.1)
+        task.wait(0.18)
         if is_vip_unlocked and vip_auto_answer and not vip_submitting then
             if vip_auto_check then
                 local immediate_cat = scan_raw_category()
